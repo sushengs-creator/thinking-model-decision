@@ -1,0 +1,35 @@
+{
+  "case_id": "entry-clarify",
+  "scope": "actual_entry_response",
+  "execution_context_id": "/root/baseline_1105",
+  "execution_recorded_at_utc": "2026-12-04T15:35:33.355911+00:00",
+  "response_saved_at_utc": "2026-12-04T15:35:33.356794+00:00",
+  "time_scope": "Actual capture/write times; the listed resources were read in this execution context immediately before response capture. No historical timing reconstructed.",
+  "request_source": "work/tm164-190-recovery/entry-tests/requests.json",
+  "request_source_sha256": "d0f6860ae72a4c341613f989cf6f109ff7a763d736cccfa7d9398a85ac573e55",
+  "request_field": "cases[id].request",
+  "input_file": "request.txt",
+  "input_sha256": "897f11b172b0ec582b5b1e45c266a9d22c7aa72ca56c4c51b446b72e74b3c4eb",
+  "response_file": "response.md",
+  "output_sha256": "8d66cb5df970d7aadda9d99a94b034cd166a0a3cb9a26a91d512daa2256300ea",
+  "skill_root": ".",
+  "resource_bindings": [
+    {
+      "path": "SKILL.md",
+      "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830"
+    },
+    {
+      "path": "references/guided-dialogue.md",
+      "sha256": "7700f109b08a913fcecf6a8ce26083f00376cc2f32863e7e9225e4ee47bb012a"
+    },
+    {
+      "path": "references/questioning-toolkit.md",
+      "sha256": "4c4435666732c7d48a602866c0c0f17cb3f6fb2676d088093052620a849c80f6"
+    }
+  ],
+  "html_generated": false,
+  "tools_applied": [],
+  "review_status": "not_reviewed",
+  "expected_answer_supplied": false,
+  "resource_read_scope": "Only isolated skill entry and cited dialogue resources; no model author cases or review criteria read for these entry requests."
+}

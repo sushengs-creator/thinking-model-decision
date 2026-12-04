@@ -1,0 +1,7 @@
+{
+  "path": "references/tool-runtime.md",
+  "before_sha256": "f87ad1e7c8c5051afc8acf85db539779d8f6069dd40e81fd69e24faf6cd06145",
+  "after_sha256": "39a09916cef7817d4d476b7ebb55c76d469f3d7dfa9091df6f0efd24837ff0f1",
+  "change": "Current model count corrected from160 to190 only; no behavioral instructions changed. Original tested resource retained.",
+  "original_content_snapshot": "tool-runtime.md.txt"
+}

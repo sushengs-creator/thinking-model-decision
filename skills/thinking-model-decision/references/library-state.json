@@ -1,8 +1,8 @@
 {
-  "version": "2.10.0",
-  "revision": 186,
-  "updated_at": "2026-11-07T13:14:25.102951+00:00",
-  "user_models": 163,
+  "version": "2.11.0",
+  "revision": 298,
+  "updated_at": "2026-12-04T15:47:36.813435+00:00",
+  "user_models": 190,
   "wan_tools": 100,
   "sample_cards": 46,
   "sample_card_ids": [
@@ -75,7 +75,7 @@
     "tested_at_revision": 2,
     "tested_version": "1.0.0"
   },
-  "change": "Add TM-163 published sources/cards/runtime/routing; actual simulations independently reviewed; limits and deployment verification remain separate.",
+  "change": "Add TM164—190 sources, cards, runtimes and routes; preserve source-kind distinctions, actual trials, independent reviews and retrieval failures.",
   "validation": {
     "tested_at_revision": 2,
     "official_skill_structure": "passed",
@@ -88,10 +88,10 @@
     "sandbox_manuscript_update": "passed",
     "tested_version": "1.0.0"
   },
-  "total_cards": 163,
-  "source_reviewed_cards": 117,
+  "total_cards": 190,
+  "source_reviewed_cards": 144,
   "card_status_counts": {
-    "source_reviewed": 117,
+    "source_reviewed": 144,
     "sample_reviewed": 8,
     "behavior_checked": 38
   },
@@ -631,6 +631,58 @@
         "references/evaluation/v2.9.0/reviews/entry-review.json"
       ],
       "integrity_retrieval_record": "references/evaluation/v2.9.0/integrity-and-retrieval.json"
+    },
+    "2.10.0": {
+      "status": "passed_with_limits",
+      "version": "2.10.0",
+      "revision": 186,
+      "valid_for_current_revision": true,
+      "scope": "TM-163 increment: actual tool/entry simulations and configured integrity/retrieval checks; not full-library behavior validation",
+      "evidence": "references/evaluation/results-v2.10.md",
+      "official_skill_structure": "passed",
+      "library_integrity": "passed",
+      "runtime_integrity": "passed",
+      "evidence_bundle_revision": 186,
+      "post_bundle_recall_metadata_repair": false,
+      "actual_simulated_responses": 4,
+      "execution_contexts": 2,
+      "context_grouping": {
+        "/root/entry163_trial": 2,
+        "/root/tool163_trial": 2
+      },
+      "independent_response_review": "passed_with_limits",
+      "reviewed_local_responses": 2,
+      "reviewed_entry_responses": 2,
+      "standalone_html_reports": 1,
+      "entry_html_reports": 1,
+      "tool_html_reports": 0,
+      "html_static_checks": "checked separately by final release audit",
+      "html_visual_preview": "not_performed",
+      "lexical_retrieval_checks": 28,
+      "structural_checks_in_retrieval_run": 2,
+      "failed_retrieval_attempts_preserved": 1,
+      "album_pages": 17,
+      "unique_album_entries": 165,
+      "numbered_models": 163,
+      "unnumbered_album_entries": 2,
+      "old_body_reread_ids": [],
+      "old_metadata_unchanged_count": 162,
+      "source_media_scope": {
+        "TM-163": {
+          "tables": 1,
+          "images": 4,
+          "media_read_this_run": true
+        }
+      },
+      "all_models_retested_this_release": false,
+      "real_world_outcomes_validated": false,
+      "cross_client_compatibility_tested": false,
+      "package_and_deployment": "Separate ZIP audit, remote commit/download readback and each authorized local target receipts required; not asserted by this report",
+      "review_records": [
+        "references/evaluation/v2.10.0/reviews/tool-review.json",
+        "references/evaluation/v2.10.0/reviews/entry-review.json"
+      ],
+      "integrity_retrieval_record": "references/evaluation/v2.10.0/integrity-and-retrieval.json"
     }
   },
   "workflow_validation": {
@@ -990,10 +1042,37 @@
       "TM-160",
       "TM-161",
       "TM-162",
-      "TM-163"
+      "TM-163",
+      "TM-164",
+      "TM-165",
+      "TM-166",
+      "TM-167",
+      "TM-168",
+      "TM-169",
+      "TM-170",
+      "TM-171",
+      "TM-172",
+      "TM-173",
+      "TM-174",
+      "TM-175",
+      "TM-176",
+      "TM-177",
+      "TM-178",
+      "TM-179",
+      "TM-180",
+      "TM-181",
+      "TM-182",
+      "TM-183",
+      "TM-184",
+      "TM-185",
+      "TM-186",
+      "TM-187",
+      "TM-188",
+      "TM-189",
+      "TM-190"
     ],
-    "migrated_count": 163,
-    "total_user_models": 163,
+    "migrated_count": 190,
+    "total_user_models": 190,
     "remaining_not_migrated": 0
   },
   "preview_validation_history": {
@@ -1021,54 +1100,31 @@
   },
   "release_validation": {
     "status": "passed_with_limits",
-    "version": "2.10.0",
-    "revision": 186,
+    "version": "2.11.0",
+    "revision": 298,
     "valid_for_current_revision": true,
-    "scope": "TM-163 increment: actual tool/entry simulations and configured integrity/retrieval checks; not full-library behavior validation",
-    "evidence": "references/evaluation/results-v2.10.md",
-    "official_skill_structure": "passed",
+    "scope": "TM164—190 incremental sources/cards/runtimes; 54 actual local-tool responses and 3 actual entry responses, independently reviewed. Not full-library behavior verification.",
+    "evidence": "references/evaluation/results-v2.11.md",
+    "actual_simulated_responses": 57,
+    "local_tool_responses": 54,
+    "entry_responses": 3,
+    "execution_contexts": 3,
+    "independent_response_review": "passed_with_limits",
     "library_integrity": "passed",
     "runtime_integrity": "passed",
-    "evidence_bundle_revision": 186,
-    "post_bundle_recall_metadata_repair": false,
-    "actual_simulated_responses": 4,
-    "execution_contexts": 2,
-    "context_grouping": {
-      "/root/entry163_trial": 2,
-      "/root/tool163_trial": 2
-    },
-    "independent_response_review": "passed_with_limits",
-    "reviewed_local_responses": 2,
-    "reviewed_entry_responses": 2,
+    "official_skill_structure": "passed",
+    "lexical_retrieval_checks": 72,
     "standalone_html_reports": 1,
-    "entry_html_reports": 1,
-    "tool_html_reports": 0,
-    "html_static_checks": "checked separately by final release audit",
     "html_visual_preview": "not_performed",
-    "lexical_retrieval_checks": 28,
-    "structural_checks_in_retrieval_run": 2,
-    "failed_retrieval_attempts_preserved": 1,
-    "album_pages": 17,
-    "unique_album_entries": 165,
-    "numbered_models": 163,
-    "unnumbered_album_entries": 2,
-    "old_body_reread_ids": [],
-    "old_metadata_unchanged_count": 162,
-    "source_media_scope": {
-      "TM-163": {
-        "tables": 1,
-        "images": 4,
-        "media_read_this_run": true
-      }
+    "source_counts": {
+      "historical_published_archive_reuse": 17,
+      "author_confirmed_manuscript_publication_body_not_compared": 10
     },
+    "current_article_bodies_reread": [],
     "all_models_retested_this_release": false,
     "real_world_outcomes_validated": false,
     "cross_client_compatibility_tested": false,
-    "package_and_deployment": "Separate ZIP audit, remote commit/download readback and each authorized local target receipts required; not asserted by this report",
-    "review_records": [
-      "references/evaluation/v2.10.0/reviews/tool-review.json",
-      "references/evaluation/v2.10.0/reviews/entry-review.json"
-    ],
-    "integrity_retrieval_record": "references/evaluation/v2.10.0/integrity-and-retrieval.json"
+    "package_and_deployment": "Separate archive, remote and local readback receipts required; not asserted here.",
+    "tested_content_binding": "Source/card/runtime content hashes match trial records. Subsequent runtime metadata status registration changes index revision only; exact tested state snapshots are retained."
   }
 }

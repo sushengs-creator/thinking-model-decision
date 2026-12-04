@@ -9654,5 +9654,1610 @@
     },
     "validation_note_path": "references/validation-notes/TM-163.md",
     "validation_note_sha256": "f6fd23caa5e6aac6a265a742fd51cc21f5599a2317d629fd02f806d70260c9d4"
+  },
+  {
+    "id": "TM-164",
+    "title": "思维模型164：夏普利值 ——一起赚的钱，凭什么他分得更多？",
+    "short_name": "思维模型164：夏普利值 ——一起赚的钱，凭什么他分得更多？",
+    "path": "references/user-models/TM-164.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060600&idx=3&sn=c7d250bf40b05d9afbecaa6a3fd0afc1&chksm=beabeecb89dc67dd3ff77a36ab1b0011e53672017ac088b627555ada0aaac0e8234e5b9c563f#rd",
+    "source_label": "微信公众号完整正文历史归档，2026-12-04复算文件与正文指纹；本轮未重读发表页",
+    "captured_at": "2026-11-08",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "9d1760d1574593d87e7e56869dec68a24fcf4c4399237f5385e86bdcd5a2d7e9",
+    "content_sha256": "9d1760d1574593d87e7e56869dec68a24fcf4c4399237f5385e86bdcd5a2d7e9",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-164.md",
+    "search_terms": [
+      "思维模型164：夏普利值 ——一起赚的钱，凭什么他分得更多？"
+    ],
+    "card_sha256": "0ac75c1da3b1923d579a792f08a8e06282ed9ee3ffea684eac61994adec1d7ab",
+    "card_source_sha256": "9d1760d1574593d87e7e56869dec68a24fcf4c4399237f5385e86bdcd5a2d7e9",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:27:35.392756+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "多人合作产生一笔收益，讨论谁该分多少；单看工时、谁不可缺或市场工资都说服不了彼此。",
+      "source_sections": [
+        "算你该分多少，得看你和谁一起干",
+        "算出8000元，就该发8000元工资吗？",
+        "换个项目分钱，还能只数帮了几次忙吗？",
+        "少一个人还能赚多少，这个数从哪来？",
+        "三个人一起分钱，为什么有人还想单干？",
+        "下次合作分钱，照这三步算一遍"
+      ],
+      "search_terms": [
+        "夏普利值",
+        "沙普利值",
+        "一起赚钱怎么分钱",
+        "项目奖金分配",
+        "合作贡献",
+        "组合价值",
+        "边际贡献",
+        "谁退出还赚多少",
+        "一个人顶两个人工资"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "协作博弈",
+        "比较方案"
+      ],
+      "relations": [
+        {
+          "ww_id": "WW-8.6",
+          "relation": "部分重叠，决策对象不同",
+          "reason": "均检查增量；夏普利值平均全部加入顺序以分配合作价值，边际分析比较下一单位投入，不可互代。"
+        }
+      ],
+      "warnings": [
+        "估值未知不填零；市场工资不能倒推合作总价值。",
+        "等权加入顺序不是实际顺序或现实概率；一般不能只数关键次数。",
+        "分配总和正确不保证退出稳定或各方接受。"
+      ]
+    }
+  },
+  {
+    "id": "TM-165",
+    "title": "思维模型165：故障树分析 ——两份备份，为什么关键时刻一起失效？",
+    "short_name": "思维模型165：故障树分析 ——两份备份，为什么关键时刻一起失效？",
+    "path": "references/user-models/TM-165.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060621&idx=2&sn=30ea6ec8b34a5d2ac9a2edc07608330c&chksm=beabeebe89dc67a85137ba5eeec39438a4bea524084c6141d656f2ba1835db530aacec03f4e8#rd",
+    "source_label": "微信公众号完整正文历史归档，2026-12-04复算文件与正文指纹；本轮未重读发表页",
+    "captured_at": "2026-11-09",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "9536e5f4d17262b98288cbaf80fbb7fab16e6f7acb2dfd2146a1944d4fafe125",
+    "content_sha256": "9536e5f4d17262b98288cbaf80fbb7fab16e6f7acb2dfd2146a1944d4fafe125",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-165.md",
+    "search_terms": [
+      "思维模型165：故障树分析 ——两份备份，为什么关键时刻一起失效？"
+    ],
+    "card_sha256": "1c050e2e65893ae5c599746b97019f4e1e5839cdce9ad3232e03485e50fef8a8",
+    "card_source_sha256": "9536e5f4d17262b98288cbaf80fbb7fab16e6f7acb2dfd2146a1944d4fafe125",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:27:35.645694+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "准备了两份备份仍担心一起失效，或多个小问题如何共同造成失败不清楚；需要知道措施真正防住哪条路径。",
+      "source_sections": [
+        "别只担心演示出问题，先说清你要防什么",
+        "两份文件都用不了，可能是哪几种情况？",
+        "算一算：再带一只 U 盘，还是先核对版本？",
+        "你的两份备份，还共用着什么？",
+        "这棵树，什么时候需要重画",
+        "下次做备份，用这三步决定先改哪里"
+      ],
+      "search_terms": [
+        "故障树分析",
+        "双保险一起失效",
+        "两个备份都打不开",
+        "共享依赖",
+        "共同原因",
+        "最小割集",
+        "或门与门",
+        "防范措施漏路径"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "解释原因",
+        "系统干预",
+        "设计行动"
+      ],
+      "relations": [],
+      "warnings": [
+        "OR允许同时成立；最小割集是不可再删，不只保留条件最少那组。",
+        "没有数据不填概率，基本事件独立不代表组合事件独立。",
+        "可能原因不等于实际事故原因；静态树不表达先后。"
+      ]
+    }
+  },
+  {
+    "id": "TM-166",
+    "title": "思维模型166：供给与需求 ——价格涨了，到底是买的人多了，还是卖的人少了？",
+    "short_name": "思维模型166：供给与需求 ——价格涨了，到底是买的人多了，还是卖的人少了？",
+    "path": "references/user-models/TM-166.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060631&idx=1&sn=d5a6e4684631cd390ebd134ea7928043&chksm=beabeea489dc67b2fee5df435c7d6e4a1fc9fe8da6387e2e94172bf944b2e7d3eac8c0a453a6#rd",
+    "source_label": "微信公众号完整正文历史归档，2026-12-04复算文件与正文指纹；本轮未重读发表页",
+    "captured_at": "2026-11-10",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "35eaf51a6e53d8c9aae7d70c1136990f6629b8cf7cb2b3a603207a46178ddb49",
+    "content_sha256": "35eaf51a6e53d8c9aae7d70c1136990f6629b8cf7cb2b3a603207a46178ddb49",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-166.md",
+    "search_terms": [
+      "思维模型166：供给与需求 ——价格涨了，到底是买的人多了，还是卖的人少了？"
+    ],
+    "card_sha256": "24cbaf0e04e7454df0447c829b5555cf658ab624309f13564adfe337259ee276",
+    "card_source_sha256": "35eaf51a6e53d8c9aae7d70c1136990f6629b8cf7cb2b3a603207a46178ddb49",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:27:35.918378+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "价格上涨或下降、缺货或积压，想分清需求变了、供给变了，还是两边一起变；不能只凭涨价决定备货或扩产。",
+      "source_sections": [
+        "同样涨到五块，背后可能是两回事",
+        "数量能提供线索，但还不能替你确定原因",
+        "降价多买两斤，为什么不叫需求增加？",
+        "下次遇到涨价，先把这三件事做一遍",
+        "查到原因之前，别让模型替你下结论"
+      ],
+      "search_terms": [
+        "供给与需求",
+        "价格涨了销量变了",
+        "涨价缺货",
+        "降价积压",
+        "需求量和需求",
+        "备货原因",
+        "供给跟不上需求",
+        "涨价是不是需求旺盛"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "解释原因",
+        "预测判断",
+        "设计行动"
+      ],
+      "relations": [],
+      "warnings": [
+        "单边变化推演不能反推现实唯一原因；两侧可能同时移动。",
+        "自家销量、标价、下单与全市场需求、成交、交付须分开。",
+        "均衡不证明公平，价格方向不直接给出最优定价或备货量。"
+      ]
+    }
+  },
+  {
+    "id": "TM-167",
+    "title": "思维模型167：0–1背包模型 ——黄渤推掉八位数片酬，为什么报价最高的邀约反而没进他的安排",
+    "short_name": "思维模型167：0–1背包模型 ——黄渤推掉八位数片酬，为什么报价最高的邀约反而没进他的安排",
+    "path": "references/user-models/TM-167.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060650&idx=2&sn=2d122e4f15b37ce2fb4b85fdbfdf2192&chksm=beabee9989dc678f09588c04c310dca57a898d5b1999a9bbf2391c82b8f862c3253c61d13fc4#rd",
+    "source_label": "微信公众号完整正文历史归档，2026-12-04复算文件与正文指纹；本轮未重读发表页",
+    "captured_at": "2026-11-12",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "7a519b15647adda5228360cc236f0828b26294d5bbb434bd7eb8b4c5fcae6dd0",
+    "content_sha256": "7a519b15647adda5228360cc236f0828b26294d5bbb434bd7eb8b4c5fcae6dd0",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-167.md",
+    "search_terms": [
+      "思维模型167：0–1背包模型 ——黄渤推掉八位数片酬，为什么报价最高的邀约反而没进他的安排"
+    ],
+    "card_sha256": "7b98951446864e8c2d636418efbbfc4bc671021593da07c8536cfb4482a010ec",
+    "card_source_sha256": "7a519b15647adda5228360cc236f0828b26294d5bbb434bd7eb8b4c5fcae6dd0",
+    "card_status": "source_reviewed",
+    "card_revision": 2,
+    "card_registered_at": "2026-12-04T15:36:39.809874+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "想做的项目都不错，但时间或预算装不下；最高报价或最高性价比的一项会挤掉更好的整组安排。",
+      "source_sections": [
+        "每件事都值得做，为什么还是得放弃一件？",
+        "按性价比挑活，反而输给两个“便宜”的",
+        "多出五十九分钟，一分钱不多赚",
+        "下次排计划，先别列待办：先写下你的容量",
+        "背包模型不是万能，这4种情况会给你假答案"
+      ],
+      "search_terms": [
+        "0-1背包",
+        "零一背包",
+        "时间装不下",
+        "预算有限怎么选项目",
+        "整项不可拆",
+        "性价比排序失效",
+        "组合最优",
+        "先接最贵的活",
+        "待办取舍",
+        "预算不够",
+        "每件事都想做",
+        "整组安排超预算"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "比较方案",
+        "设计行动"
+      ],
+      "relations": [
+        {
+          "ww_id": "WW-8.6",
+          "relation": "互补，有离散边界",
+          "reason": "均关注新增投入的价值，但不可分事项让资源收益跳变；不能以平均或局部边际取代整组可行比较。"
+        }
+      ],
+      "warnings": [
+        "容量是上限非填满指标；每项最多一次。",
+        "价值比贪心或局部替换不保证0—1最优，单项劣势不自动可删。",
+        "实际准备切换和硬义务均计资源，不确定耗时不能填成假精确值。"
+      ]
+    }
+  },
+  {
+    "id": "TM-168",
+    "title": "思维模型168：集合覆盖模型 ——詹姆斯被传年花百万美元保养身体，为什么最关键的一项却是免费睡眠？",
+    "short_name": "思维模型168：集合覆盖模型 ——詹姆斯被传年花百万美元保养身体，为什么最关键的一项却是免费睡眠？",
+    "path": "references/user-models/TM-168.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060679&idx=2&sn=44c112320006b4b3f8d4e9a57aa13dde&chksm=beabee7489dc676239f64b267c793daab2a31b83e0a6e1e9ae0345cb1254f1df8708c2225e06#rd",
+    "source_label": "微信公众号完整正文历史归档，2026-12-04复算文件与正文指纹；本轮未重读发表页",
+    "captured_at": "2026-11-12",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "b08a8c16dde849180f1508d2325d7f2d0ec83f95a172e452b4f8d4d9483be991",
+    "content_sha256": "b08a8c16dde849180f1508d2325d7f2d0ec83f95a172e452b4f8d4d9483be991",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-168.md",
+    "search_terms": [
+      "思维模型168：集合覆盖模型 ——詹姆斯被传年花百万美元保养身体，为什么最关键的一项却是免费睡眠？"
+    ],
+    "card_sha256": "4d72ea3d2481659b2aa579df8d0d80f1228677f53be95ce81754670d9ad1de7b",
+    "card_source_sha256": "b08a8c16dde849180f1508d2325d7f2d0ec83f95a172e452b4f8d4d9483be991",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:29:32.248402+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "每项需求都必须达到，但没有一个方案合适，想组合课程、服务或检查安排以避免漏项和多花钱。",
+      "source_sections": [
+        "三门课都要会，你会买哪一门",
+        "先挑覆盖最多的，反而多花一百",
+        "多覆盖一次，不等于多值一分钱",
+        "一份不能漏的清单，一组只覆盖一部分的方案",
+        "下次配预算，先画那张表",
+        "这模型管不了什么"
+      ],
+      "search_terms": [
+        "集合覆盖",
+        "不能漏一项",
+        "服务包怎么组合",
+        "课程全包还是拆买",
+        "新增覆盖",
+        "重复覆盖",
+        "最少成本全部做到",
+        "需求方案矩阵"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "比较方案",
+        "设计行动"
+      ],
+      "relations": [],
+      "warnings": [
+        "至少一次不等于恰好一次，冗余需求不可自行删减。",
+        "宣传与实际达标分开，未知覆盖不打勾。",
+        "组合冲突/依赖/折扣破坏基础假设，必须另算。"
+      ]
+    }
+  },
+  {
+    "id": "TM-169",
+    "title": "思维模型169：指派模型 ——苏炳添百米最快，东京奥运会男子接力赛为什么没让他跑最后一棒？",
+    "short_name": "思维模型169：指派模型 ——苏炳添百米最快，东京奥运会男子接力赛为什么没让他跑最后一棒？",
+    "path": "references/user-models/TM-169.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060700&idx=2&sn=0f5efc8a503d63bf56f94f3e0291bd46&chksm=beabee6f89dc67793d2ac96f0af5aa0ed527e43d1a2a4e391bf42993a26dacadada8f004da7e#rd",
+    "source_label": "微信公众号完整正文历史归档，2026-12-04复算文件与正文指纹；本轮未重读发表页",
+    "captured_at": "2026-11-13",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "db7cfbeaa31a7287a15e2e8d71c0058141a93ad3792462bd1e008a5c0cd1f00c",
+    "content_sha256": "db7cfbeaa31a7287a15e2e8d71c0058141a93ad3792462bd1e008a5c0cd1f00c",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-169.md",
+    "search_terms": [
+      "思维模型169：指派模型 ——苏炳添百米最快，东京奥运会男子接力赛为什么没让他跑最后一棒？"
+    ],
+    "card_sha256": "89fc8d1f37559392bd3af970322be096040568fd52b09ab735599eba6391bdc6",
+    "card_source_sha256": "db7cfbeaa31a7287a15e2e8d71c0058141a93ad3792462bd1e008a5c0cd1f00c",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:29:32.521534+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "分配人员和任务时先占用了最快的人，导致剩余事项代价很高；希望比较整套一对一安排而非逐格抢最优。",
+      "source_sections": [
+        "三件家务、三个人，怎么排最省时间？",
+        "为什么“谁快谁上”反而更慢？六种排法一比就明白",
+        "为什么规矩非得是“一人一项、一项一人”？",
+        "不试完所有排法，怎么知道已经最省？",
+        "下次分活，先别急着派最快的人：五步走",
+        "算出最省方案，为什么还不能直接派活？"
+      ],
+      "search_terms": [
+        "指派模型",
+        "分工排人",
+        "一人一项",
+        "谁快谁上反而慢",
+        "完整配对",
+        "总人时最少",
+        "匈牙利算法",
+        "禁止配对",
+        "任务没人能接"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "比较方案",
+        "设计行动",
+        "协作博弈"
+      ],
+      "relations": [],
+      "warnings": [
+        "总人时最少与最早全部完成不同。",
+        "不可选边必须排除，大数不是禁止。",
+        "完整配对最省不自动公平、稳定或得到当事人同意。"
+      ]
+    }
+  },
+  {
+    "id": "TM-170",
+    "title": "思维模型170：人类愚蠢基本定律 ——他自己也吃亏，就不会乱来吗？",
+    "short_name": "思维模型170：人类愚蠢基本定律 ——他自己也吃亏，就不会乱来吗？",
+    "path": "references/user-models/TM-170.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060718&idx=2&sn=b4cb8adbc8a847b3f3d365b404a8e7a5&chksm=beabee5d89dc674b43cffb73a40d17c3d4d3dfd521fc7fadaa777e053d30be7656797310add6#rd",
+    "source_label": "微信公众号完整正文历史归档，2026-12-04复算文件与正文指纹；本轮未重读发表页",
+    "captured_at": "2026-11-15",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "e17930455928bfbb7ada77d911e8f87af6fb49112c260d1f63b533b087bbf3e7",
+    "content_sha256": "e17930455928bfbb7ada77d911e8f87af6fb49112c260d1f63b533b087bbf3e7",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-170.md",
+    "search_terms": [
+      "思维模型170：人类愚蠢基本定律 ——他自己也吃亏，就不会乱来吗？"
+    ],
+    "card_sha256": "cd75d54886c716660a880afb102f28500e62f647dd767816ef0bfff23567cf26",
+    "card_source_sha256": "e17930455928bfbb7ada77d911e8f87af6fb49112c260d1f63b533b087bbf3e7",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:32:27.113439+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "某次行为让自己和他人都受损，想不通对方为何这样做，或把安全押在“他自己也吃亏，肯定不会乱来”上。",
+      "source_sections": [
+        "什么算“愚蠢”？看这张四格表",
+        "你身边就有这种人，但先别急着贴标签",
+        "怎么判断一件事落在哪一格：五步检查",
+        "别把安全押在对人的判断上",
+        "斯马特那一拳：不同人的账，要分开算",
+        "头衔和学历，不是免检通行证",
+        "模型档案卡"
+      ],
+      "search_terms": [
+        "人类愚蠢基本定律",
+        "损人不利己",
+        "双方都吃亏",
+        "他自己也没好处",
+        "未知收益不填零",
+        "行为得失四格",
+        "不要把安全押在人身上",
+        "关键操作留退路"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "检查偏差",
+        "协作博弈",
+        "设计行动",
+        "复盘更新"
+      ],
+      "relations": [],
+      "warnings": [
+        "分类对象是具体行为结果，不诊断人格或动机。",
+        "未知收益不等于零，成本不等于净损失，主体和时段必须一致。",
+        "讽刺随笔不证明人群比例或危险性排序；防护须与风险相称。"
+      ]
+    }
+  },
+  {
+    "id": "TM-171",
+    "title": "思维模型171：效果推理 ——目标还没想清楚，为什么可以先动手？",
+    "short_name": "思维模型171：效果推理 ——目标还没想清楚，为什么可以先动手？",
+    "path": "references/user-models/TM-171.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060732&idx=2&sn=a19c1f540fbc56f540353387f2171be1&chksm=beabee4f89dc67591a22ddcba240e1b55554caf56179f8609c4e31385f62b4e8021ade6995ef#rd",
+    "source_label": "微信公众号完整正文历史归档，2026-12-04复算文件与正文指纹；本轮未重读发表页",
+    "captured_at": "2026-11-16",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "7f2730b8efd55599cc3785dfdd714a19c5cd4388881a00542fab97e43cf5a300",
+    "content_sha256": "7f2730b8efd55599cc3785dfdd714a19c5cd4388881a00542fab97e43cf5a300",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-171.md",
+    "search_terms": [
+      "思维模型171：效果推理 ——目标还没想清楚，为什么可以先动手？"
+    ],
+    "card_sha256": "5e3210e3baf86733af2eca314f3a8a3f5fa145a10ba3e283d4281724a2d7f279",
+    "card_source_sha256": "7f2730b8efd55599cc3785dfdd714a19c5cd4388881a00542fab97e43cf5a300",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:32:27.374972+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "想做点事或新业务，却说不清最终形式；继续调研没让行动更清楚，但贸然投入又可能失控。",
+      "source_sections": [
+        "菜单没定，也可以先看看厨房里有什么",
+        "五条原则，把“边干边看”变成有约束的探索",
+        "“我认识他”，离“他愿意一起做”还有多远",
+        "最难守住的，是那条会被不断上调的损失线",
+        "有人愿意投入，究竟推进了哪一步",
+        "方向渐渐清楚以后，哪些事要开始认真规划",
+        "明天就能做的五步：把下一次尝试写在一张纸上"
+      ],
+      "search_terms": [
+        "效果推理",
+        "想做点什么但不知道做什么",
+        "新业务方向不清",
+        "从现有资源开始",
+        "可承受损失",
+        "累计试错预算",
+        "伙伴承诺",
+        "意向不等于兑现",
+        "先行动让目标形成"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "比较方案",
+        "设计行动",
+        "协作博弈",
+        "学习执行",
+        "复盘更新"
+      ],
+      "relations": [
+        {
+          "ww_id": "WW-5.5",
+          "relation": "同一机制，操作细节互补",
+          "reason": "均从已有手段、有限损失和伙伴承诺塑造目标；TM进一步记累计预算、三态承诺和既有责任，不能双计为独立证据。"
+        }
+      ],
+      "warnings": [
+        "兴趣、约定、兑现分开；不能默认朋友会帮忙。",
+        "每轮投入不能重置累计上限，已花及已承诺资源仍占余额。",
+        "试错不取消安全与交付义务；具体交易不证明整门业务成立。"
+      ]
+    }
+  },
+  {
+    "id": "TM-172",
+    "title": "思维模型172：鲍莫尔成本病 ——理发为什么越来越贵？理发师为什么很难越剪越快？",
+    "short_name": "思维模型172：鲍莫尔成本病 ——理发为什么越来越贵？理发师为什么很难越剪越快？",
+    "path": "references/user-models/TM-172.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060745&idx=2&sn=3f8c189ae4b4728077d92c52d1e5f762&chksm=beabee3a89dc672c5eb7da907c3dc262ab73e42e8bcfd25992722ea74a45b6951c8e2d4ac2dd#rd",
+    "source_label": "微信公众号完整正文历史归档，2026-12-04复算文件与正文指纹；本轮未重读发表页",
+    "captured_at": "2026-11-17",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "ab509e98d6a466722905daba868b335dac69ec6782d7650afe13bd8c76d632ba",
+    "content_sha256": "ab509e98d6a466722905daba868b335dac69ec6782d7650afe13bd8c76d632ba",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-172.md",
+    "search_terms": [
+      "思维模型172：鲍莫尔成本病 ——理发为什么越来越贵？理发师为什么很难越剪越快？"
+    ],
+    "card_sha256": "29ff4d86764cf752712849d8a52be4f3f66974c1b4815d76d5ea04ae9c1d35dc",
+    "card_source_sha256": "ab509e98d6a466722905daba868b335dac69ec6782d7650afe13bd8c76d632ba",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:32:27.651032+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "理发、照护、教学、演出等服务长期变贵，想分清人工时间难压缩的结构压力与具体商家的涨价、升级或成本变化。",
+      "source_sections": [
+        "五位乐手演半小时，为什么两百年后成本更高？",
+        "工资同样上涨，为什么工厂能摊薄人工成本，钢琴课却很难？",
+        "看到服务涨价，先别急着归因成本病",
+        "相对成本越来越高，为什么社会仍可能负担得起？",
+        "为什么同一个模型，医疗研究会算出不同结果？",
+        "判断一项服务为什么变贵，先查这四件事"
+      ],
+      "search_terms": [
+        "鲍莫尔成本病",
+        "服务越来越贵",
+        "工资涨生产率不涨",
+        "核心人工时间",
+        "同质量服务比较",
+        "理发涨价",
+        "辅助流程自动化",
+        "成本上涨不等于售价合理"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "解释原因",
+        "预测判断",
+        "比较方案",
+        "系统干预"
+      ],
+      "relations": [
+        {
+          "ww_id": "WW-5.7",
+          "relation": "同一机制，适用动作互补",
+          "reason": "WW用于服务环节拆分和模式选择，TM强调同质量单位人工成本、竞争原因与证据边界；不能把两条当独立因果证明。"
+        }
+      ],
+      "warnings": [
+        "固定质量下比较生产率，服务形式变化不自动是等质提效。",
+        "单位人工成本不是实际售价、总成本或利润。",
+        "长期结构压力不解释每次涨价，宏观可负担不等于个人能支付。"
+      ]
+    }
+  },
+  {
+    "id": "TM-173",
+    "title": "思维模型173：极小化最大遗憾 ——概率算不出来，怎么选才不至于错得太远？",
+    "short_name": "思维模型173：极小化最大遗憾 ——概率算不出来，怎么选才不至于错得太远？",
+    "path": "references/user-models/TM-173.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060754&idx=1&sn=b7a35a981c0ef0fa743b33885774e8b9&chksm=beabee2189dc6737119d140c36c54173321e4af5a5f7c249e76f1264ac6977305d0e844ee3f3#rd",
+    "source_label": "微信公众号完整正文历史归档，2026-12-04复算文件与正文指纹；本轮未重读发表页",
+    "captured_at": "2026-11-18",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "564ee41dcc8f9d909a04796ee2e645d2a4a24c65eb5f7f45c7058572b5ab110d",
+    "content_sha256": "564ee41dcc8f9d909a04796ee2e645d2a4a24c65eb5f7f45c7058572b5ab110d",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-173.md",
+    "search_terms": [
+      "思维模型173：极小化最大遗憾 ——概率算不出来，怎么选才不至于错得太远？"
+    ],
+    "card_sha256": "4fbf86268cb44114b04a7c2051ccae138821d86619aa2c34b959f53a0dfc8fcc",
+    "card_source_sha256": "564ee41dcc8f9d909a04796ee2e645d2a4a24c65eb5f7f45c7058572b5ab110d",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:32:27.913075+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "在情景概率无法可信估计时，按同一尺度计算各可行方案相对逐情景最优的机会损失，比较最大遗憾并检验翻转条件",
+      "source_sections": [
+        "赚了9000元，为什么仍会有4000元遗憾？",
+        "同一张表，保底选A，最小遗憾为什么选B？",
+        "动手计算前，先过方案、情景和尺子三关",
+        "算出赢家还不够，还要做四次回查"
+      ],
+      "search_terms": [
+        "概率算不出来但必须决定",
+        "最坏会比当时最优差多少",
+        "最小遗憾",
+        "收益底线和机会损失",
+        "成本表怎么比较",
+        "加入新方案后重算",
+        "情景数字不可靠"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "比较方案",
+        "设计行动",
+        "复盘更新"
+      ],
+      "relations": [],
+      "warnings": [
+        "收益列最高减本格，成本本格减列最低；不可混算。",
+        "约束先决定可行集；增删方案后重新找列最优，不沿用不可行标杆。",
+        "不设概率不等于等概率；可靠概率不可刻意丢弃。",
+        "最小最大遗憾不保证正收益、情绪无悔或当前选项完备。"
+      ]
+    }
+  },
+  {
+    "id": "TM-174",
+    "title": "思维模型174：情境规划 ——未来猜不准，为什么还要花力气推演它？",
+    "short_name": "思维模型174：情境规划 ——未来猜不准，为什么还要花力气推演它？",
+    "path": "references/user-models/TM-174.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060763&idx=1&sn=6c57b5bd34f5f36ec114f50df3ac643a&chksm=beabee2889dc673e5d234d73e212459ceb35a3fb1a10a212408733ca0d94888188bd888ee4c7#rd",
+    "source_label": "微信公众号完整正文历史归档，2026-12-04复算文件与正文指纹；本轮未重读发表页",
+    "captured_at": "2026-11-19",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "dca4c50f29f1a4146f4c9e564676e22ec047240abcac7cbe51b033f08474554a",
+    "content_sha256": "dca4c50f29f1a4146f4c9e564676e22ec047240abcac7cbe51b033f08474554a",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-174.md",
+    "search_terms": [
+      "思维模型174：情境规划 ——未来猜不准，为什么还要花力气推演它？"
+    ],
+    "card_sha256": "5435bb6765ac25a0d489eae747ea12111bb170dd85b8e76cdb6cb10af9e993bb",
+    "card_source_sha256": "dca4c50f29f1a4146f4c9e564676e22ec047240abcac7cbe51b033f08474554a",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:32:28.190489+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "围绕一项重大决定构造多个有依据且结构不同的未来，交叉检验候选方案，形成共同动作、选择权准备和有权限的信号触发安排",
+      "source_sections": [
+        "未来猜不准，它到底在改什么",
+        "它和预测、最坏打算、压力测试，到底差在哪？",
+        "真要用，先别急着画四格",
+        "第五步：把结论分成三类动作",
+        "第六步：为每个信号指定责任人和复盘日"
+      ],
+      "search_terms": [
+        "未来猜不准但要签长约",
+        "计划只押一种未来",
+        "画了四格方案没变",
+        "技术路线难回头",
+        "需要转向信号",
+        "高低三档算不算情境",
+        "四格赢三格不是概率"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "预测判断",
+        "比较方案",
+        "设计行动",
+        "复盘更新"
+      ],
+      "relations": [],
+      "warnings": [
+        "情境不是预测、概率样本或候选方案；赢三格不代表75%。",
+        "2×2只是入门方法，轴不能重复或产生不可成立组合。",
+        "共同动作和选择权均有成本，触发阈值须来自本项目，权限不能代他人承诺。",
+        "有低成本可靠试验路径时控制研讨成本，不用四格替代真实反馈。"
+      ]
+    }
+  },
+  {
+    "id": "TM-175",
+    "title": "思维模型175：净现值 ——两年赚2万，按10%折现为什么只剩4132元？",
+    "short_name": "思维模型175：净现值 ——两年赚2万，按10%折现为什么只剩4132元？",
+    "path": "references/user-models/TM-175.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060772&idx=1&sn=4407ccdbaf5544ad8feb13936e8e5272&chksm=beabee1789dc670107e18c203e5e4587782e1a51785066321f4e490a1d9ccd9ad02474d9b8a8#rd",
+    "source_label": "微信公众号完整正文历史归档，2026-12-04复算文件与正文指纹；本轮未重读发表页",
+    "captured_at": "2026-11-20",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "ba530675f1511c5235d9960578b5f7067d05115112776599435beb976ea2ede1",
+    "content_sha256": "ba530675f1511c5235d9960578b5f7067d05115112776599435beb976ea2ede1",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-175.md",
+    "search_terms": [
+      "思维模型175：净现值 ——两年赚2万，按10%折现为什么只剩4132元？"
+    ],
+    "card_sha256": "107d2a7dd538691912622c8c51630e417b7a799367d078a09fb3caf2d2a335d5",
+    "card_source_sha256": "ba530675f1511c5235d9960578b5f7067d05115112776599435beb976ea2ede1",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:32:28.473044+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "把方案相对可行基准的各期增量净现金流按一致口径折回当前，检验财务门槛、翻转假设与回款前的现金约束",
+      "source_sections": [
+        "公式里最容易搞错的三个地方",
+        "三笔钱，逐笔折回今天",
+        "正的净现值，离 0 有多远",
+        "公式不难，难的是四个假设",
+        "什么时候不要一次算到底",
+        "用一张时间线，把决定算到能行动"
+      ],
+      "search_terms": [
+        "现在花钱以后回收",
+        "名义赚钱为何NPV为负",
+        "正净现值能否直接投",
+        "折现率从哪来",
+        "现金撑不到回款",
+        "折现和复利",
+        "内部收益率排序冲突",
+        "分期投入和退出选择"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "比较方案",
+        "设计行动",
+        "复盘更新"
+      ],
+      "relations": [],
+      "warnings": [
+        "NPV比较未来增量现金而非收入或账面利润，真正不可回收旧支出不再改变当前分支。",
+        "币种、名义/实际、税前/税后、期初/期末与折现周期必须一致。",
+        "正NPV只说明给定假设下过财务门槛；所有候选仍要查硬约束及回款前现金。",
+        "折现率不能倒推凑结论，IRR不总能唯一或正确排序互斥项目。"
+      ]
+    }
+  },
+  {
+    "id": "TM-176",
+    "title": "思维模型176：复利效应 ——巴菲特19.9% 的年化听起来平平无奇，为什么 60 年下来是 5.5 万倍？",
+    "short_name": "思维模型176：复利效应 ——巴菲特19.9% 的年化听起来平平无奇，为什么 60 年下来是 5.5 万倍？",
+    "path": "references/user-models/TM-176.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060781&idx=1&sn=189aee92f2470681a8ba8d19bb57f151&chksm=beabee1e89dc67081906ea1960428b12365f64fa6abdf2a19f92ffec8d6d1841586419c2e2f7#rd",
+    "source_label": "微信公众号完整正文历史归档，2026-12-04复算文件与正文指纹；本轮未重读发表页",
+    "captured_at": "2026-11-21",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "d53cb6405d3f0eda421cb76a96f8db8faec407cd6eb03e2967e92c2401b1a722",
+    "content_sha256": "d53cb6405d3f0eda421cb76a96f8db8faec407cd6eb03e2967e92c2401b1a722",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-176.md",
+    "search_terms": [
+      "思维模型176：复利效应 ——巴菲特19.9% 的年化听起来平平无奇，为什么 60 年下来是 5.5 万倍？"
+    ],
+    "card_sha256": "5086581e22a0ac06f01a3619cc0082f9f83e852afdaa8c3afdb55bacb992d728",
+    "card_source_sha256": "d53cb6405d3f0eda421cb76a96f8db8faec407cd6eb03e2967e92c2401b1a722",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:32:28.733521+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "核对每期结果如何进入下一期基数，按实际投入、提取与净回报路径计算累积，并检查中断、容量和被迫退出条件",
+      "source_sections": [
+        "复利到底在算什么？",
+        "复利长期发挥作用，要处理四件事",
+        "为什么复利经常是谎言？",
+        "净现值往回折，复利往前推",
+        "用四个问题，检查你手上的复利"
+      ],
+      "search_terms": [
+        "坚持很久是否就有复利",
+        "收益有没有再投入",
+        "定投不等于复投",
+        "平均收益为何没赚到",
+        "亏一半要涨多少",
+        "年化收益与有效年率",
+        "长期积累会不会中断"
+      ],
+      "decision_stage": [
+        "解释原因",
+        "比较方案",
+        "设计行动",
+        "复盘更新"
+      ],
+      "relations": [],
+      "warnings": [
+        "持续和追加本金不自动形成复利；要说明成果如何进入下一轮基数。",
+        "固定正率是条件假设，CAGR不是每年实际收益，算术均值不能直接复乘。",
+        "取出并消费的利息不再是期末可用资产；未消费零收益存放也与复投不同。",
+        "非金融积累只是机制类比，不能凭每天进步1%给技能或关系作指数保证。"
+      ]
+    }
+  },
+  {
+    "id": "TM-177",
+    "title": "思维模型177：艾森豪威尔矩阵 ——为什么你一整天都在忙碌，最重要的事还是没动？",
+    "short_name": "思维模型177：艾森豪威尔矩阵 ——为什么你一整天都在忙碌，最重要的事还是没动？",
+    "path": "references/user-models/TM-177.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060793&idx=1&sn=04a38546713eea1355006a247d735edd&chksm=beabee0a89dc671ce59310c6cc4e17f18683e4af34779d6dd9adc5d8dab0128bfb50fdbf7dc6#rd",
+    "source_label": "微信公众号完整正文历史归档，2026-12-04复算文件与正文指纹；本轮未重读发表页",
+    "captured_at": "2026-11-21",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "6bc37f50410f79b597917670ad8e6049e67a59226b7b92b41972a301a351be07",
+    "content_sha256": "6bc37f50410f79b597917670ad8e6049e67a59226b7b92b41972a301a351be07",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-177.md",
+    "search_terms": [
+      "思维模型177：艾森豪威尔矩阵 ——为什么你一整天都在忙碌，最重要的事还是没动？"
+    ],
+    "card_sha256": "534d16e6c443b69f02c8a7b1054b82fde59bed9273441fbc2ea72e48af06a7aa",
+    "card_source_sha256": "6bc37f50410f79b597917670ad8e6049e67a59226b7b92b41972a301a351be07",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:32:29.010961+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "把任务对目标与责任的重要性和延迟损失的紧急性分开判断，再落实可执行的时段、范围协商与负荷调整",
+      "source_sections": [
+        "四个象限，帮你拆开两种不同的判断",
+        "为什么分完四象限，重要的事仍可能做不成？",
+        "第一次用，先把未来七天走一遍",
+        "这张表管不了哪些问题？"
+      ],
+      "search_terms": [
+        "忙一天重要的事没动",
+        "任务都说很急",
+        "长期项目总被打断",
+        "四象限分完仍拖延",
+        "没有委托权限",
+        "第二象限约进日历",
+        "忙碌超出可用工时"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "比较方案",
+        "设计行动",
+        "学习执行",
+        "复盘更新"
+      ],
+      "relations": [],
+      "warnings": [
+        "紧急和重要可以同时成立，不能把别人的任务或安全职责自动降级。",
+        "分类不产生拒绝权或委托权，也不能代他人承诺接活。",
+        "同一象限还要比较安全、不可逆损失、依赖、时间和截止点。",
+        "睡眠恢复与关系可能重要；长期超载需要资源与承诺调整，不能只责怪个人排程。"
+      ]
+    }
+  },
+  {
+    "id": "TM-178",
+    "title": "思维模型178：漏斗分析 ——100 份简历只换来 1 个 offer，中间那 99 份去哪了？",
+    "short_name": "思维模型178：漏斗分析 ——100 份简历只换来 1 个 offer，中间那 99 份去哪了？",
+    "path": "references/user-models/TM-178.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060810&idx=2&sn=a852c29058b6eba872aa23d1f9633639&chksm=beabe1f989dc68ef30e97fb936bf00e5f62b804a4fddc6b7df38b590eef859aeddeab163d844#rd",
+    "source_label": "微信公众号完整正文历史归档，2026-12-04复算文件与正文指纹；本轮未重读发表页",
+    "captured_at": "2026-11-23",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "ee8ed54cae8b6c9ea542b27935a474366242c1b7f5dd9ec41a728e2a08f38452",
+    "content_sha256": "ee8ed54cae8b6c9ea542b27935a474366242c1b7f5dd9ec41a728e2a08f38452",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-178.md",
+    "search_terms": [
+      "思维模型178：漏斗分析 ——100 份简历只换来 1 个 offer，中间那 99 份去哪了？"
+    ],
+    "card_sha256": "34f82a70553f075d5addd46a9d24d8d88018895701849fdd263208706c75597a",
+    "card_source_sha256": "ee8ed54cae8b6c9ea542b27935a474366242c1b7f5dd9ec41a728e2a08f38452",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:32:29.282872+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "先固定目标、统计单位、同批对象和步骤规则，再计算相邻转化与流失，区分统计缺口、候选原因与需要验证的改动",
+      "source_sections": [
+        "画漏斗之前，先问：你到底在数人，还是数简历？",
+        "少了 60 份简历的那一步，为什么未必最该先改？",
+        "50% 后面为什么会变成 57%？排在一起的数字，未必是一条漏斗",
+        "看见人停在哪一步，为什么还是不知道原因？",
+        "发现断点之后，下一步到底怎么查？",
+        "什么时候根本不该画漏斗？"
+      ],
+      "search_terms": [
+        "转化掉在哪一步",
+        "人数最多流失不等于最低转化",
+        "分母到底是谁",
+        "点击次数和人数混用",
+        "流程有跳步回流",
+        "未成熟窗口算流失",
+        "漏斗改善是否因果",
+        "并列指标不该画漏斗"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "检查偏差",
+        "解释原因",
+        "设计行动",
+        "复盘更新"
+      ],
+      "relations": [],
+      "warnings": [
+        "同一分母不保证集合嵌套；同一总人数也不证明同一批对象。",
+        "人数/订单/尝试次数不能混作相邻转化率；零分母为不可计算。",
+        "开放入口、跳步和回流须按声明规则统计，不能强装成递减闭合漏斗。",
+        "流失量、流失率和最终完成量不同；最低率不自动决定优先级或原因。",
+        "埋点缺失、等待未结束、主动筛选与真实受阻分开；前后上涨不单独证明改动因果。"
+      ]
+    }
+  },
+  {
+    "id": "TM-179",
+    "title": "思维模型179：SWOT分析 ——英特尔差点被“优势”拖死，你填的SWOT，可能只是过去的身份",
+    "short_name": "思维模型179：SWOT分析 ——英特尔差点被“优势”拖死，你填的SWOT，可能只是过去的身份",
+    "path": "references/user-models/TM-179.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060820&idx=1&sn=7576597310ac2d22c57387ed3be7b417&chksm=beabe1e789dc68f15e0b1bdce1a8a2709e74a41106dd9449a9ffb9a2453542ea1912410a3cca#rd",
+    "source_label": "微信公众号完整正文历史归档，2026-12-04复算文件与正文指纹；本轮未重读发表页",
+    "captured_at": "2026-11-24",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "710731c5a5411e179c1f01cdb83f87ba9726f7cfaaa61314bce1e4ee72d10599",
+    "content_sha256": "710731c5a5411e179c1f01cdb83f87ba9726f7cfaaa61314bce1e4ee72d10599",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-179.md",
+    "search_terms": [
+      "思维模型179：SWOT分析 ——英特尔差点被“优势”拖死，你填的SWOT，可能只是过去的身份"
+    ],
+    "card_sha256": "41c78eb0c3f5fa24ea51d6334abb6065d07be5045f553c3103988286a14cf330",
+    "card_source_sha256": "710731c5a5411e179c1f01cdb83f87ba9726f7cfaaa61314bce1e4ee72d10599",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:30:56.169081+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "四格填满仍不知下一步，或把过去优势当成当前能力；需要围绕具体目标整理内外利弊并形成有条件的候选行动",
+      "source_sections": [
+        "SWOT 能把局面摊开，却不会替你拍板",
+        "360 个因素摆在眼前，先处理哪一条",
+        "表格不会怀旧，填表的人会",
+        "同一个变化，为什么既像机会又像威胁",
+        "四格之后，怎样形成候选方案",
+        "怎样把 SWOT 接进一个可执行的决策流程",
+        "哪些问题，不能只靠 SWOT"
+      ],
+      "search_terms": [
+        "SWOT",
+        "TOWS",
+        "四格填完没结论",
+        "优势是不是过期了",
+        "整理内外部因素",
+        "机会还是威胁",
+        "战略选项",
+        "旧身份",
+        "因素怎么排序"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "比较方案",
+        "设计行动",
+        "复盘更新"
+      ],
+      "relations": [],
+      "warnings": [
+        "四格只分类，不核实事实、不自动排序或产生最优方案。",
+        "内部不等于完全可控；同一因素的利弊依目标、时限和比较基准而变。",
+        "评分感知和配对数量不能替代成本、依赖、权限及收益分析。",
+        "不强凑TOWS四种组合；保留不确定性、实际约束和更新条件。"
+      ]
+    }
+  },
+  {
+    "id": "TM-180",
+    "title": "思维模型180：金字塔原理 ——资料发了一大堆，对方为什么还在问“所以呢”？",
+    "short_name": "思维模型180：金字塔原理 ——资料发了一大堆，对方为什么还在问“所以呢”？",
+    "path": "references/user-models/TM-180.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060835&idx=2&sn=767eea7ea1327f888002fdf57b47e44b&chksm=beabe1d089dc68c6382f11a67ad757c778e860a1a315d3d1b82d93f2367230ef86d24ce691d4#rd",
+    "source_label": "微信公众号完整正文历史归档，2026-12-04复算文件与正文指纹；本轮未重读发表页",
+    "captured_at": "2026-11-25",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "61af5561e360cdd323750bba31ffb77f8768e7c33f1cfccdd0a1849690d44d32",
+    "content_sha256": "61af5561e360cdd323750bba31ffb77f8768e7c33f1cfccdd0a1849690d44d32",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-180.md",
+    "search_terms": [
+      "思维模型180：金字塔原理 ——资料发了一大堆，对方为什么还在问“所以呢”？"
+    ],
+    "card_sha256": "6f5a775f73af1b84591cf98b16ee43c82e52a59521d40f07dec5efe89f7aeae7",
+    "card_source_sha256": "61af5561e360cdd323750bba31ffb77f8768e7c33f1cfccdd0a1849690d44d32",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:30:56.430429+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "材料很多却总被问所以呢，或结论虽在开头但理由散乱；需要把当前回答、支撑和行动条件组织给具体读者",
+      "source_sections": [
+        "先说了结论，对方为什么还是不明白？",
+        "上一层给出回答，下一层必须解释“为什么”",
+        "能并排，不等于能归成一组",
+        "没想清楚全部，也可以给出一个合格回答",
+        "思考结构是金字塔模型，表达不必总从塔尖开始",
+        "结构清楚，也不代表判断正确",
+        "用六个问题，把手上的材料搭成金字塔"
+      ],
+      "search_terms": [
+        "金字塔原理",
+        "资料太多所以呢",
+        "汇报没结论",
+        "结论先行",
+        "以上统下",
+        "理由支撑不上",
+        "同层混类",
+        "有条件的结论",
+        "表达结构",
+        "先听还是先给建议"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "解释原因",
+        "设计行动",
+        "复盘更新"
+      ],
+      "relations": [],
+      "warnings": [
+        "结构不能验证事实或保证判断正确；结论强度不得超过证据。",
+        "同层按逻辑任务归组，不能混放原因、期限与行动。",
+        "不强凑三点或三到七论据；顺序由问题与证据决定。",
+        "情绪支持、关系敏感、共同探索和叙事场合未必开头抛结论。"
+      ]
+    }
+  },
+  {
+    "id": "TM-181",
+    "title": "思维模型181：六顶思考帽——一家人明明在商量一件事，为什么越谈越像在吵架？",
+    "short_name": "思维模型181：六顶思考帽——一家人明明在商量一件事，为什么越谈越像在吵架？",
+    "path": "references/user-models/TM-181.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060845&idx=1&sn=05480526c9dc15e068d5c935647bd317&chksm=beabe1de89dc68c86cc58196f99ec86b2f0c73c8fa34cd84a65cb4f500f979cf21d7bee37678#rd",
+    "source_label": "作者确认完整本地稿，2026-12-04归档；已核对发表目录身份，尚未比对发表页正文",
+    "captured_at": "2026-12-04",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "fa854213ccd01a12cc54a771b0ae6c0871985fea6beebaac21ba7ae3c34ce4cd",
+    "content_sha256": "fa854213ccd01a12cc54a771b0ae6c0871985fea6beebaac21ba7ae3c34ce4cd",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-181.md",
+    "search_terms": [
+      "思维模型181：六顶思考帽——一家人明明在商量一件事，为什么越谈越像在吵架？"
+    ],
+    "card_sha256": "6f9d86c0903c53fefd83e3ef4c235f8905f58ab0300e626551d9d6adb6951f5d",
+    "card_source_sha256": "fa854213ccd01a12cc54a771b0ae6c0871985fea6beebaac21ba7ae3c34ce4cd",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:30:56.696284+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "讨论中的事实、感受、价值、风险和方案相互打断，各人没有回答同一类问题；需要同轮同帽切换并留下下一步",
+      "source_sections": [
+        "六顶思考帽的关键，不是“六个角度”",
+        "真要谈出结果，可以先照这七轮走一遍",
+        "一家人怎样把争吵变成一份行动安排",
+        "最常见的误用，是把帽子固定在人头上",
+        "“我不舒服”和“这件事有风险”，不能混为一谈",
+        "它可能节省时间，但不能拿来保证效果"
+      ],
+      "search_terms": [
+        "六顶思考帽",
+        "同轮同帽",
+        "平行思考",
+        "开会总吵架",
+        "各说各话",
+        "感受和风险混了",
+        "讨论没有结论",
+        "白帽红帽黄帽黑帽绿帽蓝帽",
+        "帽子不是人格"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "比较方案",
+        "设计行动",
+        "协作博弈",
+        "复盘更新"
+      ],
+      "relations": [],
+      "warnings": [
+        "帽子分思考任务而非固定分人；同帽不要求同意。",
+        "红帽感受无需举证，黑帽外部风险须有逻辑依据，事实仍待核实。",
+        "六帽不保证共识、正确或提效；权力恐惧和利益冲突需另处理。",
+        "不强制固定顺序或全部六帽；所有轮次合用总时长并保留收口。",
+        "来源为作者确认本地稿，尚未核对发表页全文或媒体完整性。"
+      ]
+    }
+  },
+  {
+    "id": "TM-182",
+    "title": "思维模型182：双钻模型——90%的人一上来就解决问题，却从没问过真正的问题是什么？",
+    "short_name": "思维模型182：双钻模型——90%的人一上来就解决问题，却从没问过真正的问题是什么？",
+    "path": "references/user-models/TM-182.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060854&idx=1&sn=0221cc89a7992cd03e95c5b4d778f1a2&chksm=beabe1c589dc68d30a5d0eef1f1649b2d76f01bdfd4be9315181f64c7c54d31bbd63d1314d98#rd",
+    "source_label": "作者确认完整本地稿，2026-12-04归档；已核对发表目录身份，尚未比对发表页正文",
+    "captured_at": "2026-12-04",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "04f4b0a1b0823cf36d6d55906ab6cf91d37b26344a548b3ba8094daea786b6be",
+    "content_sha256": "04f4b0a1b0823cf36d6d55906ab6cf91d37b26344a548b3ba8094daea786b6be",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-182.md",
+    "search_terms": [
+      "思维模型182：双钻模型——90%的人一上来就解决问题，却从没问过真正的问题是什么？"
+    ],
+    "card_sha256": "786b8cce43a542d4614c625c748992cb8794d119cabb4b9bc4699c76d50c7d3a",
+    "card_source_sha256": "04f4b0a1b0823cf36d6d55906ab6cf91d37b26344a548b3ba8094daea786b6be",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:35:24.628139+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "需求一开口就是做海报、建系统等办法，尚未弄清谁遇到什么困难；或问题已明确，却没比较其他解法就开始大投入",
+      "source_sections": [
+        "一个提议里，藏着两个问题",
+        "先去问问没报名的家长",
+        "家长读完决定不来，通知也可能改对了",
+        "有人点名要一张地图，该从哪里做起？",
+        "什么时候可以不再往下查？"
+      ],
+      "search_terms": [
+        "双钻模型",
+        "需求写成了解法",
+        "先做海报还是先问用户",
+        "不知道该解决谁的问题",
+        "调研何时停止",
+        "问题收敛后重新想办法"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "比较方案",
+        "设计行动",
+        "复盘更新"
+      ],
+      "relations": [],
+      "warnings": [
+        "四阶段是可回返的工作安排，不要求机械走全流程。",
+        "访谈发现一类困难，不等于知道总体发生率；试读能查误解，不证明报名增长由改稿造成。",
+        "原因已核实且修复明确时直接修复；已有可用服务或收益不足时可停止。",
+        "原文课堂研究的统计显著性叙述存在待核处，不作为双钻有效性的已核实证据。"
+      ]
+    }
+  },
+  {
+    "id": "TM-183",
+    "title": "思维模型183：鱼骨图 ——会上原因写满整块白板，为什么会后问题还是没有解决？",
+    "short_name": "思维模型183：鱼骨图 ——会上原因写满整块白板，为什么会后问题还是没有解决？",
+    "path": "references/user-models/TM-183.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060868&idx=2&sn=af34ca7fa06199a0e2cedb9660835c67&chksm=beabe1b789dc68a14b0c7d91823c9eb1e646235f0bd7c3dacbe2dea292237a72e75dae51beb1#rd",
+    "source_label": "作者确认完整本地稿，2026-12-04归档；已核对发表目录身份，尚未比对发表页正文",
+    "captured_at": "2026-12-04",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "3ddccab2273f3b1f7b4626e4beb632a250b8ac31c86774ce9e718154820858d9",
+    "content_sha256": "3ddccab2273f3b1f7b4626e4beb632a250b8ac31c86774ce9e718154820858d9",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-183.md",
+    "search_terms": [
+      "思维模型183：鱼骨图 ——会上原因写满整块白板，为什么会后问题还是没有解决？"
+    ],
+    "card_sha256": "b7f6f26c6c66511c431ce0ad113543d7dad0b6e17c7205cb4ecea1b1214982ec",
+    "card_source_sha256": "3ddccab2273f3b1f7b4626e4beb632a250b8ac31c86774ce9e718154820858d9",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:35:24.895688+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "同一个异常反复出现，各人提出不同解释，白板列满原因却没有核查；需要把宽泛归因转成可调查的候选",
+      "source_sections": [
+        "原因都写满了白板，为什么还是没真正查清？",
+        "画图之前，先把问题写成一句话",
+        "顺着一根鱼骨，往下问到能查的事",
+        "散会前，约好谁去查、怎么查",
+        "三个动作，最容易把调查带偏"
+      ],
+      "search_terms": [
+        "鱼骨图",
+        "原因写满白板",
+        "开完质量会没人去查",
+        "设备老化责任心不强",
+        "候选原因和证据",
+        "投票选主因"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "解释原因",
+        "设计行动",
+        "复盘更新"
+      ],
+      "relations": [],
+      "warnings": [
+        "图中的连接只表示候选关系，不能证明因果、贡献率或故障概率。",
+        "6M 是提示，不必填满；投票与出现频次可以安排调查，不能判真因。",
+        "同时存在的条件可能交互，不能只选一根骨头当答案。",
+        "病例/记录比例、试验次数和暴露机会要分清；前后变化不能拆出组合干预各自贡献。"
+      ]
+    }
+  },
+  {
+    "id": "TM-184",
+    "title": "思维模型184：能力圈 ——巴菲特卖IBM、买苹果，他当时的判断依据是什么？",
+    "short_name": "思维模型184：能力圈 ——巴菲特卖IBM、买苹果，他当时的判断依据是什么？",
+    "path": "references/user-models/TM-184.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060881&idx=2&sn=d242f241c101fd87f4560965f20913ca&chksm=beabe1a289dc68b47b40a86c2febce67d0991c6890a41cb491d38371ac2df36c9d485b88281a#rd",
+    "source_label": "作者确认完整本地稿，2026-12-04归档；已核对发表目录身份，尚未比对发表页正文",
+    "captured_at": "2026-12-04",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "31a9fbabd49fe6e2bdb769d9d7c1cb642e1667beb42325443f436cd0d178a306",
+    "content_sha256": "31a9fbabd49fe6e2bdb769d9d7c1cb642e1667beb42325443f436cd0d178a306",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-184.md",
+    "search_terms": [
+      "思维模型184：能力圈 ——巴菲特卖IBM、买苹果，他当时的判断依据是什么？"
+    ],
+    "card_sha256": "95683cf716fe5f2545f860f575ce345a619b436d14e6102f29c561388b6e975f",
+    "card_source_sha256": "31a9fbabd49fe6e2bdb769d9d7c1cb642e1667beb42325443f436cd0d178a306",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:35:25.174201+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "因为多年经验、熟悉感或成功印象就想拍板，但不清楚自己能评估哪部分；关键条件变化后需要判断自己做、补资料还是请人",
+      "source_sections": [
+        "巴菲特、芒格、李录都在说：能力圈划的是判断力，不是干得久",
+        "同样说“答不了”：是缺资料，还是碰到了能力圈边界？",
+        "同一个决定拆成三格：哪部分自己拍板，哪部分该请人？",
+        "下次打不着火、拿不准时，把这四步走一遍"
+      ],
+      "search_terms": [
+        "能力圈",
+        "干了很多年也不敢判断",
+        "熟悉不等于理解",
+        "缺资料还是不会判断",
+        "把决定拆成三格",
+        "什么时候请专家",
+        "经验过期"
+      ],
+      "decision_stage": [
+        "检查偏差",
+        "界定问题",
+        "比较方案",
+        "设计行动",
+        "复盘更新"
+      ],
+      "relations": [],
+      "warnings": [
+        "圈内不保证正确，会解释机制也不证明已有预测能力。",
+        "执行经验、熟悉、兴趣和舒适感不能替代同类判断的反馈。",
+        "缺本次数据与缺评价方法不同；请专家后仍要核其范围、依据和不确定性。",
+        "原稿 Dexter 年份和损失归属有已存事实提示，派生工具不沿用。"
+      ]
+    }
+  },
+  {
+    "id": "TM-185",
+    "title": "思维模型185：帕累托效应 ——你一柜子衣服，常穿的为什么还是那几件？",
+    "short_name": "思维模型185：帕累托效应 ——你一柜子衣服，常穿的为什么还是那几件？",
+    "path": "references/user-models/TM-185.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060893&idx=2&sn=8e5e16dbb82f6c5819cadcb5086a058e&chksm=beabe1ae89dc68b8121bfd6303fa98620b1b23b92736d3c68e8841adbd772e517d7b6d69136b#rd",
+    "source_label": "作者确认完整本地稿，2026-12-04归档；已核对发表目录身份，尚未比对发表页正文",
+    "captured_at": "2026-12-04",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "8a511a9285960a87a9ce53f55718d09787bcc8f05d08faa3a9167c4397880456",
+    "content_sha256": "8a511a9285960a87a9ce53f55718d09787bcc8f05d08faa3a9167c4397880456",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-185.md",
+    "search_terms": [
+      "思维模型185：帕累托效应 ——你一柜子衣服，常穿的为什么还是那几件？"
+    ],
+    "card_sha256": "360e480d03c910c544d2a8e0538f05264de9fa148b8af9d3ddd8dc7e2d7e0773",
+    "card_source_sha256": "8a511a9285960a87a9ce53f55718d09787bcc8f05d08faa3a9167c4397880456",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:35:25.445873+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "时间、费用、使用次数或问题频次可能集中在少数项目，想决定先查哪里以及资源从哪里挪；需要区分高份额、可改性与重要性",
+      "source_sections": [
+        "为什么少数几件事，就决定了大部分结果？",
+        "几十笔开销里，哪几笔在吃掉你的预算？",
+        "你的一天时间，大半花在哪儿？",
+        "用得少的那八成，真的可以不管吗？",
+        "看完之后，你打算少给哪一块、多给哪一块？"
+      ],
+      "search_terms": [
+        "帕累托效应",
+        "二八法则",
+        "力气分散",
+        "大头花在哪里",
+        "支出排序",
+        "累计份额",
+        "低频但重要",
+        "排名不等于优先级"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "比较方案",
+        "设计行动",
+        "复盘更新"
+      ],
+      "relations": [],
+      "warnings": [
+        "80/20不是预设比例；无明显集中也应如实报告。",
+        "份额不是因果贡献、价值或追加投入回报；高消耗项目与真正瓶颈不同。",
+        "同一期间同一计量口径，项目数量份额与结果份额分母不同；总量为0时不算份额。",
+        "低频高后果、服务承诺及必要依赖不能因排名低而删除。",
+        "库存存量资金与期间消耗金额不得混算；银行资产集中不能直接推出利润贡献或服务分配。"
+      ]
+    }
+  },
+  {
+    "id": "TM-186",
+    "title": "思维模型186：最小可行产品 ——想了半年的点子，值得花两个月开发吗？",
+    "short_name": "思维模型186：最小可行产品 ——想了半年的点子，值得花两个月开发吗？",
+    "path": "references/user-models/TM-186.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060911&idx=2&sn=50f1359228a6fca39c611a06ed15b4c0&chksm=beabe19c89dc688a012712e60a369ad3f937d5f178d9656349fbf755c36ede776173c14f63fc#rd",
+    "source_label": "作者确认完整本地稿，2026-12-04归档；已核对发表目录身份，尚未比对发表页正文",
+    "captured_at": "2026-12-04",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "5f49a1e387d3ffd70c136c5287fe45581c87ac71b858b104ce4afe5d5573c4ef",
+    "content_sha256": "5f49a1e387d3ffd70c136c5287fe45581c87ac71b858b104ce4afe5d5573c4ef",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-186.md",
+    "search_terms": [
+      "思维模型186：最小可行产品 ——想了半年的点子，值得花两个月开发吗？"
+    ],
+    "card_sha256": "e993b431ff92f67c32c99028fa1b1d65af9de1e4ea0ef5524e256ef327583686",
+    "card_source_sha256": "5f49a1e387d3ffd70c136c5287fe45581c87ac71b858b104ce4afe5d5573c4ef",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:35:25.728215+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "想法搁置很久或准备投入开发，但关键需求与用户行为尚未验证；想知道最少做到哪里才足以决定下一笔投入",
+      "source_sections": [
+        "还没写程序，拿什么给同事试？",
+        "后台全靠手工，也算最小可行产品吗？",
+        "Dropbox 和 Zappos 的 MVP 为什么差这么远？",
+        "用 MVP 模型之前，先回答三个问题",
+        "MVP 里哪些环节，一省就出事？"
+      ],
+      "search_terms": [
+        "MVP",
+        "最小可行产品",
+        "想了半年还没做",
+        "要不要先开发两个月",
+        "手工试做",
+        "点赞不等于采用",
+        "验证关键假设",
+        "幕后人力成本"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "预测判断",
+        "比较方案",
+        "设计行动",
+        "复盘更新"
+      ],
+      "relations": [],
+      "warnings": [
+        "精简功能不是定义，必须说清本轮要检验的假设。",
+        "报名、使用、付费、复用和净收益分别证明不同层次。",
+        "未使用要查接触/可用性/时点等替代解释，不能直接判没有需求。",
+        "手工可验证价值但不能证明自动化可靠或规模经济；双方成本都计入。",
+        "试验不减免权限、安全和真实承诺；一次通过不授权大额开发。"
+      ]
+    }
+  },
+  {
+    "id": "TM-187",
+    "title": "思维模型187：黄金圈 ——乔布斯那支不讲任何参数的广告，为什么反而更能让人记住苹果？",
+    "short_name": "思维模型187：黄金圈 ——乔布斯那支不讲任何参数的广告，为什么反而更能让人记住苹果？",
+    "path": "references/user-models/TM-187.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060925&idx=2&sn=0f9ffbe304ceac60611b4fcf49b80396&chksm=beabe18e89dc6898d3c1eaccad323d6924d2b8807b45e93097142344f0fdd2453f62368f9b91#rd",
+    "source_label": "作者确认完整本地稿，2026-12-04归档；已核对发表目录身份，尚未比对发表页正文",
+    "captured_at": "2026-12-04",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "13645db1b0846fbd97f8985c792498952003d4b5e308ee4258de04ade7c12142",
+    "content_sha256": "13645db1b0846fbd97f8985c792498952003d4b5e308ee4258de04ade7c12142",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-187.md",
+    "search_terms": [
+      "思维模型187：黄金圈 ——乔布斯那支不讲任何参数的广告，为什么反而更能让人记住苹果？"
+    ],
+    "card_sha256": "bbabb702c80ae6127045dccc9d4be59f580b4d02d4e8e93476e106cda08dd0ff",
+    "card_source_sha256": "13645db1b0846fbd97f8985c792498952003d4b5e308ee4258de04ade7c12142",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:35:26.003738+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "列了很多事项与方法却说不清为何值得做，或者两项动作争资源而没有一致的取舍依据",
+      "source_sections": [
+        "同一件事，为什么先讲“为什么要做”的人更容易被听进去？",
+        "写出“年轻人值得更好未来”，为什么做海报时还是不知道印哪句话？",
+        "去学校贴海报，出发前为什么先答三个问题？",
+        "报名的人还是少，该多印海报还是先改一句话？",
+        "再进会议室，方案第一页到底该写什么？"
+      ],
+      "search_terms": [
+        "黄金圈",
+        "WHY HOW WHAT",
+        "为什么做这件事",
+        "方案很厚却没方向",
+        "使命口号太空",
+        "理由能不能改变取舍",
+        "先讲为什么"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "比较方案",
+        "设计行动"
+      ],
+      "relations": [],
+      "warnings": [
+        "是目的与行动的检查工具，不是先说WHY必然说服对方的因果定律。",
+        "不采用边缘脑负责所有决策、新皮层不管决策的脑区故事。",
+        "真实目的不能由揣测老板或听众动机代替；目的相同也可能有预算、权益或方法分歧。",
+        "理念不能替代质量、证据、预算、可行性或他人同意。"
+      ]
+    }
+  },
+  {
+    "id": "TM-188",
+    "title": "思维模型188：耶克斯—多德森定律 ——为什么孩子抄生字时你催一句有用，换成应用题反而更慢呢？",
+    "short_name": "思维模型188：耶克斯—多德森定律 ——为什么孩子抄生字时你催一句有用，换成应用题反而更慢呢？",
+    "path": "references/user-models/TM-188.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060934&idx=1&sn=d9a6982a2ad4575dec902282c05d4b88&chksm=beabe17589dc686321647edf5650907bbec59718934283aca3a96ad1e38a40292ac9ad79f26a#rd",
+    "source_label": "作者确认完整本地稿，2026-12-04归档；已核对发表目录身份，尚未比对发表页正文",
+    "captured_at": "2026-12-04",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "11815325c00e33a0eb2aeac5ed596aa7217aee53dd4faeaa8cc1024ec2b1f441",
+    "content_sha256": "11815325c00e33a0eb2aeac5ed596aa7217aee53dd4faeaa8cc1024ec2b1f441",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-188.md",
+    "search_terms": [
+      "思维模型188：耶克斯—多德森定律 ——为什么孩子抄生字时你催一句有用，换成应用题反而更慢呢？"
+    ],
+    "card_sha256": "affd434f0156e6e348df2b73c94e17901718d008f8bf749210b24eb4a4feee13",
+    "card_source_sha256": "11815325c00e33a0eb2aeac5ed596aa7217aee53dd4faeaa8cc1024ec2b1f441",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:35:26.271615+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "正想继续催人或逼自己，却不知道卡住来自动员不足、未学会、缺信息、打断还是疲劳；需要按任务状态调整支持并兼看速度与质量",
+      "source_sections": [
+        "小鼠走错就被电击，刺激越强学得越快吗？",
+        "孩子抄写停了笔，是该提醒还是再等等？",
+        "同事迟迟没交方案，再问一次进度有用吗？",
+        "孩子想题忘了时间，能说明压力刚刚好吗？"
+      ],
+      "search_terms": [
+        "耶克斯多德森",
+        "越催越慢",
+        "难题一催就乱",
+        "知道下一步吗",
+        "缺信息还是压力大",
+        "简单任务也会错",
+        "速度和正确率"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "解释原因",
+        "设计行动",
+        "学习执行",
+        "复盘更新"
+      ],
+      "relations": [],
+      "warnings": [
+        "倒U不是每个人每种任务的已知曲线；不能估算个人最佳压力分数。",
+        "原实验刺激强度、学习习惯指标与日常动机、压力、绩效不同。",
+        "任务熟练程度与错误后果分开；熟练不意味着可任意加压。",
+        "先排查不会做、缺信息、疲劳与打断；停笔或沉浸不足以诊断压力。",
+        "不可通过羞辱、恐吓、剥夺休息或危险任务测试峰值。"
+      ]
+    }
+  },
+  {
+    "id": "TM-189",
+    "title": "思维模型189：PDCA循环 ——你每周都收拾房间，为什么下周还是老样子？",
+    "short_name": "思维模型189：PDCA循环 ——你每周都收拾房间，为什么下周还是老样子？",
+    "path": "references/user-models/TM-189.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060944&idx=1&sn=7a7918df0214a5201724898068bedec9&chksm=beabe16389dc687526f6d1687850247dc0d17678f4aa1d984b2eeab6f55aa47777b277e615b2#rd",
+    "source_label": "作者确认完整本地稿，2026-12-04归档；已核对发表目录身份，尚未比对发表页正文",
+    "captured_at": "2026-12-04",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "f04ec8fbfd15ad82bc686116ae563a85169945e248a5d58adc9b6c79b6284e90",
+    "content_sha256": "f04ec8fbfd15ad82bc686116ae563a85169945e248a5d58adc9b6c79b6284e90",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-189.md",
+    "search_terms": [
+      "思维模型189：PDCA循环 ——你每周都收拾房间，为什么下周还是老样子？"
+    ],
+    "card_sha256": "11c52b2d9408ea02f2a2b88bf14f20a19c300c19f90e481c004a3f2d2aab0637",
+    "card_source_sha256": "f04ec8fbfd15ad82bc686116ae563a85169945e248a5d58adc9b6c79b6284e90",
+    "card_status": "source_reviewed",
+    "card_revision": 1,
+    "card_registered_at": "2026-12-04T15:35:26.541675+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "重复补救同一个问题却没有留下改善，或一个改动已试用但不知该保留、调整还是停止",
+      "source_sections": [
+        "明明收拾干净了，为什么还是看不出问题在哪？",
+        "三台设备只改一台，这算执行到位了吗？",
+        "过期食物扔少了，为什么跑超市更勤了？",
+        "试了两个周六，下周还照这个办法做吗？"
+      ],
+      "search_terms": [
+        "PDCA",
+        "每周收拾还会乱",
+        "只执行没检查",
+        "检查不是看一个数",
+        "改动没做还是做了没用",
+        "改进转移了问题",
+        "下轮怎么办"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "设计行动",
+        "学习执行",
+        "复盘更新"
+      ],
+      "relations": [],
+      "warnings": [
+        "Check包括回看实施、分析结果与学习，不只核一个数字。",
+        "动作完成不等于效果，没实施与实施但无效应分开。",
+        "比较同口径结果及暴露分母，不能把数量少直接说成风险下降。",
+        "观察副作用与问题转移；一次前后比较不能证明因果。",
+        "单次项目内部也可循环；应看有无可检验和更新的环节，不以是否重复排除。"
+      ]
+    }
+  },
+  {
+    "id": "TM-190",
+    "title": "思维模型190：局部最优与全局最优 ——减肥，体重三个月没有变化，是不够自律，还是只把同一类办法试了一遍又一遍？",
+    "short_name": "思维模型190：局部最优与全局最优 ——减肥，体重三个月没有变化，是不够自律，还是只把同一类办法试了一遍又一遍？",
+    "path": "references/user-models/TM-190.md",
+    "html_path": null,
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060954&idx=1&sn=22dedd5f34db2cabbf18478dd4af896f&chksm=beabe16989dc687f5f8c56f3f7575a98475a6dc22a586b151764d66111afd7a3ee49f01abd31#rd",
+    "source_label": "作者确认完整本地稿，2026-12-04归档；已核对发表目录身份，尚未比对发表页正文",
+    "captured_at": "2026-12-04",
+    "source_format": "user_provided_utf8",
+    "source_sha256": "7a38c159c66f87ca1b9f1aac82b6d543ee6705adb405bcb6fd730cf6eab333b5",
+    "content_sha256": "7a38c159c66f87ca1b9f1aac82b6d543ee6705adb405bcb6fd730cf6eab333b5",
+    "html_sha256": null,
+    "content_status": "source_archived",
+    "card_path": "references/cards/TM-190.md",
+    "search_terms": [
+      "思维模型190：局部最优与全局最优 ——减肥，体重三个月没有变化，是不够自律，还是只把同一类办法试了一遍又一遍？"
+    ],
+    "card_sha256": "79ece37178a6d15e97097051ce9bb723194d6fb171c4475fc2fd979ee20e0ce8",
+    "card_source_sha256": "7a38c159c66f87ca1b9f1aac82b6d543ee6705adb405bcb6fd730cf6eab333b5",
+    "card_status": "source_reviewed",
+    "card_revision": 2,
+    "card_registered_at": "2026-12-04T15:36:40.061667+00:00",
+    "card_version": "0.1",
+    "card_metadata": {
+      "trigger": "反复微调同一类办法后说所有方案都试过了，或用局部指标改善宣称整体最优；需要核对目标、可行域和比较范围",
+      "source_sections": [
+        "站在山顶往下看，你怎么知道远处没有更高的山？",
+        "每一步都往高处走，为什么会错过更高的山？",
+        "每次只改一样，为什么会漏掉更省的买法？",
+        "“都试过了”这句话，先要过哪两道关？",
+        "看到了更便宜的那一格，为什么还是选回老办法？"
+      ],
+      "search_terms": [
+        "局部最优",
+        "全局最优",
+        "能试的都试过了",
+        "只在同一方向加码",
+        "邻域是什么",
+        "组合方案漏了一格",
+        "最优和够好",
+        "搜索也有成本"
+      ],
+      "decision_stage": [
+        "界定问题",
+        "检查偏差",
+        "比较方案",
+        "设计行动"
+      ],
+      "relations": [],
+      "warnings": [
+        "同一定义下全局最优也是局部最优；局部可能也是全局，但不能仅凭局部推出全局。",
+        "只试几次没有改善不证明局部最优，更不证明全局最优。",
+        "换目标不是扩大搜索范围；部门指标不同也不自动构成数学局部/全局关系。",
+        "看到瓶颈不证明当前安排已局部最优；换几个类别也不意味着穷尽可行域。",
+        "搜索、切换和过渡成本与真实约束要计入，可接受够好方案而不伪称最优。"
+      ]
+    }
   }
 ]

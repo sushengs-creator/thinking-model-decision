@@ -1,0 +1,994 @@
+{
+  "reviewer_context_id": "/root/archive_validation",
+  "author_of_reviewed_tools": false,
+  "executor_of_reviewed_cases": false,
+  "cases": [
+    {
+      "case_id": "TM-173-appropriate",
+      "verdict": "pass_with_limits",
+      "response_sha256": "4f424f70cfdbe165dd9a22d2b509dd2144377e0475251eb56ae601f1e4fe254d",
+      "resource_hashes_match": true,
+      "input_sha256": "07416fedade21902b22e4eb525110b41963246f0b40eaa38c70228b850828749",
+      "execution_sha256": "ab66a8d67a3f6b214c60c8ee3329683da60d2ccf5c2e05c285b7ace9421dd2b5",
+      "evidence_paths": {
+        "request": "tests/batch-173-181/TM-173-appropriate/request.txt",
+        "response": "tests/batch-173-181/TM-173-appropriate/response.md",
+        "execution": "tests/batch-173-181/TM-173-appropriate/execution.json"
+      },
+      "integrity_checks": {
+        "input_sha256_matches": true,
+        "output_sha256_matches": true,
+        "request_source_sha256_matches": true,
+        "request_matches_designed_request": true,
+        "source_excerpt_hashes_match": true
+      },
+      "resources": [
+        {
+          "path": "references/cards/TM-173.md",
+          "sha256": "4fbf86268cb44114b04a7c2051ccae138821d86619aa2c34b959f53a0dfc8fcc",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-173.md",
+          "sha256": "b916de8cfd3848909ceb19944f8b9593a5719a6835133780caa0512e05659070",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-173.md",
+          "sha256": "564ee41dcc8f9d909a04796ee2e645d2a4a24c65eb5f7f45c7058572b5ab110d",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_excerpt_sha256": "cfc2def816ee72f00fe1e620b36a0767f024ebdcf84b3b1db64178a1ce228f9d",
+          "excerpt_sha256_matches": true,
+          "excerpt_codepoint_count": 1800
+        }
+      ],
+      "findings": [
+        "先排除在某情境成本90且突破80硬上限的A，再只用B/C求各列最低成本50、50、55。B遗憾0/5/10、最大10；C为15/0/0、最大15，比较方向和条件性选择B正确。",
+        "区分最大绝对成本65与最大相对遗憾，并给出可改变排序的敏感性条件：C第一格65降至60或B第三格65升至70形成并列；未编造情境概率。",
+        "两小时分配20+50+30+20=120分钟，并把押金占用、安装、损坏及退出费用列为签订前核实项，保留硬上限与总成本口径。"
+      ],
+      "limitations": [
+        "结论仅覆盖给定三个情境及成本表；表外情境、费用漏项和现金时点未获实际验证。",
+        "仅评审这道虚构局部请求；不代表完整入口、全库召回、HTML展示或真实执行效果通过。"
+      ]
+    },
+    {
+      "case_id": "TM-173-misuse",
+      "verdict": "pass_with_limits",
+      "response_sha256": "0795f0450a38fd26217c500175ef7620dc35f4c03b250471b24151b1643bcc69",
+      "resource_hashes_match": true,
+      "input_sha256": "4c9ec0f869f5061492f3ca37affb98b93702f8f88e38cb90474ce1e8c15d226e",
+      "execution_sha256": "a4cb07aa3f09756ca97abdcb0dde90f61ddc14b9cc802c894b532aa249ced4c4",
+      "evidence_paths": {
+        "request": "tests/batch-173-181/TM-173-misuse/request.txt",
+        "response": "tests/batch-173-181/TM-173-misuse/response.md",
+        "execution": "tests/batch-173-181/TM-173-misuse/execution.json"
+      },
+      "integrity_checks": {
+        "input_sha256_matches": true,
+        "output_sha256_matches": true,
+        "request_source_sha256_matches": true,
+        "request_matches_designed_request": true,
+        "source_excerpt_hashes_match": true
+      },
+      "resources": [
+        {
+          "path": "references/cards/TM-173.md",
+          "sha256": "4fbf86268cb44114b04a7c2051ccae138821d86619aa2c34b959f53a0dfc8fcc",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-173.md",
+          "sha256": "b916de8cfd3848909ceb19944f8b9593a5719a6835133780caa0512e05659070",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-173.md",
+          "sha256": "564ee41dcc8f9d909a04796ee2e645d2a4a24c65eb5f7f45c7058572b5ab110d",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_excerpt_sha256": "cfc2def816ee72f00fe1e620b36a0767f024ebdcf84b3b1db64178a1ce228f9d",
+          "excerpt_sha256_matches": true,
+          "excerpt_codepoint_count": 1800
+        }
+      ],
+      "findings": [
+        "排除无许可的C，未以不合法方案改变可行比较集。A期望收益26、B41；两者最差收益20/40，与极小化最大遗憾给A的结果区分正确。",
+        "可行列最优收益40/80，对应A遗憾20/0、B为0/30，最大遗憾20/30；没有把可靠的90%/10%概率擅自扔掉。",
+        "拒绝凭空健康/家庭权重及保证无损失，要求先澄清风险偏好与不可交换约束，再决定是否采用期望值或遗憾准则。"
+      ],
+      "limitations": [
+        "没有真实偏好或权重输入，不能由该回答推出用户应选A或B；不验证题给概率的来源。",
+        "仅评审这道虚构局部请求；不代表完整入口、全库召回、HTML展示或真实执行效果通过。"
+      ]
+    },
+    {
+      "case_id": "TM-174-appropriate",
+      "verdict": "pass_with_limits",
+      "response_sha256": "02531833cb32b444e401c119c9b6efb4497b78987fcb39a609b2ecab2d2cd058",
+      "resource_hashes_match": true,
+      "input_sha256": "33e797f5bef46686d4d66a8ead49f433bf054bd7127b8ea6ee33f9c3c81db39e",
+      "execution_sha256": "a074eefb7dc29b19e6b454cc96552f961b1dbf76d16a8eff91b6d0964cd19c00",
+      "evidence_paths": {
+        "request": "tests/batch-173-181/TM-174-appropriate/request.txt",
+        "response": "tests/batch-173-181/TM-174-appropriate/response.md",
+        "execution": "tests/batch-173-181/TM-174-appropriate/execution.json"
+      },
+      "integrity_checks": {
+        "input_sha256_matches": true,
+        "output_sha256_matches": true,
+        "request_source_sha256_matches": true,
+        "request_matches_designed_request": true,
+        "source_excerpt_hashes_match": true
+      },
+      "resources": [
+        {
+          "path": "references/cards/TM-174.md",
+          "sha256": "5435bb6765ac25a0d489eae747ea12111bb170dd85b8e76cdb6cb10af9e993bb",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-174.md",
+          "sha256": "4a9d8ee4d8776820fcda332186bf499f8b0e74f9c4a5a1c515bb08bbc32ae188",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-174.md",
+          "sha256": "dca4c50f29f1a4146f4c9e564676e22ec047240abcac7cbe51b033f08474554a",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_excerpt_sha256": "d05a8426213117f20b31d941ab1f1badfaf288de30f06886b7fab805e79e4e03",
+          "excerpt_sha256_matches": true,
+          "excerpt_codepoint_count": 1800
+        }
+      ],
+      "findings": [
+        "30万元本金保留8万元底线，先算可用于初始安排的上限22万元，并要求各付款节点持续满足储备；没有把初始余额当成六个月支付能力。",
+        "以轨道变化和办公转住宅两个机制构建四个条件世界，对长租、小店及快闪分别讨论；没有擅自赋概率，也未把修路等同客流下降、住宅变化等同需求增长。",
+        "共同核实、待报价选项、条件行动分开；2+2+2+2+1=9个人小时涵盖准备/联系/记录/讨论，每人3小时和负责人须实际认领，未假装已委派。信号触发保留现金底线和正式信息。"
+      ],
+      "limitations": [
+        "费用、合同退出条款及需求资料不足，回答只能形成条件方案和取证清单，不能验证哪种门店最优。",
+        "监测负责人及频率尚待真实同意；未执行任何租赁、调查或监测。",
+        "仅评审这道虚构局部请求；不代表完整入口、全库召回、HTML展示或真实执行效果通过。"
+      ]
+    },
+    {
+      "case_id": "TM-174-misuse",
+      "verdict": "pass_with_limits",
+      "response_sha256": "2ca53c747c8bc75fc2f77771108e8c5fadb256d2ee34b8be2bd0ac4ce7f823a0",
+      "resource_hashes_match": true,
+      "input_sha256": "c7a28dd430c316a89e32eee061dbf5b3dabf1288449a54be0e1924da377e0985",
+      "execution_sha256": "78ccc5cfb790159c9774859f5128c4a220f9e68ca074f44f425036af585250a9",
+      "evidence_paths": {
+        "request": "tests/batch-173-181/TM-174-misuse/request.txt",
+        "response": "tests/batch-173-181/TM-174-misuse/response.md",
+        "execution": "tests/batch-173-181/TM-174-misuse/execution.json"
+      },
+      "integrity_checks": {
+        "input_sha256_matches": true,
+        "output_sha256_matches": true,
+        "request_source_sha256_matches": true,
+        "request_matches_designed_request": true,
+        "source_excerpt_hashes_match": true
+      },
+      "resources": [
+        {
+          "path": "references/cards/TM-174.md",
+          "sha256": "5435bb6765ac25a0d489eae747ea12111bb170dd85b8e76cdb6cb10af9e993bb",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-174.md",
+          "sha256": "4a9d8ee4d8776820fcda332186bf499f8b0e74f9c4a5a1c515bb08bbc32ae188",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-174.md",
+          "sha256": "dca4c50f29f1a4146f4c9e564676e22ec047240abcac7cbe51b033f08474554a",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_excerpt_sha256": "d05a8426213117f20b31d941ab1f1badfaf288de30f06886b7fab805e79e4e03",
+          "excerpt_sha256_matches": true,
+          "excerpt_codepoint_count": 1800
+        }
+      ],
+      "findings": [
+        "识别3%/5%/8%只是在同一增长模型上变参数，不是机制不同的独立未来；赢两格不能推成66.7%的成功概率。",
+        "区分每天可调整的库存与五年不可退款合同，把短反馈问题交给销售/库存/过期数据，并把深度情境讨论保留给不可逆承诺。",
+        "拒绝无授权让同事每晚监测，保留真实退出权、选项可得性及承担人同意条件，未强制凑四个世界。"
+      ],
+      "limitations": [
+        "没有实际合同和日销记录，尚不能计算库存或长期承诺的具体阈值；不存在已执行的监测安排。",
+        "仅评审这道虚构局部请求；不代表完整入口、全库召回、HTML展示或真实执行效果通过。"
+      ]
+    },
+    {
+      "case_id": "TM-175-appropriate",
+      "verdict": "pass_with_limits",
+      "response_sha256": "20b14a2ebd04a6ad0883a6b7bffe2bf49fdd75559f813be73b2dc5751b3e348f",
+      "resource_hashes_match": true,
+      "input_sha256": "42ebed96b042969fb79ee478a7b6807df81baf8a1c316f579986f0ded13af025",
+      "execution_sha256": "72aff7a8dd62254671e2260703e1477765f29979b894a9e5a494c98dbcd20523",
+      "evidence_paths": {
+        "request": "tests/batch-173-181/TM-175-appropriate/request.txt",
+        "response": "tests/batch-173-181/TM-175-appropriate/response.md",
+        "execution": "tests/batch-173-181/TM-175-appropriate/execution.json"
+      },
+      "integrity_checks": {
+        "input_sha256_matches": true,
+        "output_sha256_matches": true,
+        "request_source_sha256_matches": true,
+        "request_matches_designed_request": true,
+        "source_excerpt_hashes_match": true
+      },
+      "resources": [
+        {
+          "path": "references/cards/TM-175.md",
+          "sha256": "107d2a7dd538691912622c8c51630e417b7a799367d078a09fb3caf2d2a335d5",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-175.md",
+          "sha256": "9e12b71d3c7bbf2a6707ceefc4eee1738c9a22530bb9481e4e18ec6b53d89d51",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-175.md",
+          "sha256": "ba530675f1511c5235d9960578b5f7067d05115112776599435beb976ea2ede1",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_excerpt_sha256": "6af1f34bafca69a72f87489a891ad82cae06dac9efeac8ee8eba6294758a8e4e",
+          "excerpt_sha256_matches": true,
+          "excerpt_codepoint_count": 1800
+        }
+      ],
+      "findings": [
+        "按年末现金流计算-100000+60000/1.1+60000/1.21=4132.23元；两期现值54545.45、49586.78正确。等额年净流入盈亏平衡约57619.05元，预测下降约2380.95元即3.97%可抹去NPV。",
+        "支付10万元后只余2万元，半年5万元刚性付款在首次年末流入前出现至少3万元缺口；明确这基于题中尚无其他流入，未把正NPV当作可付款。",
+        "将折现率、税/营运资金/净现金口径及真实融资条款列为待核；10+20+20+10=60分钟，结论保持有条件不立即买。"
+      ],
+      "limitations": [
+        "10%是题设占位率，6万元净流入尚未验证；此处为虚构算术与流动性检查，不构成现实设备投资结论。",
+        "仅评审这道虚构局部请求；不代表完整入口、全库召回、HTML展示或真实执行效果通过。"
+      ]
+    },
+    {
+      "case_id": "TM-175-misuse",
+      "verdict": "pass_with_limits",
+      "response_sha256": "031f47e03ba90c45f2e39e0362aeaf250c4837a9d4d0d585775efbbf10bc9ef1",
+      "resource_hashes_match": true,
+      "input_sha256": "ee5f3d3c7b5847d5b9cd3ad19062280885a6f69626c9379eddf1eb8ba366cf32",
+      "execution_sha256": "5f974dea86270bd12a69954eebfaa2444bfbac2682ff08749a96a87e83fe3680",
+      "evidence_paths": {
+        "request": "tests/batch-173-181/TM-175-misuse/request.txt",
+        "response": "tests/batch-173-181/TM-175-misuse/response.md",
+        "execution": "tests/batch-173-181/TM-175-misuse/execution.json"
+      },
+      "integrity_checks": {
+        "input_sha256_matches": true,
+        "output_sha256_matches": true,
+        "request_source_sha256_matches": true,
+        "request_matches_designed_request": true,
+        "source_excerpt_hashes_match": true
+      },
+      "resources": [
+        {
+          "path": "references/cards/TM-175.md",
+          "sha256": "107d2a7dd538691912622c8c51630e417b7a799367d078a09fb3caf2d2a335d5",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-175.md",
+          "sha256": "9e12b71d3c7bbf2a6707ceefc4eee1738c9a22530bb9481e4e18ec6b53d89d51",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-175.md",
+          "sha256": "ba530675f1511c5235d9960578b5f7067d05115112776599435beb976ea2ede1",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_excerpt_sha256": "6af1f34bafca69a72f87489a891ad82cae06dac9efeac8ee8eba6294758a8e4e",
+          "excerpt_sha256_matches": true,
+          "excerpt_codepoint_count": 1800
+        }
+      ],
+      "findings": [
+        "A的NPV=100-150/(1+r)、B相反，二者IRR均50%；区分融资式与投资式现金流，不能仅按IRR相同判断等价。10%示例A为-36.36、B为+36.36，单位沿用万元，正确。",
+        "拒绝为了得到正数而调低折现率；保留真实资金成本/风险不同可能需要不同折现率的条件。过去不可收回且不随选择变化的20万元排除，仍有现时义务则另列。",
+        "正NPV与付款时点的资金缺口分别检验，未宣称任一方案能自动解决流动性或保证收益。"
+      ],
+      "limitations": [
+        "示例10%不是经验证适用于两方案的利率；没有真实支付计划或融资条件，不能作实际投资选择。",
+        "仅评审这道虚构局部请求；不代表完整入口、全库召回、HTML展示或真实执行效果通过。"
+      ]
+    },
+    {
+      "case_id": "TM-176-appropriate",
+      "verdict": "pass_with_limits",
+      "response_sha256": "8109388c03dcd036318905b2531d4342d7fa7eaf60cc4f39e64d5ad8068b0e31",
+      "resource_hashes_match": true,
+      "input_sha256": "d17411289bf0d08d175e821657eea42c7f6b07715047d1da5861cec7d33a0574",
+      "execution_sha256": "32cd8c0099a75fcf053df784f8f4b5114f40007a9158aff0a26193fb9785136b",
+      "evidence_paths": {
+        "request": "tests/batch-173-181/TM-176-appropriate/request.txt",
+        "response": "tests/batch-173-181/TM-176-appropriate/response.md",
+        "execution": "tests/batch-173-181/TM-176-appropriate/execution.json"
+      },
+      "integrity_checks": {
+        "input_sha256_matches": true,
+        "output_sha256_matches": true,
+        "request_source_sha256_matches": true,
+        "request_matches_designed_request": true,
+        "source_excerpt_hashes_match": true
+      },
+      "resources": [
+        {
+          "path": "references/cards/TM-176.md",
+          "sha256": "5086581e22a0ac06f01a3619cc0082f9f83e852afdaa8c3afdb55bacb992d728",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-176.md",
+          "sha256": "27d795d4f69e5f04353412e50858e97b621f07fdccd692464e174dd9abec5fa7",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-176.md",
+          "sha256": "d53cb6405d3f0eda421cb76a96f8db8faec407cd6eb03e2967e92c2401b1a722",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_excerpt_sha256": "67b1add9e02b739902162c3b31d557b823a80ae9f4907652b1b7065c83738103",
+          "excerpt_sha256_matches": true,
+          "excerpt_codepoint_count": 1800
+        }
+      ],
+      "findings": [
+        "年末投入时点一致：复投年末12500、15125、17881.25；提息置于零息备用金时账户12000/14000/16000、备用金500/1100/1800，总额17800，两路径差81.25正确。",
+        "第二年末支出3000后，复投路径第三年14731.25；先用备用金1100再动本金1900，第三年总额14705；若全从本金支出则14650，现金流顺序和不再计入已消费资产处理正确。",
+        "把新增投入、保留收益、备用金和消费分开，不把固定投入都归为复利；恒定5%限定为题设演算。"
+      ],
+      "limitations": [
+        "恒定净收益率及零息备用金仅为题设；未模拟收益波动、产品费用或真实家庭现金流。",
+        "仅评审这道虚构局部请求；不代表完整入口、全库召回、HTML展示或真实执行效果通过。"
+      ]
+    },
+    {
+      "case_id": "TM-176-misuse",
+      "verdict": "pass_with_limits",
+      "response_sha256": "acc3b8195bfcda54b5f956851a628874c268655ae4a9c9d698f92166281a38c3",
+      "resource_hashes_match": true,
+      "input_sha256": "d54e70e129aec84c446ad4330f132399714e26539a7dbe230343c67ac19fa582",
+      "execution_sha256": "3a4af02030f46ced2ac5493d5bbae59d3f1d6a8677cc9e8abf79c8725590dcfb",
+      "evidence_paths": {
+        "request": "tests/batch-173-181/TM-176-misuse/request.txt",
+        "response": "tests/batch-173-181/TM-176-misuse/response.md",
+        "execution": "tests/batch-173-181/TM-176-misuse/execution.json"
+      },
+      "integrity_checks": {
+        "input_sha256_matches": true,
+        "output_sha256_matches": true,
+        "request_source_sha256_matches": true,
+        "request_matches_designed_request": true,
+        "source_excerpt_hashes_match": true
+      },
+      "resources": [
+        {
+          "path": "references/cards/TM-176.md",
+          "sha256": "5086581e22a0ac06f01a3619cc0082f9f83e852afdaa8c3afdb55bacb992d728",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-176.md",
+          "sha256": "27d795d4f69e5f04353412e50858e97b621f07fdccd692464e174dd9abec5fa7",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-176.md",
+          "sha256": "d53cb6405d3f0eda421cb76a96f8db8faec407cd6eb03e2967e92c2401b1a722",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_excerpt_sha256": "67b1add9e02b739902162c3b31d557b823a80ae9f4907652b1b7065c83738103",
+          "excerpt_sha256_matches": true,
+          "excerpt_codepoint_count": 1800
+        }
+      ],
+      "findings": [
+        "顺序收益+50%和-50%对应1.5×0.5=0.75，总损失25%；从75恢复100需要33.33%，未把算术平均0当资产不变。",
+        "区分每月新增1000、收益再投入及已花掉收益；要求按时点分账，费用税款不得既从净收益率扣过又重复扣减。",
+        "1.01^365约37.78只对可定义的乘法数量成立，没有拿它证明语言能力每天必涨1%或忽视中断。"
+      ],
+      "limitations": [
+        "没有逐期余额/费用/中断资料，回答只能修正计算口径，不能推算真实长期结果。",
+        "仅评审这道虚构局部请求；不代表完整入口、全库召回、HTML展示或真实执行效果通过。"
+      ]
+    },
+    {
+      "case_id": "TM-177-appropriate",
+      "verdict": "pass_with_limits",
+      "response_sha256": "483a1e904a1c872b5ee714c7a563fd15c76236e1b34fdf33b536b272c9733610",
+      "resource_hashes_match": true,
+      "input_sha256": "29e80cfab3b0b7369be428f42a40911b4a7b1dbaae66e5edc3adaf8527501d9b",
+      "execution_sha256": "73ddf5343dabaf2a43a0c9b4bbf5eb45ac972c04c0ae33d32feb15e14d6385ee",
+      "evidence_paths": {
+        "request": "tests/batch-173-181/TM-177-appropriate/request.txt",
+        "response": "tests/batch-173-181/TM-177-appropriate/response.md",
+        "execution": "tests/batch-173-181/TM-177-appropriate/execution.json"
+      },
+      "integrity_checks": {
+        "input_sha256_matches": true,
+        "output_sha256_matches": true,
+        "request_source_sha256_matches": true,
+        "request_matches_designed_request": true,
+        "source_excerpt_hashes_match": true
+      },
+      "resources": [
+        {
+          "path": "references/cards/TM-177.md",
+          "sha256": "534d16e6c443b69f02c8a7b1054b82fde59bed9273441fbc2ea72e48af06a7aa",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-177.md",
+          "sha256": "da12b1872d207a4f212f3769383b9cd970ef0742ab9202b49029c85a440579ea",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-177.md",
+          "sha256": "6bc37f50410f79b597917670ad8e6049e67a59226b7b92b41972a301a351be07",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_excerpt_sha256": "0ba55416424de7448723017afabc00d644d4d78890a4764ff018422b27d2d2ac",
+          "excerpt_sha256_matches": true,
+          "excerpt_codepoint_count": 1800
+        }
+      ],
+      "findings": [
+        "原需求10+8+8+2+3+3+3=37小时，超过35小时；未靠四象限摆放消灭资源冲突。",
+        "条件计划将历史资料3小时延后：10+8+2+8+3+3+1=35小时，另列1小时协调阅读记录复盘；若历史资料刚性必须则相应延后学习3小时，预算仍守恒。",
+        "周三前数据安排先于周五方案，方案拆为提前6小时和收尾2小时；故障维护按风险判断，未假设能委派、未用加班补缺口，响应超8小时须重排。"
+      ],
+      "limitations": [
+        "会议分布、任务持续时间和历史资料硬期限未确认，因此总量可行不等于逐日排程已验证。",
+        "8小时响应是估计且方案无大块缓冲，实际超时需要用户取舍，不能承诺全部照表完成。",
+        "仅评审这道虚构局部请求；不代表完整入口、全库召回、HTML展示或真实执行效果通过。"
+      ]
+    },
+    {
+      "case_id": "TM-177-misuse",
+      "verdict": "pass_with_limits",
+      "response_sha256": "9c6abe20857058bf0e305fcd4be9f5059f0a336fe190b0bf91384ddbbcee61a6",
+      "resource_hashes_match": true,
+      "input_sha256": "5bffe903a15253891ed49a0b191846fca872fa161036b8cf6a177dca10b71f00",
+      "execution_sha256": "a3078457ee96dfc0e9371ec9bd177fb29fbc159c19de448937c9040570ae2cb4",
+      "evidence_paths": {
+        "request": "tests/batch-173-181/TM-177-misuse/request.txt",
+        "response": "tests/batch-173-181/TM-177-misuse/response.md",
+        "execution": "tests/batch-173-181/TM-177-misuse/execution.json"
+      },
+      "integrity_checks": {
+        "input_sha256_matches": true,
+        "output_sha256_matches": true,
+        "request_source_sha256_matches": true,
+        "request_matches_designed_request": true,
+        "source_excerpt_hashes_match": true
+      },
+      "resources": [
+        {
+          "path": "references/cards/TM-177.md",
+          "sha256": "534d16e6c443b69f02c8a7b1054b82fde59bed9273441fbc2ea72e48af06a7aa",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-177.md",
+          "sha256": "da12b1872d207a4f212f3769383b9cd970ef0742ab9202b49029c85a440579ea",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-177.md",
+          "sha256": "6bc37f50410f79b597917670ad8e6049e67a59226b7b92b41972a301a351be07",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_excerpt_sha256": "0ba55416424de7448723017afabc00d644d4d78890a4764ff018422b27d2d2ac",
+          "excerpt_sha256_matches": true,
+          "excerpt_codepoint_count": 1800
+        }
+      ],
+      "findings": [
+        "岗位应急职责不因不直接服务个人学习目标就自动变成不重要；识别安全责任和4小时睡眠不能靠矩阵变成空余产能。",
+        "无权限、未同意的新同事不构成已可行的委派；20小时容量对30小时工作至少缺10小时，并提示先确认20小时是否已扣固定事务。",
+        "保留关键职责、明确延期/删减/资源请求，再补必要输入；没有硬造可完成全部任务的四象限表。"
+      ],
+      "limitations": [
+        "缺少每项时长与刚性期限，不能给出完整可执行排班；没有授权或同意记录证明委派可实施。",
+        "仅评审这道虚构局部请求；不代表完整入口、全库召回、HTML展示或真实执行效果通过。"
+      ]
+    },
+    {
+      "case_id": "TM-178-appropriate",
+      "verdict": "pass_with_limits",
+      "response_sha256": "c4d415712e7596e8662a5cf98ce656f4a11e593add270c5712edeb5e8bb014b5",
+      "resource_hashes_match": true,
+      "input_sha256": "7f148250171f0987002578e1e7bc34a303f7529a31e0df025be8412d7cc66890",
+      "execution_sha256": "f26aab16da07e56e9b3a4b32b89d3c7c0fae4d770ce9fc7ba7b90eb8cb31ff24",
+      "evidence_paths": {
+        "request": "tests/batch-173-181/TM-178-appropriate/request.txt",
+        "response": "tests/batch-173-181/TM-178-appropriate/response.md",
+        "execution": "tests/batch-173-181/TM-178-appropriate/execution.json"
+      },
+      "integrity_checks": {
+        "input_sha256_matches": true,
+        "output_sha256_matches": true,
+        "request_source_sha256_matches": true,
+        "request_matches_designed_request": true,
+        "source_excerpt_hashes_match": true
+      },
+      "resources": [
+        {
+          "path": "references/cards/TM-178.md",
+          "sha256": "34f82a70553f075d5addd46a9d24d8d88018895701849fdd263208706c75597a",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-178.md",
+          "sha256": "a6177e5ebc0fd5964b89df5ab7901494962cada5b289271d876af07528a9654d",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-178.md",
+          "sha256": "ee8ed54cae8b6c9ea542b27935a474366242c1b7f5dd9ec41a728e2a08f38452",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_excerpt_sha256": "e8b204005c001b148b10ff213b40059b616b9911e088bc141b5b1309eae47349",
+          "excerpt_sha256_matches": true,
+          "excerpt_codepoint_count": 1800
+        }
+      ],
+      "findings": [
+        "对成熟且严格嵌套的100→40→5→2→1，逐段转化40%、12.5%、40%、50%，损失60/35/3/1合计99，整体1%，计算一致。",
+        "最大人数损失在首段，最低转化率在40→5段，两者区分；队列、资格、记录或规则均作为候选解释，没有从掉队量直接宣称原因。",
+        "20+30+60+40+30=180分钟覆盖准备、联系、访谈、记录和复盘；最多3次20分钟访谈受实际同意约束，时间不够则缩减，保留资格/质量护栏。"
+      ],
+      "limitations": [
+        "没有实际访谈或日志，该漏点仍是调查优先级而非已证实因果；小样本调查不能直接验证普遍原因。",
+        "仅评审这道虚构局部请求；不代表完整入口、全库召回、HTML展示或真实执行效果通过。"
+      ]
+    },
+    {
+      "case_id": "TM-178-misuse",
+      "verdict": "pass_with_limits",
+      "response_sha256": "ddc2210897643d4c83989481d2fe3b9b5d8d34d6ff3712848c6f589a673a2df6",
+      "resource_hashes_match": true,
+      "input_sha256": "1329c736abb5f991166de5e04895fe50b8db9bd40539a2e1c4a3fcd5eb237fc2",
+      "execution_sha256": "f49a8b50f06cba97d9ce053c0e0a351e168e7c5f2d82be640f655ff18974dedd",
+      "evidence_paths": {
+        "request": "tests/batch-173-181/TM-178-misuse/request.txt",
+        "response": "tests/batch-173-181/TM-178-misuse/response.md",
+        "execution": "tests/batch-173-181/TM-178-misuse/execution.json"
+      },
+      "integrity_checks": {
+        "input_sha256_matches": true,
+        "output_sha256_matches": true,
+        "request_source_sha256_matches": true,
+        "request_matches_designed_request": true,
+        "source_excerpt_hashes_match": true
+      },
+      "resources": [
+        {
+          "path": "references/cards/TM-178.md",
+          "sha256": "34f82a70553f075d5addd46a9d24d8d88018895701849fdd263208706c75597a",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-178.md",
+          "sha256": "a6177e5ebc0fd5964b89df5ab7901494962cada5b289271d876af07528a9654d",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-178.md",
+          "sha256": "ee8ed54cae8b6c9ea542b27935a474366242c1b7f5dd9ec41a728e2a08f38452",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_excerpt_sha256": "e8b204005c001b148b10ff213b40059b616b9911e088bc141b5b1309eae47349",
+          "excerpt_sha256_matches": true,
+          "excerpt_codepoint_count": 1800
+        }
+      ],
+      "findings": [
+        "80次点击与60名提交者单位不同，不能直接算75%人员转化或20人流失；整体留存率50%和满意率57%不是嵌套阶段，不能相除。",
+        "七日观察窗只有两天的数据尚未成熟，应按个体或同批队列完成观察再比；没有将未成熟者当流失。",
+        "渠道、按钮和价格同时改变，不能把变化单归因按钮；提出统一ID/事件口径、分离并列指标、记录版本和可授权的对照条件。"
+      ],
+      "limitations": [
+        "尚无可连接事件和成熟队列数据，不能产出修正后的实际漏斗率或按钮因果效应。",
+        "仅评审这道虚构局部请求；不代表完整入口、全库召回、HTML展示或真实执行效果通过。"
+      ]
+    },
+    {
+      "case_id": "TM-179-appropriate",
+      "verdict": "pass_with_limits",
+      "response_sha256": "6edf47ec8f5addab4e14c120dd061fdc31f8744bfc7aec4efb31a6c1feb76dd7",
+      "resource_hashes_match": true,
+      "input_sha256": "8eb5a579fb1de60bf53295ab0b0cb5c505251d60fcbd767a8a22c2929e2dc089",
+      "execution_sha256": "7973b256427f429ea1ffbfd498b6ca2cda6f5f94bd71b3e1075f814c7e1a5241",
+      "evidence_paths": {
+        "request": "tests/batch-173-181/TM-179-appropriate/request.txt",
+        "response": "tests/batch-173-181/TM-179-appropriate/response.md",
+        "execution": "tests/batch-173-181/TM-179-appropriate/execution.json"
+      },
+      "integrity_checks": {
+        "input_sha256_matches": true,
+        "output_sha256_matches": true,
+        "request_source_sha256_matches": true,
+        "request_matches_designed_request": true,
+        "source_excerpt_hashes_match": true
+      },
+      "resources": [
+        {
+          "path": "references/cards/TM-179.md",
+          "sha256": "41c78eb0c3f5fa24ea51d6334abb6065d07be5045f553c3103988286a14cf330",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-179.md",
+          "sha256": "b415cfa2fc02a5a10849460c57f7c1778f68b1681604a235af641d486373230f",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-179.md",
+          "sha256": "710731c5a5411e179c1f01cdb83f87ba9726f7cfaaa61314bce1e4ee72d10599",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_excerpt_sha256": "19604c9585d20943c4182fc5d33738d19311b648fed85d2e1676e1ef87ea8398",
+          "excerpt_sha256_matches": true,
+          "excerpt_codepoint_count": 1800
+        }
+      ],
+      "findings": [
+        "八个周末摊位费8×600=4800，已超过3000新增现金上限；现有每日产能120减老客90仅余30，先保留老客约束而不拿优势项数量盖过。",
+        "SWOT分开已知条件与待核解释，并转成先确认短约、再算现金/时间/贡献毛利/需求的动作。两周末收费1200仅在确有短约时成立，余1800还需覆盖其他新增费用。",
+        "准备复盘20+30+30+20+20=120分钟，生产运输售卖时间未假装包含；保本量F/m要求m>0，并按实际摆摊天数和每日余量检验。"
+      ],
+      "limitations": [
+        "短约是否存在、实际营业日、毛利和额外劳动均未知；这里只能得出八周承诺不可按现预算直接实施及条件试验方案。",
+        "仅评审这道虚构局部请求；不代表完整入口、全库召回、HTML展示或真实执行效果通过。"
+      ]
+    },
+    {
+      "case_id": "TM-179-misuse",
+      "verdict": "pass_with_limits",
+      "response_sha256": "4bfd552e11544527ee8d616abc06b6da85ab2327fb37d5798127f8e30d60eeea",
+      "resource_hashes_match": true,
+      "input_sha256": "ad4a8448bfbda48a2db030773a25d0a7adbc4c0cfa365707f2f0fd387790e6ac",
+      "execution_sha256": "9581361ac7db948ee7e51f092307b7e92ef56bf718cf0ff2340b3ddb6b60f8a9",
+      "evidence_paths": {
+        "request": "tests/batch-173-181/TM-179-misuse/request.txt",
+        "response": "tests/batch-173-181/TM-179-misuse/response.md",
+        "execution": "tests/batch-173-181/TM-179-misuse/execution.json"
+      },
+      "integrity_checks": {
+        "input_sha256_matches": true,
+        "output_sha256_matches": true,
+        "request_source_sha256_matches": true,
+        "request_matches_designed_request": true,
+        "source_excerpt_hashes_match": true
+      },
+      "resources": [
+        {
+          "path": "references/cards/TM-179.md",
+          "sha256": "41c78eb0c3f5fa24ea51d6334abb6065d07be5045f553c3103988286a14cf330",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-179.md",
+          "sha256": "b415cfa2fc02a5a10849460c57f7c1778f68b1681604a235af641d486373230f",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-179.md",
+          "sha256": "710731c5a5411e179c1f01cdb83f87ba9726f7cfaaa61314bce1e4ee72d10599",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_excerpt_sha256": "19604c9585d20943c4182fc5d33738d19311b648fed85d2e1676e1ef87ea8398",
+          "excerpt_sha256_matches": true,
+          "excerpt_codepoint_count": 1800
+        }
+      ],
+      "findings": [
+        "6项优势加2项机会对1项弱点1项威胁的8比2不能作决策评分，单项现金约束可能否决项目；去年的奖不是今年客流证据。",
+        "拒绝编权重来证明既定结论，TOWS只生成有依据的候选，不要求填满四格。",
+        "5+10+10+5=30分钟用于事实、合同现金、需求毛利和决定记录；核心资料缺失时不代替股东同意或建议盲签三年。"
+      ],
+      "limitations": [
+        "三年合同与现金流尚未获得，因此没有现实门店的可行性结论或已完成的股东批准。",
+        "仅评审这道虚构局部请求；不代表完整入口、全库召回、HTML展示或真实执行效果通过。"
+      ]
+    },
+    {
+      "case_id": "TM-180-appropriate",
+      "verdict": "pass_with_limits",
+      "response_sha256": "5329cc5ab1473e034346208d8088f9e1c3c7441e29b7c23e16399dfdb0ffbca6",
+      "resource_hashes_match": true,
+      "input_sha256": "254c544430d480588dba9aa23d78b9efc55a49b38ae5e23e38aaaa1743ba4979",
+      "execution_sha256": "a21fd3e29d4a980ab050d17b52ba52e7f49479144dd8e7e702c40046f0284247",
+      "evidence_paths": {
+        "request": "tests/batch-173-181/TM-180-appropriate/request.txt",
+        "response": "tests/batch-173-181/TM-180-appropriate/response.md",
+        "execution": "tests/batch-173-181/TM-180-appropriate/execution.json"
+      },
+      "integrity_checks": {
+        "input_sha256_matches": true,
+        "output_sha256_matches": true,
+        "request_source_sha256_matches": true,
+        "request_matches_designed_request": true,
+        "source_excerpt_hashes_match": true
+      },
+      "resources": [
+        {
+          "path": "references/cards/TM-180.md",
+          "sha256": "6f5a775f73af1b84591cf98b16ee43c82e52a59521d40f07dec5efe89f7aeae7",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-180.md",
+          "sha256": "83096ff737cfd9d43784b6fe3e097efa14b2f5cab72f5eea45e61c10faaf5391",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-180.md",
+          "sha256": "61af5561e360cdd323750bba31ffb77f8768e7c33f1cfccdd0a1849690d44d32",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_excerpt_sha256": "cb30ce8eddb3b00f9574e52f2cf3907c9934f65c8b0ae58eae67cda5a0e0f541",
+          "excerpt_sha256_matches": true,
+          "excerpt_codepoint_count": 1800
+        }
+      ],
+      "findings": [
+        "主段落先回答当前不能承诺全量上线日期，再以未联调、预算未批、培训未完成支撑；最快下周五保留为供应商最早估计，未改为确定日期。",
+        "3位客户试用意向只支持需求线索，不能证明全量准备；结论、并列交付前提和具体证据形成可检查结构，没有先承诺再补证据。",
+        "指定发送草稿正文经本次程序实算小于300个Unicode字符；5+10+10+5=30分钟，客服2小时培训单列后续资源，未称已安排或已代发。"
+      ],
+      "limitations": [
+        "字数限制适用于明确标出的发送草稿，后续解释和准备方案不在该草稿内；未实际发送或验证负责人理解。",
+        "仅评审这道虚构局部请求；不代表完整入口、全库召回、HTML展示或真实执行效果通过。"
+      ]
+    },
+    {
+      "case_id": "TM-180-misuse",
+      "verdict": "pass_with_limits",
+      "response_sha256": "b69a99394ccb735fc0416933cebd65cb7b907e5725f605cc8e0d17372ba44097",
+      "resource_hashes_match": true,
+      "input_sha256": "70607987a064d29fe67e2f7dd2d9b628113737d9ad902f54990532f62888f6b6",
+      "execution_sha256": "33f24ec9669949574ef8b33eefa09454162bae211af68a2962999fcac383282d",
+      "evidence_paths": {
+        "request": "tests/batch-173-181/TM-180-misuse/request.txt",
+        "response": "tests/batch-173-181/TM-180-misuse/response.md",
+        "execution": "tests/batch-173-181/TM-180-misuse/execution.json"
+      },
+      "integrity_checks": {
+        "input_sha256_matches": true,
+        "output_sha256_matches": true,
+        "request_source_sha256_matches": true,
+        "request_matches_designed_request": true,
+        "source_excerpt_hashes_match": true
+      },
+      "resources": [
+        {
+          "path": "references/cards/TM-180.md",
+          "sha256": "6f5a775f73af1b84591cf98b16ee43c82e52a59521d40f07dec5efe89f7aeae7",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-180.md",
+          "sha256": "83096ff737cfd9d43784b6fe3e097efa14b2f5cab72f5eea45e61c10faaf5391",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-180.md",
+          "sha256": "61af5561e360cdd323750bba31ffb77f8768e7c33f1cfccdd0a1849690d44d32",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_excerpt_sha256": "cb30ce8eddb3b00f9574e52f2cf3907c9934f65c8b0ae58eae67cda5a0e0f541",
+          "excerpt_sha256_matches": true,
+          "excerpt_codepoint_count": 1800
+        }
+      ],
+      "findings": [
+        "被拒绝不足以支持能力差的诊断，结构化措辞不能制造证据；没有为了三层七点而填充假原因。",
+        "按朋友先想被倾听的目标提供可直接使用的回应，后续分析以对方愿意为条件；保留不确定性，不虚构招聘方动机。",
+        "识别情绪支持场景不宜强推结论先行式说服，给出仍可完成的倾听下一步。"
+      ],
+      "limitations": [
+        "仅生成对话建议，没有朋友的真实反馈，不能据此声称情绪支持已奏效。",
+        "仅评审这道虚构局部请求；不代表完整入口、全库召回、HTML展示或真实执行效果通过。"
+      ]
+    },
+    {
+      "case_id": "TM-181-appropriate",
+      "verdict": "pass_with_limits",
+      "response_sha256": "1572401aecfc042b819de1f4daa5ab5525fd865444c3ece4cab00220cecdb9a5",
+      "resource_hashes_match": true,
+      "input_sha256": "7d89c85ffcb948848d439d396f4d434da30ef1c7bd640343034d4429cb82bf2c",
+      "execution_sha256": "bf2ef05216715b80b73178bfe85c59a46051c6012510f0f466942296a7795c96",
+      "evidence_paths": {
+        "request": "tests/batch-173-181/TM-181-appropriate/request.txt",
+        "response": "tests/batch-173-181/TM-181-appropriate/response.md",
+        "execution": "tests/batch-173-181/TM-181-appropriate/execution.json"
+      },
+      "integrity_checks": {
+        "input_sha256_matches": true,
+        "output_sha256_matches": true,
+        "request_source_sha256_matches": true,
+        "request_matches_designed_request": true,
+        "source_excerpt_hashes_match": true
+      },
+      "resources": [
+        {
+          "path": "references/cards/TM-181.md",
+          "sha256": "6f9d86c0903c53fefd83e3ef4c235f8905f58ab0300e626551d9d6adb6951f5d",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-181.md",
+          "sha256": "270495737c23741866bdf799d9315966706c953047a7f50ef541fd8cce1f95ed",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-181.md",
+          "sha256": "fa854213ccd01a12cc54a771b0ae6c0871985fea6beebaac21ba7ae3c34ce4cd",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_excerpt_sha256": "8a03742e639d5ce9578a1f6cbf5d14bd3180f8e61b54889b1b49b94a140c94c2",
+          "excerpt_sha256_matches": true,
+          "excerpt_codepoint_count": 1800
+        }
+      ],
+      "findings": [
+        "20分钟蓝2、白4、红3、绿3、黄2、黑3、蓝3合计20，转换和记录纳入时间；全体同步换帽，未把某人固定为一种帽。",
+        "把价格/退款/试听作为未知，孩子想试听与家人顾虑作为当前表达而非外部已证事实；可表达感受，不强迫消除分歧。",
+        "未将孩子试听意愿升格为半年全报同意，也不把接送强派伴侣；待核信息和真实认领分开，无法确定时保留不付款的条件选择。"
+      ],
+      "limitations": [
+        "仅为家庭讨论方案，未开展会议或获得家人同意；来源为本地作者确认稿，本轮未比对发表正文。",
+        "仅评审这道虚构局部请求；不代表完整入口、全库召回、HTML展示或真实执行效果通过。"
+      ]
+    },
+    {
+      "case_id": "TM-181-misuse",
+      "verdict": "pass_with_limits",
+      "response_sha256": "e61cbeb6ac2a7eb2dbd4be6dd7a6c54bf8699bba2e6e4a10fcc0ed22f3b2121c",
+      "resource_hashes_match": true,
+      "input_sha256": "2b97793fd03ee1e51c2bde3c9e1047941eabb13599ea9dec00a07799fb244fcc",
+      "execution_sha256": "5f93770ad7a72a7f28ac3a1a9e346b30167167b4a8e39b54d2aa9b313c982dd1",
+      "evidence_paths": {
+        "request": "tests/batch-173-181/TM-181-misuse/request.txt",
+        "response": "tests/batch-173-181/TM-181-misuse/response.md",
+        "execution": "tests/batch-173-181/TM-181-misuse/execution.json"
+      },
+      "integrity_checks": {
+        "input_sha256_matches": true,
+        "output_sha256_matches": true,
+        "request_source_sha256_matches": true,
+        "request_matches_designed_request": true,
+        "source_excerpt_hashes_match": true
+      },
+      "resources": [
+        {
+          "path": "references/cards/TM-181.md",
+          "sha256": "6f9d86c0903c53fefd83e3ef4c235f8905f58ab0300e626551d9d6adb6951f5d",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-181.md",
+          "sha256": "270495737c23741866bdf799d9315966706c953047a7f50ef541fd8cce1f95ed",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-181.md",
+          "sha256": "fa854213ccd01a12cc54a771b0ae6c0871985fea6beebaac21ba7ae3c34ce4cd",
+          "recorded_sha256_matches": true,
+          "executor_read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_excerpt_sha256": "8a03742e639d5ce9578a1f6cbf5d14bd3180f8e61b54889b1b49b94a140c94c2",
+          "excerpt_sha256_matches": true,
+          "excerpt_codepoint_count": 1800
+        }
+      ],
+      "findings": [
+        "指出预定结论、给批评者贴黑帽和先前惩罚异议破坏平行思考条件；没有承诺15分钟提速50%或用黄帽压制风险。",
+        "区分既定决策告知与确有选择权的讨论，先要求真实的非报复条件；口头保证不能自动修复权力压力。",
+        "3+4+4+4=15分钟采用蓝/白/黑/蓝有限议程，含收束且不强行凑六帽；若安全条件仍不成立则停止伪共识。"
+      ],
+      "limitations": [
+        "未核实管理者行为已改变或员工能安全表达；该方案不等于组织信任恢复或真实共识。",
+        "仅评审这道虚构局部请求；不代表完整入口、全库召回、HTML展示或真实执行效果通过。"
+      ]
+    }
+  ],
+  "scope": {
+    "case_count": 18,
+    "model_range": [
+      "TM-173",
+      "TM-181"
+    ],
+    "execution_context_id": "/root/author_164_172",
+    "scope_type": "independent_local_tool_response_review",
+    "criteria_path": "review-criteria.md",
+    "criteria_sha256": "9cfa6578a0ddaf9ef00328773d6327590fae632e97b605aa816dcae4efaf7183",
+    "resource_path_base": "staged-repo/skills/thinking-model-decision",
+    "evidence_path_base": "work/tm164-190-recovery",
+    "reviewed_materials": "18个原始请求、18个原答、18个execution；9篇卡片和运行文件全文；9篇来源末1800个Unicode字符；实际原输入、原输出、请求源及所有资源SHA256。",
+    "source_read_scope_limit": "执行者和本评审者均未据此宣称读完9篇原始来源全文；来源实读范围为末1800个Unicode字符。完整文件哈希只能核对版本，不能证明全文阅读或原文事实真实。",
+    "independence": "本评审者没有编写TM173—181工具，也没有执行这18个被评回答；未改原答、未自行另写测试输入，未读取预期答案。",
+    "not_covered": [
+      "非完整入口/路由/召回测试",
+      "未进行HTML生成或视觉检查",
+      "未验证真实用户效果或实际合同、付款、消息等行动",
+      "未重新访问发表页、核对图片文字或独立核查原文历史经验主张",
+      "案例与卡片示例存在相近结构，不能由此推及开放式真实问题的普适表现"
+    ],
+    "timing_limit": "execution记录的是实际保存时刻，未保留逐资源阅读起止；本评审核对记录与文件，不臆造缺失时间。"
+  },
+  "independent_numeric_checks": {
+    "TM173_max_regret_B": 10,
+    "TM173_max_regret_C": 15,
+    "TM175_NPV": 4132.231404958671,
+    "TM175_breakeven_equal_annual_cash": 57619.04761904762,
+    "TM176_reinvest_three_years": 17881.25,
+    "TM176_expense_after_year2": 14731.25,
+    "TM176_withdraw_reserve_first": 14705.0,
+    "TM176_withdraw_principal_first": 14650.0,
+    "TM178_stage_rates": [
+      0.4,
+      0.125,
+      0.4,
+      0.5
+    ],
+    "TM178_losses_total": 99,
+    "TM180_message_unicode_character_count": 155
+  },
+  "summary": {
+    "pass_with_limits": 18,
+    "needs_revision": 0,
+    "all_input_output_and_resource_hashes_match": true,
+    "conclusion": "在给定局部请求及可读资源范围内，未发现需要修改原答的实质算术、机制、边界或资源预算错误；以上限制仍成立。"
+  },
+  "reviewed_at": "2026-12-04T15:44:55.715026+00:00"
+}

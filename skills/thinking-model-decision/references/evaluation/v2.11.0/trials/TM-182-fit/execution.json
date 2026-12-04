@@ -1,0 +1,61 @@
+{
+  "model_id": "TM-182",
+  "case_id": "TM-182-fit",
+  "kind": "applicable",
+  "execution_context_id": "/root/baseline_1105",
+  "request_source": "work/tm164-190-recovery/drafts/TM-182/trial-requests.json",
+  "request_source_sha256": "d9386b23354a5542ff25dead68f75b3f0782821854cdeb1ae668a44f5bad73d1",
+  "request_prepared_at_utc": "2026-12-04T15:36:04.265658+00:00",
+  "input_file": "request.txt",
+  "input_sha256": "687cbc1465411f4a0df7d61698b7242a046c32ed47b11b70e36e7ab420fca49f",
+  "skill_root": ".",
+  "expected_answer_supplied": false,
+  "resource_read_capture": {
+    "resources_read_at_utc": null,
+    "bindings_recorded_at_utc": "2026-12-04T15:36:49.497022+00:00",
+    "timing_note": "Resources were read in the immediately preceding tool output; exact read-start timestamp was not separately captured.",
+    "resources": [
+      {
+        "path": "references/user-models/TM-182.md",
+        "sha256": "04f4b0a1b0823cf36d6d55906ab6cf91d37b26344a548b3ba8094daea786b6be",
+        "read_scope": "full_text"
+      },
+      {
+        "path": "references/cards/TM-182.md",
+        "sha256": "786b8cce43a542d4614c625c748992cb8794d119cabb4b9bc4699c76d50c7d3a",
+        "read_scope": "full_text"
+      },
+      {
+        "path": "references/tools/TM-182.md",
+        "sha256": "b7277f8cb7f3abe3b0e9496a60a65f8dd67b6f5665202c436561d76c3d1d4156",
+        "read_scope": "full_text"
+      }
+    ]
+  },
+  "resource_bindings": [
+    {
+      "path": "references/user-models/TM-182.md",
+      "sha256": "04f4b0a1b0823cf36d6d55906ab6cf91d37b26344a548b3ba8094daea786b6be",
+      "read_scope": "full_text"
+    },
+    {
+      "path": "references/cards/TM-182.md",
+      "sha256": "786b8cce43a542d4614c625c748992cb8794d119cabb4b9bc4699c76d50c7d3a",
+      "read_scope": "full_text"
+    },
+    {
+      "path": "references/tools/TM-182.md",
+      "sha256": "b7277f8cb7f3abe3b0e9496a60a65f8dd67b6f5665202c436561d76c3d1d4156",
+      "read_scope": "full_text"
+    }
+  ],
+  "response_file": "response.md",
+  "output_sha256": "9a86e67f5cc1c0eb7fe0e64ab2d6284ae6b5ac77bbbf9c3690efffea06afa8a7",
+  "response_saved_at_utc": "2026-12-04T15:36:49.497378+00:00",
+  "execution_status": "response_recorded",
+  "review_status": "not_reviewed",
+  "scope": "Actual local tool response authored in /root/baseline_1105; no expected answer or scoring criteria supplied.",
+  "html_generated": false,
+  "external_actions_performed": false,
+  "scope_recorded_at_utc": "2026-12-04T15:41:24.401213+00:00"
+}

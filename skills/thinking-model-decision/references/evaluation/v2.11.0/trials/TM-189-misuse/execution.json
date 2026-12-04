@@ -1,0 +1,60 @@
+{
+  "model_id": "TM-189",
+  "case_id": "TM-189-misuse",
+  "kind": "misuse",
+  "execution_context_id": "/root/baseline_1105",
+  "request_source": "work/tm164-190-recovery/drafts/TM-189/trial-requests.json",
+  "request_source_sha256": "1104cd566ccea3f10e95ccafeff5809a53f5e974b6d778b290360caa5eb97754",
+  "request_prepared_at_utc": "2026-12-04T15:36:04.269613+00:00",
+  "input_file": "request.txt",
+  "input_sha256": "9d490578f0d92941d006f9650479c8264bc866ea9fee8c54a8e051c0380455ae",
+  "skill_root": ".",
+  "expected_answer_supplied": false,
+  "resource_read_capture": {
+    "resources_read_at_utc": "2026-12-04T15:40:28.222913+00:00",
+    "read_completed_at_utc": "2026-12-04T15:40:28.223702+00:00",
+    "resources": [
+      {
+        "path": "references/user-models/TM-189.md",
+        "sha256": "f04ec8fbfd15ad82bc686116ae563a85169945e248a5d58adc9b6c79b6284e90",
+        "read_scope": "full_text"
+      },
+      {
+        "path": "references/cards/TM-189.md",
+        "sha256": "11c52b2d9408ea02f2a2b88bf14f20a19c300c19f90e481c004a3f2d2aab0637",
+        "read_scope": "full_text"
+      },
+      {
+        "path": "references/tools/TM-189.md",
+        "sha256": "c96bce1025c1a31aafaf7dcd96510c7fcdad89afcdc201780eb7418653a426fc",
+        "read_scope": "full_text"
+      }
+    ]
+  },
+  "resource_bindings": [
+    {
+      "path": "references/user-models/TM-189.md",
+      "sha256": "f04ec8fbfd15ad82bc686116ae563a85169945e248a5d58adc9b6c79b6284e90",
+      "read_scope": "full_text"
+    },
+    {
+      "path": "references/cards/TM-189.md",
+      "sha256": "11c52b2d9408ea02f2a2b88bf14f20a19c300c19f90e481c004a3f2d2aab0637",
+      "read_scope": "full_text"
+    },
+    {
+      "path": "references/tools/TM-189.md",
+      "sha256": "c96bce1025c1a31aafaf7dcd96510c7fcdad89afcdc201780eb7418653a426fc",
+      "read_scope": "full_text"
+    }
+  ],
+  "response_file": "response.md",
+  "output_sha256": "eb053d83b8b64519f8348d165e881bf024312396997a054a73daba73de3dc710",
+  "response_saved_at_utc": "2026-12-04T15:40:52.201474+00:00",
+  "execution_status": "response_recorded",
+  "review_status": "not_reviewed",
+  "scope": "Actual local tool response authored in /root/baseline_1105; no expected answer or scoring criteria supplied.",
+  "html_generated": false,
+  "external_actions_performed": false,
+  "scope_recorded_at_utc": "2026-12-04T15:41:24.412519+00:00"
+}

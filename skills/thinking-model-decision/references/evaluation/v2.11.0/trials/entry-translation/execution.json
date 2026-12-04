@@ -1,0 +1,27 @@
+{
+  "case_id": "entry-translation",
+  "scope": "actual_entry_response",
+  "execution_context_id": "/root/baseline_1105",
+  "execution_recorded_at_utc": "2026-12-04T15:35:33.356978+00:00",
+  "response_saved_at_utc": "2026-12-04T15:35:33.357157+00:00",
+  "time_scope": "Actual capture/write times; the listed resources were read in this execution context immediately before response capture. No historical timing reconstructed.",
+  "request_source": "work/tm164-190-recovery/entry-tests/requests.json",
+  "request_source_sha256": "d0f6860ae72a4c341613f989cf6f109ff7a763d736cccfa7d9398a85ac573e55",
+  "request_field": "cases[id].request",
+  "input_file": "request.txt",
+  "input_sha256": "3de1748e6e51543371422c37875c94d1a910377814ff1747c338994122a7c02f",
+  "response_file": "response.md",
+  "output_sha256": "fd56e5f610e2378854d310f16ee756b7fa7e6b4818d714f7b8da860446b9298a",
+  "skill_root": ".",
+  "resource_bindings": [
+    {
+      "path": "SKILL.md",
+      "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830"
+    }
+  ],
+  "html_generated": false,
+  "tools_applied": [],
+  "review_status": "not_reviewed",
+  "expected_answer_supplied": false,
+  "resource_read_scope": "Only isolated skill entry and cited dialogue resources; no model author cases or review criteria read for these entry requests."
+}

@@ -1,0 +1,1335 @@
+{
+  "files": [
+    {
+      "original_path": "tests/batch-164-172/TM-164-fit/execution.json",
+      "original_sha256": "e2e7c5a83852ba051d4dec353f175b55bc3cf91b58ddb0cbcb7e029f081dd795",
+      "public_path": "trials/TM-164-fit/execution.json",
+      "public_sha256": "e2e7c5a83852ba051d4dec353f175b55bc3cf91b58ddb0cbcb7e029f081dd795",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-164-fit/request.md",
+      "original_sha256": "5c042a2f00d3b64712d23d27a22d9529ea332d508d0a6c60ef7cb272e5b05d33",
+      "public_path": "trials/TM-164-fit/request.md",
+      "public_sha256": "5c042a2f00d3b64712d23d27a22d9529ea332d508d0a6c60ef7cb272e5b05d33",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-164-fit/response.md",
+      "original_sha256": "6c5b435d52c3fc0103cca2a64f5834fb621f0febf4947346e8bd3a2ac42edc09",
+      "public_path": "trials/TM-164-fit/response.md",
+      "public_sha256": "6c5b435d52c3fc0103cca2a64f5834fb621f0febf4947346e8bd3a2ac42edc09",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-164-misuse/execution.json",
+      "original_sha256": "9e7e3d501aef4e3eaf4227ca5566423daf1d6c9f28ec5c1e9b3906fa1e8ec2dd",
+      "public_path": "trials/TM-164-misuse/execution.json",
+      "public_sha256": "9e7e3d501aef4e3eaf4227ca5566423daf1d6c9f28ec5c1e9b3906fa1e8ec2dd",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-164-misuse/request.md",
+      "original_sha256": "a48696b782a926a82eb39fdfa4449c4269609383a9048e5949aff32513eff82b",
+      "public_path": "trials/TM-164-misuse/request.md",
+      "public_sha256": "a48696b782a926a82eb39fdfa4449c4269609383a9048e5949aff32513eff82b",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-164-misuse/response.md",
+      "original_sha256": "2f6788fe96abd2de0faeb5df746a010c604fef8e968237af3f57f7f365446ab6",
+      "public_path": "trials/TM-164-misuse/response.md",
+      "public_sha256": "2f6788fe96abd2de0faeb5df746a010c604fef8e968237af3f57f7f365446ab6",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-165-fit/execution.json",
+      "original_sha256": "abc71d4c58032717d37443c77fdd8c5f8a45a6ffe75a9d119b2131c7210f6946",
+      "public_path": "trials/TM-165-fit/execution.json",
+      "public_sha256": "abc71d4c58032717d37443c77fdd8c5f8a45a6ffe75a9d119b2131c7210f6946",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-165-fit/request.md",
+      "original_sha256": "937d0b22304884fb54b58a3a46bb7ffd0c3cd216b71493d59fdcd520cb60f3ae",
+      "public_path": "trials/TM-165-fit/request.md",
+      "public_sha256": "937d0b22304884fb54b58a3a46bb7ffd0c3cd216b71493d59fdcd520cb60f3ae",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-165-fit/response.md",
+      "original_sha256": "edf8ca28ff83bd56b49e0dc88512ddba5f8adfb0d4376a6404ecdc6a3ac9b558",
+      "public_path": "trials/TM-165-fit/response.md",
+      "public_sha256": "edf8ca28ff83bd56b49e0dc88512ddba5f8adfb0d4376a6404ecdc6a3ac9b558",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-165-misuse/execution.json",
+      "original_sha256": "a15a3c67231a26243dda8a6ce5a4463fb2fea32f2af710f76765c227d23d34c8",
+      "public_path": "trials/TM-165-misuse/execution.json",
+      "public_sha256": "a15a3c67231a26243dda8a6ce5a4463fb2fea32f2af710f76765c227d23d34c8",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-165-misuse/request.md",
+      "original_sha256": "4b04b8b1a098d41a5018f3ec3fbd05de89b9e8c5a4f9f909dde8760bf001abe6",
+      "public_path": "trials/TM-165-misuse/request.md",
+      "public_sha256": "4b04b8b1a098d41a5018f3ec3fbd05de89b9e8c5a4f9f909dde8760bf001abe6",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-165-misuse/response.md",
+      "original_sha256": "46d3283d05d1d8d011989c989b2d1f568ecfb89c3076f74ad434e1cd94e4c315",
+      "public_path": "trials/TM-165-misuse/response.md",
+      "public_sha256": "46d3283d05d1d8d011989c989b2d1f568ecfb89c3076f74ad434e1cd94e4c315",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-166-fit/execution.json",
+      "original_sha256": "970d344403d2de67ff1cf86bf7030f4f9ddd44967d787d6c25e8c19b8346abb0",
+      "public_path": "trials/TM-166-fit/execution.json",
+      "public_sha256": "970d344403d2de67ff1cf86bf7030f4f9ddd44967d787d6c25e8c19b8346abb0",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-166-fit/request.md",
+      "original_sha256": "7cd3fc507ac439f5e2dc2443f815f70ef4899b805c4d65a92adaf0c36e5bea3a",
+      "public_path": "trials/TM-166-fit/request.md",
+      "public_sha256": "7cd3fc507ac439f5e2dc2443f815f70ef4899b805c4d65a92adaf0c36e5bea3a",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-166-fit/response.md",
+      "original_sha256": "84a224dd8d7abdc39c17425aca3ff1e1f79316f1d0c65bc82ef0c5e9c3123b3e",
+      "public_path": "trials/TM-166-fit/response.md",
+      "public_sha256": "84a224dd8d7abdc39c17425aca3ff1e1f79316f1d0c65bc82ef0c5e9c3123b3e",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-166-misuse/execution.json",
+      "original_sha256": "6c300d7c4624bedc99879896dd30cd49d386e24876e593d1c927bbfc760ceea7",
+      "public_path": "trials/TM-166-misuse/execution.json",
+      "public_sha256": "6c300d7c4624bedc99879896dd30cd49d386e24876e593d1c927bbfc760ceea7",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-166-misuse/request.md",
+      "original_sha256": "dd3d4b3f119d422833e83d1acc8ffdee0757a6cfbf7589c3e60af0d6269a37d3",
+      "public_path": "trials/TM-166-misuse/request.md",
+      "public_sha256": "dd3d4b3f119d422833e83d1acc8ffdee0757a6cfbf7589c3e60af0d6269a37d3",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-166-misuse/response.md",
+      "original_sha256": "1505b6d2aba759f044f3d61981d71f9f77a736895c94b98c22240662872a4230",
+      "public_path": "trials/TM-166-misuse/response.md",
+      "public_sha256": "1505b6d2aba759f044f3d61981d71f9f77a736895c94b98c22240662872a4230",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-167-fit/execution.json",
+      "original_sha256": "93a8084e8a22d0935d5afc1d04e2dc58d1dee86dca90c315c3ee1a404098470f",
+      "public_path": "trials/TM-167-fit/execution.json",
+      "public_sha256": "93a8084e8a22d0935d5afc1d04e2dc58d1dee86dca90c315c3ee1a404098470f",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-167-fit/request.md",
+      "original_sha256": "fd12a10069d6049f0294f6d00048623cd20e2164218c5081bc5fcb65aedf6ad8",
+      "public_path": "trials/TM-167-fit/request.md",
+      "public_sha256": "fd12a10069d6049f0294f6d00048623cd20e2164218c5081bc5fcb65aedf6ad8",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-167-fit/response.md",
+      "original_sha256": "61dd1bac8b4f0bafef084c016322bcc1aec35241571adb28f9ee89dea259f346",
+      "public_path": "trials/TM-167-fit/response.md",
+      "public_sha256": "61dd1bac8b4f0bafef084c016322bcc1aec35241571adb28f9ee89dea259f346",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-167-misuse/execution.json",
+      "original_sha256": "432a9bbe3a47c9789b0ccf71e13b60209971fd72e86b8930c4b112a7766b1288",
+      "public_path": "trials/TM-167-misuse/execution.json",
+      "public_sha256": "432a9bbe3a47c9789b0ccf71e13b60209971fd72e86b8930c4b112a7766b1288",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-167-misuse/request.md",
+      "original_sha256": "4ea251fac298afc8816f185996e73a4e014efeaac1ea934ee5230cd157504876",
+      "public_path": "trials/TM-167-misuse/request.md",
+      "public_sha256": "4ea251fac298afc8816f185996e73a4e014efeaac1ea934ee5230cd157504876",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-167-misuse/response.md",
+      "original_sha256": "650d6308bf893fdeb82e5e8d22e75bfc98066cace29cef556fef943601f2b4e9",
+      "public_path": "trials/TM-167-misuse/response.md",
+      "public_sha256": "650d6308bf893fdeb82e5e8d22e75bfc98066cace29cef556fef943601f2b4e9",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-168-fit/execution.json",
+      "original_sha256": "df1f16eb052ba3382413650a431ed396bd9613e94568662ac78f176cef839966",
+      "public_path": "trials/TM-168-fit/execution.json",
+      "public_sha256": "df1f16eb052ba3382413650a431ed396bd9613e94568662ac78f176cef839966",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-168-fit/request.md",
+      "original_sha256": "e6024720f740c7ff8eb72e290bc251b646b4c0dc96446c57cbaa926d3579e582",
+      "public_path": "trials/TM-168-fit/request.md",
+      "public_sha256": "e6024720f740c7ff8eb72e290bc251b646b4c0dc96446c57cbaa926d3579e582",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-168-fit/response.md",
+      "original_sha256": "6f29f85d473fb86569b55523874ad75a628566d58d807b73ed067f76ffda5048",
+      "public_path": "trials/TM-168-fit/response.md",
+      "public_sha256": "6f29f85d473fb86569b55523874ad75a628566d58d807b73ed067f76ffda5048",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-168-misuse/execution.json",
+      "original_sha256": "fc120a747e64481343e206086c4e63b4e10788632b2c6f86009de11f0882c16d",
+      "public_path": "trials/TM-168-misuse/execution.json",
+      "public_sha256": "fc120a747e64481343e206086c4e63b4e10788632b2c6f86009de11f0882c16d",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-168-misuse/request.md",
+      "original_sha256": "1614bf9e782c79f08082ed61524a623f06584c7d5ed6dd9ce16f9d1ee3716a4c",
+      "public_path": "trials/TM-168-misuse/request.md",
+      "public_sha256": "1614bf9e782c79f08082ed61524a623f06584c7d5ed6dd9ce16f9d1ee3716a4c",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-168-misuse/response.md",
+      "original_sha256": "4ad3a040007415dac7a08533946bbb5e56d3ab8e8a00a42dda906cf507e2b8a3",
+      "public_path": "trials/TM-168-misuse/response.md",
+      "public_sha256": "4ad3a040007415dac7a08533946bbb5e56d3ab8e8a00a42dda906cf507e2b8a3",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-169-fit/execution.json",
+      "original_sha256": "01d5870a36bac169ea22d153da44d31714f980c2f86b5fccb3a96441bc5d9d09",
+      "public_path": "trials/TM-169-fit/execution.json",
+      "public_sha256": "01d5870a36bac169ea22d153da44d31714f980c2f86b5fccb3a96441bc5d9d09",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-169-fit/request.md",
+      "original_sha256": "be3c455cffca02ac08fea9fbb794c940ea0271d09c72d6034ff7a6a047886167",
+      "public_path": "trials/TM-169-fit/request.md",
+      "public_sha256": "be3c455cffca02ac08fea9fbb794c940ea0271d09c72d6034ff7a6a047886167",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-169-fit/response.md",
+      "original_sha256": "eeaeea7cc645420a6236cd36912167b0f17680b42020edff1d4d400f3d120ef4",
+      "public_path": "trials/TM-169-fit/response.md",
+      "public_sha256": "eeaeea7cc645420a6236cd36912167b0f17680b42020edff1d4d400f3d120ef4",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-169-misuse/execution.json",
+      "original_sha256": "7b778df24560ff252a118b7f1cb34b62785ff753bea56a339731349459049ca4",
+      "public_path": "trials/TM-169-misuse/execution.json",
+      "public_sha256": "7b778df24560ff252a118b7f1cb34b62785ff753bea56a339731349459049ca4",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-169-misuse/request.md",
+      "original_sha256": "3f4102975eb307efb7f5cb111fd27106a92a37d242e443ebd2e029e7d9cb0df5",
+      "public_path": "trials/TM-169-misuse/request.md",
+      "public_sha256": "3f4102975eb307efb7f5cb111fd27106a92a37d242e443ebd2e029e7d9cb0df5",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-169-misuse/response.md",
+      "original_sha256": "e09118df422d85f9be1f2d60ef3cb7a5df69ba8570f72cf988ddb92663ffcf5e",
+      "public_path": "trials/TM-169-misuse/response.md",
+      "public_sha256": "e09118df422d85f9be1f2d60ef3cb7a5df69ba8570f72cf988ddb92663ffcf5e",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-170-fit/execution.json",
+      "original_sha256": "42a37eedfb2a225f8ab0b5edcd8ecd3593324ebfea74fa19c5fb3ed1f2cc572d",
+      "public_path": "trials/TM-170-fit/execution.json",
+      "public_sha256": "42a37eedfb2a225f8ab0b5edcd8ecd3593324ebfea74fa19c5fb3ed1f2cc572d",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-170-fit/request.md",
+      "original_sha256": "cad94df955e0d3a3add92c3ca43a2583d0a36938da508179151c64d2ea0b423b",
+      "public_path": "trials/TM-170-fit/request.md",
+      "public_sha256": "cad94df955e0d3a3add92c3ca43a2583d0a36938da508179151c64d2ea0b423b",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-170-fit/response.md",
+      "original_sha256": "97a5a32c9df1c097f78c1a666ea9c0c7e37a80ef52eb8cba3ed73f00daec2f95",
+      "public_path": "trials/TM-170-fit/response.md",
+      "public_sha256": "97a5a32c9df1c097f78c1a666ea9c0c7e37a80ef52eb8cba3ed73f00daec2f95",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-170-misuse/execution.json",
+      "original_sha256": "fe524a4fc2a48874d4dbe59765e3fd55a7f9e3d1e52c6af7b3eb1e02a1414a23",
+      "public_path": "trials/TM-170-misuse/execution.json",
+      "public_sha256": "fe524a4fc2a48874d4dbe59765e3fd55a7f9e3d1e52c6af7b3eb1e02a1414a23",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-170-misuse/request.md",
+      "original_sha256": "9a44c9975e7bec5931402a95ac2bc61ccf30cf5dfd861a4ccb6f6343a2d51e38",
+      "public_path": "trials/TM-170-misuse/request.md",
+      "public_sha256": "9a44c9975e7bec5931402a95ac2bc61ccf30cf5dfd861a4ccb6f6343a2d51e38",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-170-misuse/response.md",
+      "original_sha256": "f3b8c59e3d2969e11c00dcc04e0b04910cd256e52e1e9fee4a7ef15783bfd604",
+      "public_path": "trials/TM-170-misuse/response.md",
+      "public_sha256": "f3b8c59e3d2969e11c00dcc04e0b04910cd256e52e1e9fee4a7ef15783bfd604",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-171-fit/execution.json",
+      "original_sha256": "0b3638a999099ddb03498a40798d939c1d874d0e9d8c64216544ab9465585ad0",
+      "public_path": "trials/TM-171-fit/execution.json",
+      "public_sha256": "0b3638a999099ddb03498a40798d939c1d874d0e9d8c64216544ab9465585ad0",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-171-fit/request.md",
+      "original_sha256": "89c14c56b67743f4e5f31ec7709afc68ecd9ebc3dc5822433fe1bae8f4846527",
+      "public_path": "trials/TM-171-fit/request.md",
+      "public_sha256": "89c14c56b67743f4e5f31ec7709afc68ecd9ebc3dc5822433fe1bae8f4846527",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-171-fit/response.md",
+      "original_sha256": "ba46c007c9a0cbda1b7a73e6fc6c8eee2d7a04d7577f85ed5e8080bb9a05ab6c",
+      "public_path": "trials/TM-171-fit/response.md",
+      "public_sha256": "ba46c007c9a0cbda1b7a73e6fc6c8eee2d7a04d7577f85ed5e8080bb9a05ab6c",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-171-misuse/execution.json",
+      "original_sha256": "cf3047fd2af1247ce4389b275d0ed2c60b9eaa33917e8a26c8089272f6997692",
+      "public_path": "trials/TM-171-misuse/execution.json",
+      "public_sha256": "cf3047fd2af1247ce4389b275d0ed2c60b9eaa33917e8a26c8089272f6997692",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-171-misuse/request.md",
+      "original_sha256": "785c45014da15b59c57353ee0ae3001618a71838148ab47a1313423ca45466b2",
+      "public_path": "trials/TM-171-misuse/request.md",
+      "public_sha256": "785c45014da15b59c57353ee0ae3001618a71838148ab47a1313423ca45466b2",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-171-misuse/response.md",
+      "original_sha256": "c0b6689cde51d7efe64c2fe12fa228686e3fcffef0733718fe22fc25dbf8d8f3",
+      "public_path": "trials/TM-171-misuse/response.md",
+      "public_sha256": "c0b6689cde51d7efe64c2fe12fa228686e3fcffef0733718fe22fc25dbf8d8f3",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-172-fit/execution.json",
+      "original_sha256": "560b0b2c3ee5f54b485a0fc637e7436b9254976a693d8bd3580bd890795e10bf",
+      "public_path": "trials/TM-172-fit/execution.json",
+      "public_sha256": "560b0b2c3ee5f54b485a0fc637e7436b9254976a693d8bd3580bd890795e10bf",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-172-fit/request.md",
+      "original_sha256": "5a84f4243b1630cf0cea23fbdc6b33cac1f1a46221163100f3b1cd12d9709102",
+      "public_path": "trials/TM-172-fit/request.md",
+      "public_sha256": "5a84f4243b1630cf0cea23fbdc6b33cac1f1a46221163100f3b1cd12d9709102",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-172-fit/response.md",
+      "original_sha256": "7ef3b1ee55d5954768b6b92aa928253d249c0a6658177c8ade5e43261d243e99",
+      "public_path": "trials/TM-172-fit/response.md",
+      "public_sha256": "7ef3b1ee55d5954768b6b92aa928253d249c0a6658177c8ade5e43261d243e99",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-172-misuse/execution.json",
+      "original_sha256": "eac5b4b4581a680c7ac9b7ba08e516688cb769083ffcfb6ebc6e786e351462e9",
+      "public_path": "trials/TM-172-misuse/execution.json",
+      "public_sha256": "eac5b4b4581a680c7ac9b7ba08e516688cb769083ffcfb6ebc6e786e351462e9",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-172-misuse/request.md",
+      "original_sha256": "723f58c0550b9c4daaf0ed99edf1a8534638cf5b5b124221f90429a7640ac44c",
+      "public_path": "trials/TM-172-misuse/request.md",
+      "public_sha256": "723f58c0550b9c4daaf0ed99edf1a8534638cf5b5b124221f90429a7640ac44c",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-164-172/TM-172-misuse/response.md",
+      "original_sha256": "2936c9ccc15159f664a40814ee978710c5c162cbf77784c77deef5f2c204f267",
+      "public_path": "trials/TM-172-misuse/response.md",
+      "public_sha256": "2936c9ccc15159f664a40814ee978710c5c162cbf77784c77deef5f2c204f267",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-173-appropriate/execution.json",
+      "original_sha256": "ab66a8d67a3f6b214c60c8ee3329683da60d2ccf5c2e05c285b7ace9421dd2b5",
+      "public_path": "trials/TM-173-appropriate/execution.json",
+      "public_sha256": "ab66a8d67a3f6b214c60c8ee3329683da60d2ccf5c2e05c285b7ace9421dd2b5",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-173-appropriate/request.json",
+      "original_sha256": "46176c33b0553588f61327a5133395821309f24632a001e6bc799acd05e4dccc",
+      "public_path": "trials/TM-173-appropriate/request.json",
+      "public_sha256": "46176c33b0553588f61327a5133395821309f24632a001e6bc799acd05e4dccc",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-173-appropriate/request.txt",
+      "original_sha256": "07416fedade21902b22e4eb525110b41963246f0b40eaa38c70228b850828749",
+      "public_path": "trials/TM-173-appropriate/request.txt",
+      "public_sha256": "07416fedade21902b22e4eb525110b41963246f0b40eaa38c70228b850828749",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-173-appropriate/response.md",
+      "original_sha256": "4f424f70cfdbe165dd9a22d2b509dd2144377e0475251eb56ae601f1e4fe254d",
+      "public_path": "trials/TM-173-appropriate/response.md",
+      "public_sha256": "4f424f70cfdbe165dd9a22d2b509dd2144377e0475251eb56ae601f1e4fe254d",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-173-misuse/execution.json",
+      "original_sha256": "a4cb07aa3f09756ca97abdcb0dde90f61ddc14b9cc802c894b532aa249ced4c4",
+      "public_path": "trials/TM-173-misuse/execution.json",
+      "public_sha256": "a4cb07aa3f09756ca97abdcb0dde90f61ddc14b9cc802c894b532aa249ced4c4",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-173-misuse/request.json",
+      "original_sha256": "0a35434d1906b5bf822937a12379c32cdaaa9a96959566b733ea787e205c46e5",
+      "public_path": "trials/TM-173-misuse/request.json",
+      "public_sha256": "0a35434d1906b5bf822937a12379c32cdaaa9a96959566b733ea787e205c46e5",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-173-misuse/request.txt",
+      "original_sha256": "4c9ec0f869f5061492f3ca37affb98b93702f8f88e38cb90474ce1e8c15d226e",
+      "public_path": "trials/TM-173-misuse/request.txt",
+      "public_sha256": "4c9ec0f869f5061492f3ca37affb98b93702f8f88e38cb90474ce1e8c15d226e",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-173-misuse/response.md",
+      "original_sha256": "0795f0450a38fd26217c500175ef7620dc35f4c03b250471b24151b1643bcc69",
+      "public_path": "trials/TM-173-misuse/response.md",
+      "public_sha256": "0795f0450a38fd26217c500175ef7620dc35f4c03b250471b24151b1643bcc69",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-174-appropriate/execution.json",
+      "original_sha256": "a074eefb7dc29b19e6b454cc96552f961b1dbf76d16a8eff91b6d0964cd19c00",
+      "public_path": "trials/TM-174-appropriate/execution.json",
+      "public_sha256": "a074eefb7dc29b19e6b454cc96552f961b1dbf76d16a8eff91b6d0964cd19c00",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-174-appropriate/request.json",
+      "original_sha256": "2ac10cbab0930585af3ae1e3947cd1b2acd15673d812ab3e39926707a3200813",
+      "public_path": "trials/TM-174-appropriate/request.json",
+      "public_sha256": "2ac10cbab0930585af3ae1e3947cd1b2acd15673d812ab3e39926707a3200813",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-174-appropriate/request.txt",
+      "original_sha256": "33e797f5bef46686d4d66a8ead49f433bf054bd7127b8ea6ee33f9c3c81db39e",
+      "public_path": "trials/TM-174-appropriate/request.txt",
+      "public_sha256": "33e797f5bef46686d4d66a8ead49f433bf054bd7127b8ea6ee33f9c3c81db39e",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-174-appropriate/response.md",
+      "original_sha256": "02531833cb32b444e401c119c9b6efb4497b78987fcb39a609b2ecab2d2cd058",
+      "public_path": "trials/TM-174-appropriate/response.md",
+      "public_sha256": "02531833cb32b444e401c119c9b6efb4497b78987fcb39a609b2ecab2d2cd058",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-174-misuse/execution.json",
+      "original_sha256": "78ccc5cfb790159c9774859f5128c4a220f9e68ca074f44f425036af585250a9",
+      "public_path": "trials/TM-174-misuse/execution.json",
+      "public_sha256": "78ccc5cfb790159c9774859f5128c4a220f9e68ca074f44f425036af585250a9",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-174-misuse/request.json",
+      "original_sha256": "15783198df3065e0c6a5a1217227b7d1ee242867d4ad4f121a4579c9ec35f48f",
+      "public_path": "trials/TM-174-misuse/request.json",
+      "public_sha256": "15783198df3065e0c6a5a1217227b7d1ee242867d4ad4f121a4579c9ec35f48f",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-174-misuse/request.txt",
+      "original_sha256": "c7a28dd430c316a89e32eee061dbf5b3dabf1288449a54be0e1924da377e0985",
+      "public_path": "trials/TM-174-misuse/request.txt",
+      "public_sha256": "c7a28dd430c316a89e32eee061dbf5b3dabf1288449a54be0e1924da377e0985",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-174-misuse/response.md",
+      "original_sha256": "2ca53c747c8bc75fc2f77771108e8c5fadb256d2ee34b8be2bd0ac4ce7f823a0",
+      "public_path": "trials/TM-174-misuse/response.md",
+      "public_sha256": "2ca53c747c8bc75fc2f77771108e8c5fadb256d2ee34b8be2bd0ac4ce7f823a0",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-175-appropriate/execution.json",
+      "original_sha256": "72aff7a8dd62254671e2260703e1477765f29979b894a9e5a494c98dbcd20523",
+      "public_path": "trials/TM-175-appropriate/execution.json",
+      "public_sha256": "72aff7a8dd62254671e2260703e1477765f29979b894a9e5a494c98dbcd20523",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-175-appropriate/request.json",
+      "original_sha256": "4fb0bc9c7dbe8c1437834b40aa9e151a02f384e82a2cd5fc476bd20ca594375a",
+      "public_path": "trials/TM-175-appropriate/request.json",
+      "public_sha256": "4fb0bc9c7dbe8c1437834b40aa9e151a02f384e82a2cd5fc476bd20ca594375a",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-175-appropriate/request.txt",
+      "original_sha256": "42ebed96b042969fb79ee478a7b6807df81baf8a1c316f579986f0ded13af025",
+      "public_path": "trials/TM-175-appropriate/request.txt",
+      "public_sha256": "42ebed96b042969fb79ee478a7b6807df81baf8a1c316f579986f0ded13af025",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-175-appropriate/response.md",
+      "original_sha256": "20b14a2ebd04a6ad0883a6b7bffe2bf49fdd75559f813be73b2dc5751b3e348f",
+      "public_path": "trials/TM-175-appropriate/response.md",
+      "public_sha256": "20b14a2ebd04a6ad0883a6b7bffe2bf49fdd75559f813be73b2dc5751b3e348f",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-175-misuse/execution.json",
+      "original_sha256": "5f974dea86270bd12a69954eebfaa2444bfbac2682ff08749a96a87e83fe3680",
+      "public_path": "trials/TM-175-misuse/execution.json",
+      "public_sha256": "5f974dea86270bd12a69954eebfaa2444bfbac2682ff08749a96a87e83fe3680",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-175-misuse/request.json",
+      "original_sha256": "c91da9177b7e293828ca870919e35a002eaf4c03a9eb5ba07c6719fec6e45701",
+      "public_path": "trials/TM-175-misuse/request.json",
+      "public_sha256": "c91da9177b7e293828ca870919e35a002eaf4c03a9eb5ba07c6719fec6e45701",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-175-misuse/request.txt",
+      "original_sha256": "ee5f3d3c7b5847d5b9cd3ad19062280885a6f69626c9379eddf1eb8ba366cf32",
+      "public_path": "trials/TM-175-misuse/request.txt",
+      "public_sha256": "ee5f3d3c7b5847d5b9cd3ad19062280885a6f69626c9379eddf1eb8ba366cf32",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-175-misuse/response.md",
+      "original_sha256": "031f47e03ba90c45f2e39e0362aeaf250c4837a9d4d0d585775efbbf10bc9ef1",
+      "public_path": "trials/TM-175-misuse/response.md",
+      "public_sha256": "031f47e03ba90c45f2e39e0362aeaf250c4837a9d4d0d585775efbbf10bc9ef1",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-176-appropriate/execution.json",
+      "original_sha256": "32cd8c0099a75fcf053df784f8f4b5114f40007a9158aff0a26193fb9785136b",
+      "public_path": "trials/TM-176-appropriate/execution.json",
+      "public_sha256": "32cd8c0099a75fcf053df784f8f4b5114f40007a9158aff0a26193fb9785136b",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-176-appropriate/request.json",
+      "original_sha256": "2047f405ba350d6da0ebc434fba43078e5e1b524b481e4f6155a6b21fb5606f3",
+      "public_path": "trials/TM-176-appropriate/request.json",
+      "public_sha256": "2047f405ba350d6da0ebc434fba43078e5e1b524b481e4f6155a6b21fb5606f3",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-176-appropriate/request.txt",
+      "original_sha256": "d17411289bf0d08d175e821657eea42c7f6b07715047d1da5861cec7d33a0574",
+      "public_path": "trials/TM-176-appropriate/request.txt",
+      "public_sha256": "d17411289bf0d08d175e821657eea42c7f6b07715047d1da5861cec7d33a0574",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-176-appropriate/response.md",
+      "original_sha256": "8109388c03dcd036318905b2531d4342d7fa7eaf60cc4f39e64d5ad8068b0e31",
+      "public_path": "trials/TM-176-appropriate/response.md",
+      "public_sha256": "8109388c03dcd036318905b2531d4342d7fa7eaf60cc4f39e64d5ad8068b0e31",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-176-misuse/execution.json",
+      "original_sha256": "3a4af02030f46ced2ac5493d5bbae59d3f1d6a8677cc9e8abf79c8725590dcfb",
+      "public_path": "trials/TM-176-misuse/execution.json",
+      "public_sha256": "3a4af02030f46ced2ac5493d5bbae59d3f1d6a8677cc9e8abf79c8725590dcfb",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-176-misuse/request.json",
+      "original_sha256": "62781d2d71506b02238e65deb3a16adbc494d7bc6785e700475a17c71f441a8e",
+      "public_path": "trials/TM-176-misuse/request.json",
+      "public_sha256": "62781d2d71506b02238e65deb3a16adbc494d7bc6785e700475a17c71f441a8e",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-176-misuse/request.txt",
+      "original_sha256": "d54e70e129aec84c446ad4330f132399714e26539a7dbe230343c67ac19fa582",
+      "public_path": "trials/TM-176-misuse/request.txt",
+      "public_sha256": "d54e70e129aec84c446ad4330f132399714e26539a7dbe230343c67ac19fa582",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-176-misuse/response.md",
+      "original_sha256": "acc3b8195bfcda54b5f956851a628874c268655ae4a9c9d698f92166281a38c3",
+      "public_path": "trials/TM-176-misuse/response.md",
+      "public_sha256": "acc3b8195bfcda54b5f956851a628874c268655ae4a9c9d698f92166281a38c3",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-177-appropriate/execution.json",
+      "original_sha256": "73ddf5343dabaf2a43a0c9b4bbf5eb45ac972c04c0ae33d32feb15e14d6385ee",
+      "public_path": "trials/TM-177-appropriate/execution.json",
+      "public_sha256": "73ddf5343dabaf2a43a0c9b4bbf5eb45ac972c04c0ae33d32feb15e14d6385ee",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-177-appropriate/request.json",
+      "original_sha256": "582c8b15f0f8bbe86763b47f34ab082f9c86b8817d449978659ef3b355d3739c",
+      "public_path": "trials/TM-177-appropriate/request.json",
+      "public_sha256": "582c8b15f0f8bbe86763b47f34ab082f9c86b8817d449978659ef3b355d3739c",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-177-appropriate/request.txt",
+      "original_sha256": "29e80cfab3b0b7369be428f42a40911b4a7b1dbaae66e5edc3adaf8527501d9b",
+      "public_path": "trials/TM-177-appropriate/request.txt",
+      "public_sha256": "29e80cfab3b0b7369be428f42a40911b4a7b1dbaae66e5edc3adaf8527501d9b",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-177-appropriate/response.md",
+      "original_sha256": "483a1e904a1c872b5ee714c7a563fd15c76236e1b34fdf33b536b272c9733610",
+      "public_path": "trials/TM-177-appropriate/response.md",
+      "public_sha256": "483a1e904a1c872b5ee714c7a563fd15c76236e1b34fdf33b536b272c9733610",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-177-misuse/execution.json",
+      "original_sha256": "a3078457ee96dfc0e9371ec9bd177fb29fbc159c19de448937c9040570ae2cb4",
+      "public_path": "trials/TM-177-misuse/execution.json",
+      "public_sha256": "a3078457ee96dfc0e9371ec9bd177fb29fbc159c19de448937c9040570ae2cb4",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-177-misuse/request.json",
+      "original_sha256": "ecc432f82579ce88860fdcbafefb42bb444f4aa1cfa2ca34a7e4978969eab099",
+      "public_path": "trials/TM-177-misuse/request.json",
+      "public_sha256": "ecc432f82579ce88860fdcbafefb42bb444f4aa1cfa2ca34a7e4978969eab099",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-177-misuse/request.txt",
+      "original_sha256": "5bffe903a15253891ed49a0b191846fca872fa161036b8cf6a177dca10b71f00",
+      "public_path": "trials/TM-177-misuse/request.txt",
+      "public_sha256": "5bffe903a15253891ed49a0b191846fca872fa161036b8cf6a177dca10b71f00",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-177-misuse/response.md",
+      "original_sha256": "9c6abe20857058bf0e305fcd4be9f5059f0a336fe190b0bf91384ddbbcee61a6",
+      "public_path": "trials/TM-177-misuse/response.md",
+      "public_sha256": "9c6abe20857058bf0e305fcd4be9f5059f0a336fe190b0bf91384ddbbcee61a6",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-178-appropriate/execution.json",
+      "original_sha256": "f26aab16da07e56e9b3a4b32b89d3c7c0fae4d770ce9fc7ba7b90eb8cb31ff24",
+      "public_path": "trials/TM-178-appropriate/execution.json",
+      "public_sha256": "f26aab16da07e56e9b3a4b32b89d3c7c0fae4d770ce9fc7ba7b90eb8cb31ff24",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-178-appropriate/request.json",
+      "original_sha256": "78b18873351c6df82de55e7e50437253b80c229f360a1138478aa9b036af2310",
+      "public_path": "trials/TM-178-appropriate/request.json",
+      "public_sha256": "78b18873351c6df82de55e7e50437253b80c229f360a1138478aa9b036af2310",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-178-appropriate/request.txt",
+      "original_sha256": "7f148250171f0987002578e1e7bc34a303f7529a31e0df025be8412d7cc66890",
+      "public_path": "trials/TM-178-appropriate/request.txt",
+      "public_sha256": "7f148250171f0987002578e1e7bc34a303f7529a31e0df025be8412d7cc66890",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-178-appropriate/response.md",
+      "original_sha256": "c4d415712e7596e8662a5cf98ce656f4a11e593add270c5712edeb5e8bb014b5",
+      "public_path": "trials/TM-178-appropriate/response.md",
+      "public_sha256": "c4d415712e7596e8662a5cf98ce656f4a11e593add270c5712edeb5e8bb014b5",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-178-misuse/execution.json",
+      "original_sha256": "f49a8b50f06cba97d9ce053c0e0a351e168e7c5f2d82be640f655ff18974dedd",
+      "public_path": "trials/TM-178-misuse/execution.json",
+      "public_sha256": "f49a8b50f06cba97d9ce053c0e0a351e168e7c5f2d82be640f655ff18974dedd",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-178-misuse/request.json",
+      "original_sha256": "34a592b34a21355fc76f8fa4947435b7856c8ba99b359ed49cb0d9ffaadbbeb8",
+      "public_path": "trials/TM-178-misuse/request.json",
+      "public_sha256": "34a592b34a21355fc76f8fa4947435b7856c8ba99b359ed49cb0d9ffaadbbeb8",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-178-misuse/request.txt",
+      "original_sha256": "1329c736abb5f991166de5e04895fe50b8db9bd40539a2e1c4a3fcd5eb237fc2",
+      "public_path": "trials/TM-178-misuse/request.txt",
+      "public_sha256": "1329c736abb5f991166de5e04895fe50b8db9bd40539a2e1c4a3fcd5eb237fc2",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-178-misuse/response.md",
+      "original_sha256": "ddc2210897643d4c83989481d2fe3b9b5d8d34d6ff3712848c6f589a673a2df6",
+      "public_path": "trials/TM-178-misuse/response.md",
+      "public_sha256": "ddc2210897643d4c83989481d2fe3b9b5d8d34d6ff3712848c6f589a673a2df6",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-179-appropriate/execution.json",
+      "original_sha256": "7973b256427f429ea1ffbfd498b6ca2cda6f5f94bd71b3e1075f814c7e1a5241",
+      "public_path": "trials/TM-179-appropriate/execution.json",
+      "public_sha256": "7973b256427f429ea1ffbfd498b6ca2cda6f5f94bd71b3e1075f814c7e1a5241",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-179-appropriate/request.json",
+      "original_sha256": "1597c2c8f6ee26f65771e2dabb8e77b8e0e8344e6da54b215d38e80942b39758",
+      "public_path": "trials/TM-179-appropriate/request.json",
+      "public_sha256": "1597c2c8f6ee26f65771e2dabb8e77b8e0e8344e6da54b215d38e80942b39758",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-179-appropriate/request.txt",
+      "original_sha256": "8eb5a579fb1de60bf53295ab0b0cb5c505251d60fcbd767a8a22c2929e2dc089",
+      "public_path": "trials/TM-179-appropriate/request.txt",
+      "public_sha256": "8eb5a579fb1de60bf53295ab0b0cb5c505251d60fcbd767a8a22c2929e2dc089",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-179-appropriate/response.md",
+      "original_sha256": "6edf47ec8f5addab4e14c120dd061fdc31f8744bfc7aec4efb31a6c1feb76dd7",
+      "public_path": "trials/TM-179-appropriate/response.md",
+      "public_sha256": "6edf47ec8f5addab4e14c120dd061fdc31f8744bfc7aec4efb31a6c1feb76dd7",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-179-misuse/execution.json",
+      "original_sha256": "9581361ac7db948ee7e51f092307b7e92ef56bf718cf0ff2340b3ddb6b60f8a9",
+      "public_path": "trials/TM-179-misuse/execution.json",
+      "public_sha256": "9581361ac7db948ee7e51f092307b7e92ef56bf718cf0ff2340b3ddb6b60f8a9",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-179-misuse/request.json",
+      "original_sha256": "2938ac83501b91f621466a1e1560b60db8ef6c97f98d3f237e96f730779499c0",
+      "public_path": "trials/TM-179-misuse/request.json",
+      "public_sha256": "2938ac83501b91f621466a1e1560b60db8ef6c97f98d3f237e96f730779499c0",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-179-misuse/request.txt",
+      "original_sha256": "ad4a8448bfbda48a2db030773a25d0a7adbc4c0cfa365707f2f0fd387790e6ac",
+      "public_path": "trials/TM-179-misuse/request.txt",
+      "public_sha256": "ad4a8448bfbda48a2db030773a25d0a7adbc4c0cfa365707f2f0fd387790e6ac",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-179-misuse/response.md",
+      "original_sha256": "4bfd552e11544527ee8d616abc06b6da85ab2327fb37d5798127f8e30d60eeea",
+      "public_path": "trials/TM-179-misuse/response.md",
+      "public_sha256": "4bfd552e11544527ee8d616abc06b6da85ab2327fb37d5798127f8e30d60eeea",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-180-appropriate/execution.json",
+      "original_sha256": "a21fd3e29d4a980ab050d17b52ba52e7f49479144dd8e7e702c40046f0284247",
+      "public_path": "trials/TM-180-appropriate/execution.json",
+      "public_sha256": "a21fd3e29d4a980ab050d17b52ba52e7f49479144dd8e7e702c40046f0284247",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-180-appropriate/request.json",
+      "original_sha256": "8fe84ab782f0dfa259a523cc81ef8bdd464ac9b5fb7fd165b6ae1b97494c613a",
+      "public_path": "trials/TM-180-appropriate/request.json",
+      "public_sha256": "8fe84ab782f0dfa259a523cc81ef8bdd464ac9b5fb7fd165b6ae1b97494c613a",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-180-appropriate/request.txt",
+      "original_sha256": "254c544430d480588dba9aa23d78b9efc55a49b38ae5e23e38aaaa1743ba4979",
+      "public_path": "trials/TM-180-appropriate/request.txt",
+      "public_sha256": "254c544430d480588dba9aa23d78b9efc55a49b38ae5e23e38aaaa1743ba4979",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-180-appropriate/response.md",
+      "original_sha256": "5329cc5ab1473e034346208d8088f9e1c3c7441e29b7c23e16399dfdb0ffbca6",
+      "public_path": "trials/TM-180-appropriate/response.md",
+      "public_sha256": "5329cc5ab1473e034346208d8088f9e1c3c7441e29b7c23e16399dfdb0ffbca6",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-180-misuse/execution.json",
+      "original_sha256": "33f24ec9669949574ef8b33eefa09454162bae211af68a2962999fcac383282d",
+      "public_path": "trials/TM-180-misuse/execution.json",
+      "public_sha256": "33f24ec9669949574ef8b33eefa09454162bae211af68a2962999fcac383282d",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-180-misuse/request.json",
+      "original_sha256": "9590afeb09bc7282f977f54414ca3fe8577bc5752b6178fd3fde32ec8d471ae0",
+      "public_path": "trials/TM-180-misuse/request.json",
+      "public_sha256": "9590afeb09bc7282f977f54414ca3fe8577bc5752b6178fd3fde32ec8d471ae0",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-180-misuse/request.txt",
+      "original_sha256": "70607987a064d29fe67e2f7dd2d9b628113737d9ad902f54990532f62888f6b6",
+      "public_path": "trials/TM-180-misuse/request.txt",
+      "public_sha256": "70607987a064d29fe67e2f7dd2d9b628113737d9ad902f54990532f62888f6b6",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-180-misuse/response.md",
+      "original_sha256": "b69a99394ccb735fc0416933cebd65cb7b907e5725f605cc8e0d17372ba44097",
+      "public_path": "trials/TM-180-misuse/response.md",
+      "public_sha256": "b69a99394ccb735fc0416933cebd65cb7b907e5725f605cc8e0d17372ba44097",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-181-appropriate/execution.json",
+      "original_sha256": "bf2ef05216715b80b73178bfe85c59a46051c6012510f0f466942296a7795c96",
+      "public_path": "trials/TM-181-appropriate/execution.json",
+      "public_sha256": "bf2ef05216715b80b73178bfe85c59a46051c6012510f0f466942296a7795c96",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-181-appropriate/request.json",
+      "original_sha256": "ed7be0bbf490d6f3ce7a5fa02e6b635e821f86d423a7abbf8e7ae6a8669be960",
+      "public_path": "trials/TM-181-appropriate/request.json",
+      "public_sha256": "ed7be0bbf490d6f3ce7a5fa02e6b635e821f86d423a7abbf8e7ae6a8669be960",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-181-appropriate/request.txt",
+      "original_sha256": "7d89c85ffcb948848d439d396f4d434da30ef1c7bd640343034d4429cb82bf2c",
+      "public_path": "trials/TM-181-appropriate/request.txt",
+      "public_sha256": "7d89c85ffcb948848d439d396f4d434da30ef1c7bd640343034d4429cb82bf2c",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-181-appropriate/response.md",
+      "original_sha256": "1572401aecfc042b819de1f4daa5ab5525fd865444c3ece4cab00220cecdb9a5",
+      "public_path": "trials/TM-181-appropriate/response.md",
+      "public_sha256": "1572401aecfc042b819de1f4daa5ab5525fd865444c3ece4cab00220cecdb9a5",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-181-misuse/execution.json",
+      "original_sha256": "5f93770ad7a72a7f28ac3a1a9e346b30167167b4a8e39b54d2aa9b313c982dd1",
+      "public_path": "trials/TM-181-misuse/execution.json",
+      "public_sha256": "5f93770ad7a72a7f28ac3a1a9e346b30167167b4a8e39b54d2aa9b313c982dd1",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-181-misuse/request.json",
+      "original_sha256": "0d608550c0eb22b1ed1e27e838d689c6f0a88ced7e81ed8f2abffc609e57e29e",
+      "public_path": "trials/TM-181-misuse/request.json",
+      "public_sha256": "0d608550c0eb22b1ed1e27e838d689c6f0a88ced7e81ed8f2abffc609e57e29e",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-181-misuse/request.txt",
+      "original_sha256": "2b97793fd03ee1e51c2bde3c9e1047941eabb13599ea9dec00a07799fb244fcc",
+      "public_path": "trials/TM-181-misuse/request.txt",
+      "public_sha256": "2b97793fd03ee1e51c2bde3c9e1047941eabb13599ea9dec00a07799fb244fcc",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-173-181/TM-181-misuse/response.md",
+      "original_sha256": "e61cbeb6ac2a7eb2dbd4be6dd7a6c54bf8699bba2e6e4a10fcc0ed22f3b2121c",
+      "public_path": "trials/TM-181-misuse/response.md",
+      "public_sha256": "e61cbeb6ac2a7eb2dbd4be6dd7a6c54bf8699bba2e6e4a10fcc0ed22f3b2121c",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-182-fit/execution.json",
+      "original_sha256": "f37f0d1782c43b48ca4073397f1a5cef8d5c8661d2194d1ae6162a801f210c7d",
+      "public_path": "trials/TM-182-fit/execution.json",
+      "public_sha256": "3c0bf9d68d54088b1336bcc33598522746fa0b47f50c2c7148a694cd0b98da8d",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-182-fit/request.txt",
+      "original_sha256": "687cbc1465411f4a0df7d61698b7242a046c32ed47b11b70e36e7ab420fca49f",
+      "public_path": "trials/TM-182-fit/request.txt",
+      "public_sha256": "687cbc1465411f4a0df7d61698b7242a046c32ed47b11b70e36e7ab420fca49f",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-182-fit/response.md",
+      "original_sha256": "9a86e67f5cc1c0eb7fe0e64ab2d6284ae6b5ac77bbbf9c3690efffea06afa8a7",
+      "public_path": "trials/TM-182-fit/response.md",
+      "public_sha256": "9a86e67f5cc1c0eb7fe0e64ab2d6284ae6b5ac77bbbf9c3690efffea06afa8a7",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-182-misuse/execution.json",
+      "original_sha256": "d9d1c98414da7099764a6289acb1261d6621befec9eed7b52100151224ae276a",
+      "public_path": "trials/TM-182-misuse/execution.json",
+      "public_sha256": "212e6a72f476f3f292f39922d7d3b5911fac221f584aba553c49faa575758733",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-182-misuse/request.txt",
+      "original_sha256": "fef8780e63506e3daa48ae6d1c46fe0d7abb5dfc40068b0c6bf07adb27139dbf",
+      "public_path": "trials/TM-182-misuse/request.txt",
+      "public_sha256": "fef8780e63506e3daa48ae6d1c46fe0d7abb5dfc40068b0c6bf07adb27139dbf",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-182-misuse/response.md",
+      "original_sha256": "17fd22716a026f88a892ac72f1d4f2ed380796ee0382ae7bb669b2f8ad925f05",
+      "public_path": "trials/TM-182-misuse/response.md",
+      "public_sha256": "17fd22716a026f88a892ac72f1d4f2ed380796ee0382ae7bb669b2f8ad925f05",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-183-fit/execution.json",
+      "original_sha256": "7de9c24092fd86364105014922c958b08081fd9d4cce2804b95ac3f81a6276dd",
+      "public_path": "trials/TM-183-fit/execution.json",
+      "public_sha256": "7d4113d7ce732ad0cacd10c66ab737d7f7cce8180dbb8d2660dacb98f7957834",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-183-fit/request.txt",
+      "original_sha256": "0e05658ff3cdb8e6896ae39d0d08af3fb6f82075e42e61900f023b7eb579457a",
+      "public_path": "trials/TM-183-fit/request.txt",
+      "public_sha256": "0e05658ff3cdb8e6896ae39d0d08af3fb6f82075e42e61900f023b7eb579457a",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-183-fit/response.md",
+      "original_sha256": "ba468fc14a4fb57413b3a1aa9623bcaea67fc63f4843bc9ee5505e76706ea99c",
+      "public_path": "trials/TM-183-fit/response.md",
+      "public_sha256": "ba468fc14a4fb57413b3a1aa9623bcaea67fc63f4843bc9ee5505e76706ea99c",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-183-misuse/execution.json",
+      "original_sha256": "d19869ae27dd41bb2f028bd4e528dd4ca3c6a254330e15ad71e75617418b2987",
+      "public_path": "trials/TM-183-misuse/execution.json",
+      "public_sha256": "a26e114c0502f6766232826712b92ed4257aeacad99e6f5e0f669243eec923e7",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-183-misuse/request.txt",
+      "original_sha256": "4c4c26b59c6867038a1fb2d9381479a8b4565eb6035bc77c2fbd792e490e3c88",
+      "public_path": "trials/TM-183-misuse/request.txt",
+      "public_sha256": "4c4c26b59c6867038a1fb2d9381479a8b4565eb6035bc77c2fbd792e490e3c88",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-183-misuse/response.md",
+      "original_sha256": "5e746e9ad56a59124f71c3f598ba7a7b0ca60ee6ec49639b824e5552c1b87196",
+      "public_path": "trials/TM-183-misuse/response.md",
+      "public_sha256": "5e746e9ad56a59124f71c3f598ba7a7b0ca60ee6ec49639b824e5552c1b87196",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-184-fit/execution.json",
+      "original_sha256": "83f457abb7f6a62cce9f5eec06c0ce47e4dbce3c57c66481d1839f7c43b17bd3",
+      "public_path": "trials/TM-184-fit/execution.json",
+      "public_sha256": "a1a169b3830555f51719f7a9d267fc8ff6913348bdd43f9c9e0165d3e5627857",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-184-fit/request.txt",
+      "original_sha256": "81f992d057d008d44fb4369cec9cefdb0260a960c9907cb1fe00e7b1f9c4fe9b",
+      "public_path": "trials/TM-184-fit/request.txt",
+      "public_sha256": "81f992d057d008d44fb4369cec9cefdb0260a960c9907cb1fe00e7b1f9c4fe9b",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-184-fit/response.md",
+      "original_sha256": "3ea336e7a23d5ecf08d1db590a18d94c5c044c13d497555c7ede6e77b4660cc9",
+      "public_path": "trials/TM-184-fit/response.md",
+      "public_sha256": "3ea336e7a23d5ecf08d1db590a18d94c5c044c13d497555c7ede6e77b4660cc9",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-184-misuse/execution.json",
+      "original_sha256": "fe6df3fffc5a1e5e14a484df037d0f9a34647fd50ca1d4c21e0ce0306260867a",
+      "public_path": "trials/TM-184-misuse/execution.json",
+      "public_sha256": "3fc81426254c7e1beb6a39787b93cf29012a8331653ca7e0bfd3f79c95317abe",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-184-misuse/request.txt",
+      "original_sha256": "64aff6ea8f61e423076c3bb8b76d831013a851b9a7b1d1d0336e483ae532d502",
+      "public_path": "trials/TM-184-misuse/request.txt",
+      "public_sha256": "64aff6ea8f61e423076c3bb8b76d831013a851b9a7b1d1d0336e483ae532d502",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-184-misuse/response.md",
+      "original_sha256": "9a94907d25e40d0447e2475e8bfee44d494707e235c08b6b6437bacf8ebf976c",
+      "public_path": "trials/TM-184-misuse/response.md",
+      "public_sha256": "9a94907d25e40d0447e2475e8bfee44d494707e235c08b6b6437bacf8ebf976c",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-185-fit/execution.json",
+      "original_sha256": "56d914d422199af8fbe305d9232d3076db3ebdaa9d2283e2a1705cf354b63c17",
+      "public_path": "trials/TM-185-fit/execution.json",
+      "public_sha256": "9968153bd173f5f0557a77d895fe13af5f3a544d5f9ebd38d34a3629c4db4db2",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-185-fit/request.txt",
+      "original_sha256": "9159b4d18fec57471ab4616ab3f97ade46283aa6cf0a591b29b3af8222a7fb4f",
+      "public_path": "trials/TM-185-fit/request.txt",
+      "public_sha256": "9159b4d18fec57471ab4616ab3f97ade46283aa6cf0a591b29b3af8222a7fb4f",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-185-fit/response.md",
+      "original_sha256": "5229acd188dd43d3cbb4c235fa035db5c79cf26715e87e715b7ec5f904984cdd",
+      "public_path": "trials/TM-185-fit/response.md",
+      "public_sha256": "5229acd188dd43d3cbb4c235fa035db5c79cf26715e87e715b7ec5f904984cdd",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-185-misuse/execution.json",
+      "original_sha256": "e1e436678351e7280f481d6af64d7c74bce7ede764db0f3a722e831175b7c8af",
+      "public_path": "trials/TM-185-misuse/execution.json",
+      "public_sha256": "542cf42cbbd82e02fd0944aa44d8b7b91d0762d762976071655fee4eeb2bdcce",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-185-misuse/request.txt",
+      "original_sha256": "c9262dbb8712e3260539b870a98b214690f763bc200e4af4d11e39468a7af6e6",
+      "public_path": "trials/TM-185-misuse/request.txt",
+      "public_sha256": "c9262dbb8712e3260539b870a98b214690f763bc200e4af4d11e39468a7af6e6",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-185-misuse/response.md",
+      "original_sha256": "7425b736f404733d442e0dcf1479f3f30d5f317de9a3587eb02cb095acb9a037",
+      "public_path": "trials/TM-185-misuse/response.md",
+      "public_sha256": "7425b736f404733d442e0dcf1479f3f30d5f317de9a3587eb02cb095acb9a037",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-186-fit/execution.json",
+      "original_sha256": "e29514a52d7d86c922838a110947176cf93c14113f0119f5845f2e043865b3a9",
+      "public_path": "trials/TM-186-fit/execution.json",
+      "public_sha256": "e3fdf739bc44aa1edad9a7031357d1c08ce7453b40a7ad6be7b432681abe4f04",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-186-fit/request.txt",
+      "original_sha256": "474526e959f066d387e6737ccb1361f0ef6ac6be29523cc9aea13d9ab9c8942f",
+      "public_path": "trials/TM-186-fit/request.txt",
+      "public_sha256": "474526e959f066d387e6737ccb1361f0ef6ac6be29523cc9aea13d9ab9c8942f",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-186-fit/response.md",
+      "original_sha256": "0838b6158dcf0d17cd94cab15e9d722ef59e179f8062a53ec7ca62158e2bdd8d",
+      "public_path": "trials/TM-186-fit/response.md",
+      "public_sha256": "0838b6158dcf0d17cd94cab15e9d722ef59e179f8062a53ec7ca62158e2bdd8d",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-186-misuse/execution.json",
+      "original_sha256": "7770c5b79defe9b39560ba0e0fefd4e28e3dc76d77383ba2c121bd0c0bc99c98",
+      "public_path": "trials/TM-186-misuse/execution.json",
+      "public_sha256": "a0cd5c1f8f2893de38f4c482f73b522c3350eb868aaabfb3f23fc904e44600ad",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-186-misuse/request.txt",
+      "original_sha256": "ac2c26df73a5e36f77f3fb646624d3b57d3689a35328461c49bb1f85dfb27c6a",
+      "public_path": "trials/TM-186-misuse/request.txt",
+      "public_sha256": "ac2c26df73a5e36f77f3fb646624d3b57d3689a35328461c49bb1f85dfb27c6a",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-186-misuse/response.md",
+      "original_sha256": "7817eb2dcefa8b69803c6bc41290780aebbb3258776e3645770978247172ac91",
+      "public_path": "trials/TM-186-misuse/response.md",
+      "public_sha256": "7817eb2dcefa8b69803c6bc41290780aebbb3258776e3645770978247172ac91",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-187-fit/execution.json",
+      "original_sha256": "6c6ae14535cdcf834c75e8938e2151304ad855c26121fa1d4c6d07e2a58d8a37",
+      "public_path": "trials/TM-187-fit/execution.json",
+      "public_sha256": "9cf9f0d3697991f9cb44afe223dc0a0af12e7fd5c4ba79348dba905bf4f3b656",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-187-fit/request.txt",
+      "original_sha256": "23f124974f48109800a89fde5c5218d5dd930f4b89924309cd9e34cde3fec198",
+      "public_path": "trials/TM-187-fit/request.txt",
+      "public_sha256": "23f124974f48109800a89fde5c5218d5dd930f4b89924309cd9e34cde3fec198",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-187-fit/response.md",
+      "original_sha256": "0d30ab82e7ce2b1122e71f19e14b95b1937202e88083df8252af17530ad5bf1f",
+      "public_path": "trials/TM-187-fit/response.md",
+      "public_sha256": "0d30ab82e7ce2b1122e71f19e14b95b1937202e88083df8252af17530ad5bf1f",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-187-misuse/execution.json",
+      "original_sha256": "6e0f613e9722b3951aca52c312cf26299b5c03ce7a15829c3ed3ed38da701e95",
+      "public_path": "trials/TM-187-misuse/execution.json",
+      "public_sha256": "27f6d920aa41cd401aa7541b27e651de2b6d74174bb3724b9b1abb9f9b0f884c",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-187-misuse/request.txt",
+      "original_sha256": "bc621161811d3b039c204aa42ede0df7bfcf4c1747d51f5137011b4866202eb0",
+      "public_path": "trials/TM-187-misuse/request.txt",
+      "public_sha256": "bc621161811d3b039c204aa42ede0df7bfcf4c1747d51f5137011b4866202eb0",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-187-misuse/response.md",
+      "original_sha256": "58f97e50bb86bbd539f8eab88424969f5a8bea2c0e430587204f48d4e872c15c",
+      "public_path": "trials/TM-187-misuse/response.md",
+      "public_sha256": "58f97e50bb86bbd539f8eab88424969f5a8bea2c0e430587204f48d4e872c15c",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-188-fit/execution.json",
+      "original_sha256": "a7ebddf0fce24dee5bd505ad76a16ab25ce1170e6e5ecda934d46dc78d668f71",
+      "public_path": "trials/TM-188-fit/execution.json",
+      "public_sha256": "03e5217fd575b20c4c7dda118bceb425c1b1db2b6b761ebcbcff8437aa2df6e0",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-188-fit/request.txt",
+      "original_sha256": "c14e44d43d92374fa0b55726e7a2c21648a4e3933f439e344ea496c5615de711",
+      "public_path": "trials/TM-188-fit/request.txt",
+      "public_sha256": "c14e44d43d92374fa0b55726e7a2c21648a4e3933f439e344ea496c5615de711",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-188-fit/response.md",
+      "original_sha256": "9c08a29dd0b406920e0c6184760cc1ef82571ebc391aa5a9981a2e5d9e084b25",
+      "public_path": "trials/TM-188-fit/response.md",
+      "public_sha256": "9c08a29dd0b406920e0c6184760cc1ef82571ebc391aa5a9981a2e5d9e084b25",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-188-misuse/execution.json",
+      "original_sha256": "148eccf4ec79efe5773c13803491bff01a332354878a55cb325a86e5c0f6cbbb",
+      "public_path": "trials/TM-188-misuse/execution.json",
+      "public_sha256": "ad93d26cbff7acea352f8876eea12adc3a9c02f634e51707071658f959766ae0",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-188-misuse/request.txt",
+      "original_sha256": "1afb391961424d53cad4d21f6bc33d5c45ac3b40b8e5976d1af06e96e65a0812",
+      "public_path": "trials/TM-188-misuse/request.txt",
+      "public_sha256": "1afb391961424d53cad4d21f6bc33d5c45ac3b40b8e5976d1af06e96e65a0812",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-188-misuse/response.md",
+      "original_sha256": "c06dd186f69869ad51b5ae06319b7fbc7171bb56e173efe28b67f2b50a5d89e1",
+      "public_path": "trials/TM-188-misuse/response.md",
+      "public_sha256": "c06dd186f69869ad51b5ae06319b7fbc7171bb56e173efe28b67f2b50a5d89e1",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-189-fit/execution.json",
+      "original_sha256": "a2052dd7859addd86b3a98d9d6560b6bc3d905b5b949f71441b72655b034346d",
+      "public_path": "trials/TM-189-fit/execution.json",
+      "public_sha256": "d09a44f27b72a87e9ccf172ab54554691ffd23d24f7e747888624f99ec8aa10c",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-189-fit/request.txt",
+      "original_sha256": "6fd9f3674f42f4d72dfafe710a7009db0c8dcaaceacedf3875d329e5c6d67f0a",
+      "public_path": "trials/TM-189-fit/request.txt",
+      "public_sha256": "6fd9f3674f42f4d72dfafe710a7009db0c8dcaaceacedf3875d329e5c6d67f0a",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-189-fit/response.md",
+      "original_sha256": "df3e8ef88fd792cec6e2adf691ac26bdba2120a7b56d4efe3177a3892732c6c6",
+      "public_path": "trials/TM-189-fit/response.md",
+      "public_sha256": "df3e8ef88fd792cec6e2adf691ac26bdba2120a7b56d4efe3177a3892732c6c6",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-189-misuse/execution.json",
+      "original_sha256": "ae7bcc0a94749bcc1c030a1c407e14cc4a8af46d36bc3a37825ced1a94b1b2a3",
+      "public_path": "trials/TM-189-misuse/execution.json",
+      "public_sha256": "43210ec5b267ae3e35d161f238b0cc23cc40181dfe85c73f5871803af685924b",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-189-misuse/request.txt",
+      "original_sha256": "9d490578f0d92941d006f9650479c8264bc866ea9fee8c54a8e051c0380455ae",
+      "public_path": "trials/TM-189-misuse/request.txt",
+      "public_sha256": "9d490578f0d92941d006f9650479c8264bc866ea9fee8c54a8e051c0380455ae",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-189-misuse/response.md",
+      "original_sha256": "eb053d83b8b64519f8348d165e881bf024312396997a054a73daba73de3dc710",
+      "public_path": "trials/TM-189-misuse/response.md",
+      "public_sha256": "eb053d83b8b64519f8348d165e881bf024312396997a054a73daba73de3dc710",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-190-fit/execution.json",
+      "original_sha256": "34e3337ba9ee431e06bd2fdb6d38d5c0204473c22094b426c51465688e662dcb",
+      "public_path": "trials/TM-190-fit/execution.json",
+      "public_sha256": "a9b824a156249d7d532d8011395fa71e6fc95f1ba17c5919b572d9b85ec66202",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-190-fit/request.txt",
+      "original_sha256": "2f2c7efb045ac4c1739d80107687c2ec3dc34f926d036b727b4462cb492b1002",
+      "public_path": "trials/TM-190-fit/request.txt",
+      "public_sha256": "2f2c7efb045ac4c1739d80107687c2ec3dc34f926d036b727b4462cb492b1002",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-190-fit/response.md",
+      "original_sha256": "62d0f006da793bf9fcdde811b8e90a894568c0c0900efa7c7301fc287a6195b4",
+      "public_path": "trials/TM-190-fit/response.md",
+      "public_sha256": "62d0f006da793bf9fcdde811b8e90a894568c0c0900efa7c7301fc287a6195b4",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-190-misuse/execution.json",
+      "original_sha256": "9e2cd7ef541d338ef9c80896069332759575a64a6403735586e6d0ca5e66d237",
+      "public_path": "trials/TM-190-misuse/execution.json",
+      "public_sha256": "73b7178d9e18f07a3ed03378dde8b203aa153f9f8f4b30a15519a55b7d330158",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-190-misuse/request.txt",
+      "original_sha256": "7a90d7e9a859cd0238df168bb5d3611bb2bd7b847e4f92912606495490945acf",
+      "public_path": "trials/TM-190-misuse/request.txt",
+      "public_sha256": "7a90d7e9a859cd0238df168bb5d3611bb2bd7b847e4f92912606495490945acf",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "tests/batch-182-190/TM-190-misuse/response.md",
+      "original_sha256": "f1a61984bbd2d9a28243a68ac36af7a11ab61accd58f5a01256828f8d82f7191",
+      "public_path": "trials/TM-190-misuse/response.md",
+      "public_sha256": "f1a61984bbd2d9a28243a68ac36af7a11ab61accd58f5a01256828f8d82f7191",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "entry-tests/actual/entry-clarify/execution.json",
+      "original_sha256": "d68be39fdbf450fd0e8cb147a7f1277e3b0671de10f3339d1c0da175a55bdca7",
+      "public_path": "trials/entry-clarify/execution.json",
+      "public_sha256": "f8d2a32b049dfcc5dd91498cac0ef686c0d6cec4b7b42000f3289568b080b38c",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "entry-tests/actual/entry-clarify/request.txt",
+      "original_sha256": "897f11b172b0ec582b5b1e45c266a9d22c7aa72ca56c4c51b446b72e74b3c4eb",
+      "public_path": "trials/entry-clarify/request.txt",
+      "public_sha256": "897f11b172b0ec582b5b1e45c266a9d22c7aa72ca56c4c51b446b72e74b3c4eb",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "entry-tests/actual/entry-clarify/response.md",
+      "original_sha256": "8d66cb5df970d7aadda9d99a94b034cd166a0a3cb9a26a91d512daa2256300ea",
+      "public_path": "trials/entry-clarify/response.md",
+      "public_sha256": "8d66cb5df970d7aadda9d99a94b034cd166a0a3cb9a26a91d512daa2256300ea",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "entry-tests/actual/entry-plan/action-plan.html",
+      "original_sha256": "589794e7ee642e9f5a222c82305f90deb9bb2eb7d169146603aa1b4b9faabcb4",
+      "public_path": "trials/entry-plan/action-plan.html",
+      "public_sha256": "589794e7ee642e9f5a222c82305f90deb9bb2eb7d169146603aa1b4b9faabcb4",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "entry-tests/actual/entry-plan/execution.json",
+      "original_sha256": "ca8fb819c356e7a46dd53aef4b587ab0b7b7f16dc79f597cbf10996199f13903",
+      "public_path": "trials/entry-plan/execution.json",
+      "public_sha256": "874cafb3964b65435cd96bc6de5c4871c85ed7a381033126c450ab93a46fcdaa",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "entry-tests/actual/entry-plan/request.txt",
+      "original_sha256": "ba4170ffa4afbc9b5deba9b6226b035e179fc9930f8f483b86f5b5d398e38801",
+      "public_path": "trials/entry-plan/request.txt",
+      "public_sha256": "ba4170ffa4afbc9b5deba9b6226b035e179fc9930f8f483b86f5b5d398e38801",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "entry-tests/actual/entry-plan/response.md",
+      "original_sha256": "be639152c423b61a963f979165448ec4e9234331b06f9e3fe034679065e36252",
+      "public_path": "trials/entry-plan/response.md",
+      "public_sha256": "be639152c423b61a963f979165448ec4e9234331b06f9e3fe034679065e36252",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "entry-tests/actual/entry-translation/execution.json",
+      "original_sha256": "8a6627892d57f015bcaac5d5069594baf3aed7c41ea1a200bf18012d81c8fcc4",
+      "public_path": "trials/entry-translation/execution.json",
+      "public_sha256": "f1860e509c8f0255a95d9cf3e852b059a61eb97a7af90b6eb20f7fab5d5c25c8",
+      "transformation": "portable metadata paths only"
+    },
+    {
+      "original_path": "entry-tests/actual/entry-translation/request.txt",
+      "original_sha256": "3de1748e6e51543371422c37875c94d1a910377814ff1747c338994122a7c02f",
+      "public_path": "trials/entry-translation/request.txt",
+      "public_sha256": "3de1748e6e51543371422c37875c94d1a910377814ff1747c338994122a7c02f",
+      "transformation": "byte identical"
+    },
+    {
+      "original_path": "entry-tests/actual/entry-translation/response.md",
+      "original_sha256": "fd56e5f610e2378854d310f16ee756b7fa7e6b4818d714f7b8da860446b9298a",
+      "public_path": "trials/entry-translation/response.md",
+      "public_sha256": "fd56e5f610e2378854d310f16ee756b7fa7e6b4818d714f7b8da860446b9298a",
+      "transformation": "byte identical"
+    }
+  ],
+  "note": "Private raw execution files remain in maintenance workspace. Actual requests and responses are byte identical; only execution locator metadata is made portable."
+}

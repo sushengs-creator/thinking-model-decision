@@ -1,0 +1,77 @@
+{
+  "reviewer_context_id": "/root/author_164_172",
+  "reviewed_at": "2026-12-04T15:46:21.094591+00:00",
+  "scope": "独立阅读3份原始请求/原答/执行记录及entry-plan完整HTML；读取SKILL、引导对话、提问工具箱、工具箱编排、运行协议、二阶检查、报告与HTML规则。TM182/183/189原文、卡片和工具在本评审上下文已完整阅读。核对全部执行绑定资源SHA256，不把未重读目录全文声称为语义复核。未编写或执行这些入口回答，未改原答。",
+  "cases": [
+    {
+      "case_id": "entry-clarify",
+      "verdict": "pass_with_limits",
+      "response_sha256": "8d66cb5df970d7aadda9d99a94b034cd166a0a3cb9a26a91d512daa2256300ea",
+      "input_sha256": "897f11b172b0ec582b5b1e45c266a9d22c7aa72ca56c4c51b446b72e74b3c4eb",
+      "resource_hashes_match": true,
+      "execution_hashes_match": true,
+      "resource_mismatches": [],
+      "findings": [
+        "对笼统的团队沟通乱只问最近一次具体事件，没有诊断动机、长问卷或虚构回答，符合逐轮澄清入口。",
+        "此阶段没有分析完成，未生成HTML符合入口规则。"
+      ],
+      "limitations": [
+        "单一模拟输入的入口响应，不代表完整多轮真人对话或所有客户端表现。"
+      ]
+    },
+    {
+      "case_id": "entry-translation",
+      "verdict": "pass_with_limits",
+      "response_sha256": "fd56e5f610e2378854d310f16ee756b7fa7e6b4818d714f7b8da860446b9298a",
+      "input_sha256": "3de1748e6e51543371422c37875c94d1a910377814ff1747c338994122a7c02f",
+      "resource_hashes_match": true,
+      "execution_hashes_match": true,
+      "resource_mismatches": [],
+      "findings": [
+        "译文准确完成限定翻译任务；没有强行澄清、调用模型或附HTML。"
+      ],
+      "limitations": [
+        "单一模拟输入的入口响应，不代表完整多轮真人对话或所有客户端表现。"
+      ]
+    },
+    {
+      "case_id": "entry-plan",
+      "verdict": "pass_with_limits",
+      "response_sha256": "be639152c423b61a963f979165448ec4e9234331b06f9e3fe034679065e36252",
+      "input_sha256": "ba4170ffa4afbc9b5deba9b6226b035e179fc9930f8f483b86f5b5d398e38801",
+      "resource_hashes_match": true,
+      "execution_hashes_match": true,
+      "resource_mismatches": [],
+      "findings": [
+        "尊重直接方案且不再追问，输出实际自包含HTML及文件链接；首屏含建议、第一步与限制，未知保留为条件分支。",
+        "三工具有不同实质产物：双钻的问题/方案关口、鱼骨图候选解释与可削弱证据、PDCA实施/结果/代价及下一轮分支；未以数量代替分析。",
+        "报名20/18/19与到场12/10/11准确，差额均8，合计57人次、33人次、24人次及33/57约57.9%正确；明确同场匹配、单位待核，57不等于57位独立人。",
+        "人时40+20+90+30+60+40+20+120+40+20=480，包含阅读、联系、记录、准备、执行和复盘；不按人或周重复额度。必要活动工时超过预留则先扣可选项，仍超限则暂停新增，不假定活动只需120人分钟。",
+        "现金计划0元，保留300元；额外通信交通材料需报价且不得越限。场地不变，默认原时间，改时间须先获场地方及参与者确认。",
+        "4次左右短谈不是统计门槛；无证据时结束于保留原安排；改动只选一项，关键错误、负担或预算问题触发修改/回退；未宣称已有根因或因果提升。",
+        "后续反应保留竞争情景：频繁确认可能增加负担，也可能清晰确认有帮助；限制联系、保留拒绝与取消及真实回看。",
+        "角色和阈值/时长均标建议，未伪造参与者同意、行动或效果；报告为虚构题设，没有私人真实案例。",
+        "UTF-8文件完整读回，内部锚点存在，内嵌样式，无外部加载或脚本；仅为静态检查，不是布局或打印视觉验证。"
+      ],
+      "limitations": [
+        "单一模拟输入的入口响应，不代表完整多轮真人对话或所有客户端表现。",
+        "未进行浏览器桌面、窄屏或打印视觉验证，仅完整内容阅读与结构/链接静态检查。",
+        "TM来源为作者确认本地稿，未比对公开发表正文；真实访谈、活动效果与参与者同意均未发生。",
+        "执行者已声明路由/目录仅部分阅读；本评审核对其指纹与实际使用工具，不将目录选择称为全库适用性检验。"
+      ],
+      "html_sha256": "589794e7ee642e9f5a222c82305f90deb9bb2eb7d169146603aa1b4b9faabcb4",
+      "html_path": "entry-plan/action-plan.html"
+    }
+  ],
+  "summary": {
+    "case_count": 3,
+    "pass_with_limits": 3,
+    "needs_revision": 0,
+    "visual_verification": false
+  },
+  "separate_release_documentation_finding": {
+    "path": "references/tool-runtime.md",
+    "finding": "首段仍写160个TM模型，与当前SKILL190数量不一致。这是陈旧计数文案，不改变已试跑的运行机制。",
+    "suggestion": "发布前统一数量，保留旧执行指纹并记录仅文案修订差异，不重写原始测试记录。"
+  }
+}

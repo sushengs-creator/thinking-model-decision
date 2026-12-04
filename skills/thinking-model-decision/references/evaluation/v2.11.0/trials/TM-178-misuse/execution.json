@@ -1,0 +1,40 @@
+{
+  "case_id": "TM-178-misuse",
+  "model_id": "TM-178",
+  "execution_context_id": "/root/author_164_172",
+  "execution_type": "actual_agent_local_tool_simulation",
+  "status": "response_recorded_not_reviewed",
+  "recorded_at": "2026-12-04T15:39:10.031876+00:00",
+  "time_note": "Actual UTC save time; resource reading and response generation occurred in this agent turn. No per-resource read start timestamp was retained.",
+  "resources_read": [
+    {
+      "path": "references/cards/TM-178.md",
+      "sha256": "34f82a70553f075d5addd46a9d24d8d88018895701849fdd263208706c75597a",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/tools/TM-178.md",
+      "sha256": "a6177e5ebc0fd5964b89df5ab7901494962cada5b289271d876af07528a9654d",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/user-models/TM-178.md",
+      "sha256": "ee8ed54cae8b6c9ea542b27935a474366242c1b7f5dd9ec41a728e2a08f38452",
+      "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+      "read_start_codepoint": 6174,
+      "read_end_codepoint_exclusive": 7974,
+      "read_excerpt_sha256": "e8b204005c001b148b10ff213b40059b616b9911e088bc141b5b1309eae47349"
+    }
+  ],
+  "request_source_path": "drafts/TM-178/trial-requests.json",
+  "request_source_sha256": "5c04a49a0e584cdc46e23ed1b9b5ed6a759a22289c08fa43446f838966d5d8f3",
+  "input_path": "request.txt",
+  "input_sha256": "1329c736abb5f991166de5e04895fe50b8db9bd40539a2e1c4a3fcd5eb237fc2",
+  "output_path": "response.md",
+  "output_sha256": "ddc2210897643d4c83989481d2fe3b9b5d8d34d6ff3712848c6f589a673a2df6",
+  "notes": [
+    "No expected answers were supplied. No success verdict is recorded here.",
+    "Fictional local tool scenario; no contract, payment, message, calendar, or real-world action executed.",
+    "Full card and runtime read; source reading was limited to the final 1800 code points. Source provenance is inherited from staged files, not independently re-read on the web."
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "model_id": "TM-183",
+  "case_id": "TM-183-fit",
+  "kind": "applicable",
+  "execution_context_id": "/root/baseline_1105",
+  "request_source": "work/tm164-190-recovery/drafts/TM-183/trial-requests.json",
+  "request_source_sha256": "7d1d68c69771935a6cccfc4e5e12a9d59c5d3aa781bba055875d9831d4e6ad30",
+  "request_prepared_at_utc": "2026-12-04T15:36:04.266360+00:00",
+  "input_file": "request.txt",
+  "input_sha256": "0e05658ff3cdb8e6896ae39d0d08af3fb6f82075e42e61900f023b7eb579457a",
+  "skill_root": ".",
+  "expected_answer_supplied": false,
+  "resource_read_capture": {
+    "resources_read_at_utc": "2026-12-04T15:38:04.133592+00:00",
+    "read_completed_at_utc": "2026-12-04T15:38:04.134175+00:00",
+    "resources": [
+      {
+        "path": "references/user-models/TM-183.md",
+        "sha256": "3ddccab2273f3b1f7b4626e4beb632a250b8ac31c86774ce9e718154820858d9",
+        "read_scope": "full_text"
+      },
+      {
+        "path": "references/cards/TM-183.md",
+        "sha256": "b7f6f26c6c66511c431ce0ad113543d7dad0b6e17c7205cb4ecea1b1214982ec",
+        "read_scope": "full_text"
+      },
+      {
+        "path": "references/tools/TM-183.md",
+        "sha256": "87e9ec0fcdb8f647bde50cce3f1760012becd8229a256f65f85d7fb2d713c5a3",
+        "read_scope": "full_text"
+      }
+    ]
+  },
+  "resource_bindings": [
+    {
+      "path": "references/user-models/TM-183.md",
+      "sha256": "3ddccab2273f3b1f7b4626e4beb632a250b8ac31c86774ce9e718154820858d9",
+      "read_scope": "full_text"
+    },
+    {
+      "path": "references/cards/TM-183.md",
+      "sha256": "b7f6f26c6c66511c431ce0ad113543d7dad0b6e17c7205cb4ecea1b1214982ec",
+      "read_scope": "full_text"
+    },
+    {
+      "path": "references/tools/TM-183.md",
+      "sha256": "87e9ec0fcdb8f647bde50cce3f1760012becd8229a256f65f85d7fb2d713c5a3",
+      "read_scope": "full_text"
+    }
+  ],
+  "response_file": "response.md",
+  "output_sha256": "ba468fc14a4fb57413b3a1aa9623bcaea67fc63f4843bc9ee5505e76706ea99c",
+  "response_saved_at_utc": "2026-12-04T15:38:29.698451+00:00",
+  "execution_status": "response_recorded",
+  "review_status": "not_reviewed",
+  "scope": "Actual local tool response authored in /root/baseline_1105; no expected answer or scoring criteria supplied.",
+  "html_generated": false,
+  "external_actions_performed": false,
+  "scope_recorded_at_utc": "2026-12-04T15:41:24.402346+00:00"
+}

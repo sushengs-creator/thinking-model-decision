@@ -1,0 +1,9 @@
+{
+  "checked_at": "2026-12-04T15:37:01.109773+00:00",
+  "validator": "skill-creator quick_validate.py",
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"skill-creator/scripts/quick_validate.py\", line 10, in <module>\n    import yaml\nModuleNotFoundError: No module named 'yaml'\n",
+  "scope": "Official frontmatter/name/scaffold checks only, not behavior or installation.",
+  "publication_transform": "Only local filesystem prefix removed from traceback; failure code and exception preserved. Raw record retained in maintenance receipts."
+}

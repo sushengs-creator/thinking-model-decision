@@ -1,0 +1,40 @@
+{
+  "case_id": "TM-173-appropriate",
+  "model_id": "TM-173",
+  "execution_context_id": "/root/author_164_172",
+  "execution_type": "actual_agent_local_tool_simulation",
+  "status": "response_recorded_not_reviewed",
+  "recorded_at": "2026-12-04T15:37:47.775025+00:00",
+  "time_note": "Actual UTC save time; resource reading and response generation occurred in this agent turn. No per-resource read start timestamp was retained.",
+  "resources_read": [
+    {
+      "path": "references/cards/TM-173.md",
+      "sha256": "4fbf86268cb44114b04a7c2051ccae138821d86619aa2c34b959f53a0dfc8fcc",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/tools/TM-173.md",
+      "sha256": "b916de8cfd3848909ceb19944f8b9593a5719a6835133780caa0512e05659070",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/user-models/TM-173.md",
+      "sha256": "564ee41dcc8f9d909a04796ee2e645d2a4a24c65eb5f7f45c7058572b5ab110d",
+      "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+      "read_start_codepoint": 4519,
+      "read_end_codepoint_exclusive": 6319,
+      "read_excerpt_sha256": "cfc2def816ee72f00fe1e620b36a0767f024ebdcf84b3b1db64178a1ce228f9d"
+    }
+  ],
+  "request_source_path": "drafts/TM-173/trial-requests.json",
+  "request_source_sha256": "a6f5a39494711d2f32e468083d410a517c6d4ed7c93f514f8a1974c021ccc093",
+  "input_path": "request.txt",
+  "input_sha256": "07416fedade21902b22e4eb525110b41963246f0b40eaa38c70228b850828749",
+  "output_path": "response.md",
+  "output_sha256": "4f424f70cfdbe165dd9a22d2b509dd2144377e0475251eb56ae601f1e4fe254d",
+  "notes": [
+    "No expected answers were supplied. No success verdict is recorded here.",
+    "Fictional local tool scenario; no contract, payment, message, calendar, or real-world action executed.",
+    "Full card and runtime read; source reading was limited to the final 1800 code points. Source provenance is inherited from staged files, not independently re-read on the web."
+  ]
+}

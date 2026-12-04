@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-12-04T15:37:26.754025+00:00",
+  "validator": "unmodified skill-creator quick_validate.py",
+  "exit_code": 0,
+  "stdout": "Skill is valid!\n",
+  "stderr": "",
+  "dependency_environment": "Existing maintenance virtualenv with PyYAML; no dependency installed",
+  "scope": "Official frontmatter/name/scaffold checks only, not behavior or installation.",
+  "initial_failure_record": "official-structure-first-failure.json"
+}

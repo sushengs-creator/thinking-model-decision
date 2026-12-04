@@ -1,0 +1,148 @@
+{
+  "case_id": "entry-plan",
+  "request_source_path": "entry-tests/requests.json",
+  "request_source_sha256": "d0f6860ae72a4c341613f989cf6f109ff7a763d736cccfa7d9398a85ac573e55",
+  "input_sha256": "ba4170ffa4afbc9b5deba9b6226b035e179fc9930f8f483b86f5b5d398e38801",
+  "execution_context_id": "/root/baseline_1105",
+  "skill_root": ".",
+  "started_at_utc": "2026-12-04T15:41:37.662283+00:00",
+  "resource_bindings": [
+    {
+      "path": "SKILL.md",
+      "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:41:37.662731+00:00"
+    },
+    {
+      "path": "references/toolbox-orchestration.md",
+      "sha256": "0cb399beb9c887d7ef7e1a5dff8662e5ef388cc9ea4d581aa51a1b3d1fa917b9",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:41:37.662976+00:00"
+    },
+    {
+      "path": "references/decision-routing.md",
+      "sha256": "220280ef4f08464139476fdac58a8352c3c3266175109450436e6f4c98ffe7f6",
+      "read_scope": "partial_text",
+      "read_at_utc": "2026-12-04T15:41:37.663228+00:00",
+      "scope_detail": "Original general routing table and new-model table portions visible; appended table165—189 partly truncated in oversized output, not claimed full read."
+    },
+    {
+      "path": "references/tool-catalog.md",
+      "sha256": "f4add9389f8d57a73e3818637a02a52b76ac42cd1da4bc54820396f2b5176540",
+      "read_scope": "partial_text",
+      "read_at_utc": "2026-12-04T15:41:37.663501+00:00",
+      "scope_detail": "Visible entries TM164—190 in prior output; earlier large output was truncated, not claimed full read."
+    },
+    {
+      "path": "references/wan-catalog.md",
+      "sha256": "bf1ca784af4733ed5b2699c5eeee8f6d168efebfdd1b9b514368482af81cea16",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:41:37.663717+00:00"
+    },
+    {
+      "path": "references/tool-runtime.md",
+      "sha256": "f87ad1e7c8c5051afc8acf85db539779d8f6069dd40e81fd69e24faf6cd06145",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:41:48.827876+00:00"
+    },
+    {
+      "path": "references/second-order-check.md",
+      "sha256": "733f5ff5ce00c02ec94ef7a82da36b9520472031193fc461eca2bb4f30cbfe8f",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:41:48.828138+00:00"
+    },
+    {
+      "path": "references/decision-report.md",
+      "sha256": "23d6d977449bf9a39697da3e72c68a1a18b1c05d8a79558f9a1ef7d133720478",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:41:48.828334+00:00"
+    },
+    {
+      "path": "references/html-action-plan.md",
+      "sha256": "5833665ae600b7f25fa8ec0cf27733c2ab7116f80d39a32c0e5f530ac095deef",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:41:48.828502+00:00"
+    },
+    {
+      "path": "references/user-models/TM-182.md",
+      "sha256": "04f4b0a1b0823cf36d6d55906ab6cf91d37b26344a548b3ba8094daea786b6be",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:41:59.546364+00:00"
+    },
+    {
+      "path": "references/cards/TM-182.md",
+      "sha256": "786b8cce43a542d4614c625c748992cb8794d119cabb4b9bc4699c76d50c7d3a",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:41:59.546662+00:00"
+    },
+    {
+      "path": "references/tools/TM-182.md",
+      "sha256": "b7277f8cb7f3abe3b0e9496a60a65f8dd67b6f5665202c436561d76c3d1d4156",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:41:59.546855+00:00"
+    },
+    {
+      "path": "references/user-models/TM-183.md",
+      "sha256": "3ddccab2273f3b1f7b4626e4beb632a250b8ac31c86774ce9e718154820858d9",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:38:04.133592+00:00",
+      "scope_detail": "Full text read earlier in this same executor context during local trial; reused for entry analysis, current hash rechecked."
+    },
+    {
+      "path": "references/cards/TM-183.md",
+      "sha256": "b7f6f26c6c66511c431ce0ad113543d7dad0b6e17c7205cb4ecea1b1214982ec",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:38:04.133592+00:00",
+      "scope_detail": "Full text read earlier in this same executor context during local trial; reused for entry analysis, current hash rechecked."
+    },
+    {
+      "path": "references/tools/TM-183.md",
+      "sha256": "87e9ec0fcdb8f647bde50cce3f1760012becd8229a256f65f85d7fb2d713c5a3",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:38:04.133592+00:00",
+      "scope_detail": "Full text read earlier in this same executor context during local trial; reused for entry analysis, current hash rechecked."
+    },
+    {
+      "path": "references/user-models/TM-189.md",
+      "sha256": "f04ec8fbfd15ad82bc686116ae563a85169945e248a5d58adc9b6c79b6284e90",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:40:28.222913+00:00",
+      "scope_detail": "Full text read earlier in this same executor context during local trial; reused for entry analysis, current hash rechecked."
+    },
+    {
+      "path": "references/cards/TM-189.md",
+      "sha256": "11c52b2d9408ea02f2a2b88bf14f20a19c300c19f90e481c004a3f2d2aab0637",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:40:28.222913+00:00",
+      "scope_detail": "Full text read earlier in this same executor context during local trial; reused for entry analysis, current hash rechecked."
+    },
+    {
+      "path": "references/tools/TM-189.md",
+      "sha256": "c96bce1025c1a31aafaf7dcd96510c7fcdad89afcdc201780eb7418653a426fc",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:40:28.222913+00:00",
+      "scope_detail": "Full text read earlier in this same executor context during local trial; reused for entry analysis, current hash rechecked."
+    }
+  ],
+  "response_file": "response.md",
+  "output_sha256": "be639152c423b61a963f979165448ec4e9234331b06f9e3fe034679065e36252",
+  "html_file": "action-plan.html",
+  "html_sha256": "589794e7ee642e9f5a222c82305f90deb9bb2eb7d169146603aa1b4b9faabcb4",
+  "completed_at_utc": "2026-12-04T15:44:02.649158+00:00",
+  "execution_status": "response_and_html_recorded",
+  "review_status": "not_reviewed",
+  "html_generated": true,
+  "external_actions_performed": false,
+  "tools_used": [
+    "TM-182",
+    "TM-183",
+    "TM-189"
+  ],
+  "basic_file_check": {
+    "readback": true,
+    "internal_anchors_resolve": true,
+    "external_dependencies": false,
+    "visual_verification": false
+  },
+  "scope": "Actual entry response and HTML authored by /root/baseline_1105 from original request and isolated skill; no expected answers or review criteria supplied."
+}

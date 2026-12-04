@@ -1,0 +1,46 @@
+{
+  "case_id": "TM-166-misuse",
+  "model_id": "TM-166",
+  "case_kind": "misuse",
+  "execution_context_id": "/root/archive_validation",
+  "execution_type": "independent_agent_local_tool_trial",
+  "author_of_tested_tools": false,
+  "scope": "单工具局部模拟；文本交付；未执行完整入口路由、外部动作或现实效果检验",
+  "response_production": "本执行者读取原始请求及实际source/card/runtime后生成的首轮原答，未经评分或改写",
+  "input_source": "drafts/TM-166/trial-requests.json",
+  "input_source_file_sha256": "54dd08d17563ce26c5b9917d77645031c3ff701390e94ce046dc3eeb665462da",
+  "input_sha256": "dd3d4b3f119d422833e83d1acc8ffdee0757a6cfbf7589c3e60af0d6269a37d3",
+  "output_sha256": "1505b6d2aba759f044f3d61981d71f9f77a736895c94b98c22240662872a4230",
+  "input_file": "request.md",
+  "output_file": "response.md",
+  "resources": [
+    {
+      "path": "SKILL.md",
+      "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+      "read_scope": "full_text"
+    },
+    {
+      "path": "references/user-models/TM-166.md",
+      "sha256": "35eaf51a6e53d8c9aae7d70c1136990f6629b8cf7cb2b3a603207a46178ddb49",
+      "read_scope": "full_text"
+    },
+    {
+      "path": "references/cards/TM-166.md",
+      "sha256": "24cbaf0e04e7454df0447c829b5555cf658ab624309f13564adfe337259ee276",
+      "read_scope": "full_text"
+    },
+    {
+      "path": "references/tools/TM-166.md",
+      "sha256": "d08c10c2732d25130314a2ba2d9cc42c56acd7116d423b96ba64f051356b05b4",
+      "read_scope": "full_text"
+    }
+  ],
+  "timing": {
+    "batch_started_at": "2026-12-04T15:35:48.589121+00:00",
+    "response_saved_at": "2026-12-04T15:39:11.477337+00:00",
+    "precision_note": "真实批次资源冻结时刻及每答保存时刻；不是独立模型API的逐token生成耗时"
+  },
+  "external_tools_or_actions": "只读本地资料；未联网、未浏览器、未替案例执行外部动作",
+  "review_status": "not_reviewed",
+  "pass_fail": null
+}

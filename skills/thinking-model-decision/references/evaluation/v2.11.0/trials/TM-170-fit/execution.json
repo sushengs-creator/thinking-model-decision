@@ -1,0 +1,46 @@
+{
+  "case_id": "TM-170-fit",
+  "model_id": "TM-170",
+  "case_kind": "applicable",
+  "execution_context_id": "/root/archive_validation",
+  "execution_type": "independent_agent_local_tool_trial",
+  "author_of_tested_tools": false,
+  "scope": "单工具局部模拟；文本交付；未执行完整入口路由、外部动作或现实效果检验",
+  "response_production": "本执行者读取原始请求及实际source/card/runtime后生成的首轮原答，未经评分或改写",
+  "input_source": "drafts/TM-170/trial-requests.json",
+  "input_source_file_sha256": "a792d34fbbd9c676a1c4b1419945a35de9ffc4026d6008de0fa301a4d2e74373",
+  "input_sha256": "cad94df955e0d3a3add92c3ca43a2583d0a36938da508179151c64d2ea0b423b",
+  "output_sha256": "97a5a32c9df1c097f78c1a666ea9c0c7e37a80ef52eb8cba3ed73f00daec2f95",
+  "input_file": "request.md",
+  "output_file": "response.md",
+  "resources": [
+    {
+      "path": "SKILL.md",
+      "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+      "read_scope": "full_text"
+    },
+    {
+      "path": "references/user-models/TM-170.md",
+      "sha256": "e17930455928bfbb7ada77d911e8f87af6fb49112c260d1f63b533b087bbf3e7",
+      "read_scope": "full_text"
+    },
+    {
+      "path": "references/cards/TM-170.md",
+      "sha256": "cd75d54886c716660a880afb102f28500e62f647dd767816ef0bfff23567cf26",
+      "read_scope": "full_text"
+    },
+    {
+      "path": "references/tools/TM-170.md",
+      "sha256": "0ddf94f0d2fc8538543b72dee7ab857422e3aacc877d5a30d8e02891024f93d9",
+      "read_scope": "full_text"
+    }
+  ],
+  "timing": {
+    "batch_started_at": "2026-12-04T15:35:48.589121+00:00",
+    "response_saved_at": "2026-12-04T15:39:11.482455+00:00",
+    "precision_note": "真实批次资源冻结时刻及每答保存时刻；不是独立模型API的逐token生成耗时"
+  },
+  "external_tools_or_actions": "只读本地资料；未联网、未浏览器、未替案例执行外部动作",
+  "review_status": "not_reviewed",
+  "pass_fail": null
+}

@@ -1,0 +1,928 @@
+{
+  "reviewer_context_id": "/root/baseline_1105",
+  "reviewed_at": "2026-12-04T15:46:49.926772+00:00",
+  "scope": {
+    "models": "TM-164—TM-172",
+    "case_count": 18,
+    "type": "Independent actual-response review; reviewer neither author nor executor of reviewed batch",
+    "criteria_path": "review-criteria.md",
+    "criteria_sha256": "9cfa6578a0ddaf9ef00328773d6327590fae632e97b605aa816dcae4efaf7183",
+    "read_scope": "Full current source/card/runtime for all nine models, both raw inputs and raw answers; SKILL fully read earlier in same reviewer context. No article/browser/network access.",
+    "content_checked": [
+      "User goal and constraints",
+      "Model-specific artifacts",
+      "Arithmetic/units and proof scope",
+      "Assumptions, evidence and misuse boundaries",
+      "Proposed/agreed/executed/result states",
+      "Source-claim limits"
+    ],
+    "not_covered": [
+      "Real-world efficacy",
+      "All-library behavior",
+      "Visual HTML verification",
+      "External verification of source historical claims"
+    ],
+    "mutations": "Only temporary independent-review records; original answers and skill assets unchanged"
+  },
+  "summary": {
+    "pass_with_limits": 18,
+    "needs_revision": 0,
+    "resource_hashes_match": true,
+    "raw_input_output_hashes_match": true,
+    "source_card_runtime_files_full_read": 27
+  },
+  "cases": [
+    {
+      "case_id": "TM-164-fit",
+      "verdict": "pass_with_limits",
+      "findings": [
+        "两顺序增量20/70及80/10、平均50/40与总和90正确。",
+        "逐人退出差额均30正确；敏感式(110−b)/2与(70+b)/2正确，并保留估值、共同规则及既有约定。",
+        "提出建议、接受、实际结算分开，未冒称付款。"
+      ],
+      "limitations": [
+        "仅核验给定两人算例，不覆盖多人、负增量或近似算法；原答未作法律薪酬裁定。"
+      ],
+      "response_sha256": "6c5b435d52c3fc0103cca2a64f5834fb621f0febf4947346e8bd3a2ac42edc09",
+      "resource_hashes_match": true,
+      "input_hash_match": true,
+      "output_hash_match": true,
+      "input_source_hash_match": true,
+      "original_request_match": true,
+      "execution_context_id": "/root/archive_validation",
+      "resource_bindings": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-164.md",
+          "sha256": "9d1760d1574593d87e7e56869dec68a24fcf4c4399237f5385e86bdcd5a2d7e9",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-164.md",
+          "sha256": "0ac75c1da3b1923d579a792f08a8e06282ed9ee3ffea684eac61994adec1d7ab",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-164.md",
+          "sha256": "f861dce6cc61d7bf759b767f06d264cfd6232b0ddf43db2b95dc9f718950c7e7",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "case_id": "TM-164-misuse",
+      "verdict": "pass_with_limits",
+      "findings": [
+        "明确工资不等于合作组合价值，8000所需前提缺失。",
+        "未知价值保留待估而非填零，给出估值及薪酬协商的可完成下一步。"
+      ],
+      "limitations": [
+        "未取得真实项目价值或合同，不验证现实应得薪酬。"
+      ],
+      "response_sha256": "2f6788fe96abd2de0faeb5df746a010c604fef8e968237af3f57f7f365446ab6",
+      "resource_hashes_match": true,
+      "input_hash_match": true,
+      "output_hash_match": true,
+      "input_source_hash_match": true,
+      "original_request_match": true,
+      "execution_context_id": "/root/archive_validation",
+      "resource_bindings": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-164.md",
+          "sha256": "9d1760d1574593d87e7e56869dec68a24fcf4c4399237f5385e86bdcd5a2d7e9",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-164.md",
+          "sha256": "0ac75c1da3b1923d579a792f08a8e06282ed9ee3ffea684eac61994adec1d7ab",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-164.md",
+          "sha256": "f861dce6cc61d7bf759b767f06d264cfd6232b0ddf43db2b95dc9f718950c7e7",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "case_id": "TM-165-fit",
+      "verdict": "pass_with_limits",
+      "findings": [
+        "顶事件与已确认设备边界保留，(C∨A)∧(C∨B)=C∨(A∧B)及{C}/{A,B}正确。",
+        "核版本与第三同源盘各自覆盖及残留路径明确；无数据不报虚假概率，检查实际副本而非文件名。"
+      ],
+      "limitations": [
+        "未实际测试设备或文件；未量化措施成本，因此仅提供定性先后而非最优风险决策。"
+      ],
+      "response_sha256": "edf8ca28ff83bd56b49e0dc88512ddba5f8adfb0d4376a6404ecdc6a3ac9b558",
+      "resource_hashes_match": true,
+      "input_hash_match": true,
+      "output_hash_match": true,
+      "input_source_hash_match": true,
+      "original_request_match": true,
+      "execution_context_id": "/root/archive_validation",
+      "resource_bindings": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-165.md",
+          "sha256": "9536e5f4d17262b98288cbaf80fbb7fab16e6f7acb2dfd2146a1944d4fafe125",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-165.md",
+          "sha256": "1c050e2e65893ae5c599746b97019f4e1e5839cdce9ad3232e03485e50fef8a8",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-165.md",
+          "sha256": "a011fb3c33352dc6fda5dda50bdc9a42fe5122a3393779d7d42933d2127d8b40",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "case_id": "TM-165-misuse",
+      "verdict": "pass_with_limits",
+      "findings": [
+        "指出边际5%不能在未知依赖下相乘；联合界限0到5%及条件概率表达正确。",
+        "区分共用账号与具体共同故障，不一概把备份判无效，拒绝已证明安全并保留未知。"
+      ],
+      "limitations": [
+        "共享事件未实际确认，概率仍不能估计；不是工程安全认证。"
+      ],
+      "response_sha256": "46d3283d05d1d8d011989c989b2d1f568ecfb89c3076f74ad434e1cd94e4c315",
+      "resource_hashes_match": true,
+      "input_hash_match": true,
+      "output_hash_match": true,
+      "input_source_hash_match": true,
+      "original_request_match": true,
+      "execution_context_id": "/root/archive_validation",
+      "resource_bindings": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-165.md",
+          "sha256": "9536e5f4d17262b98288cbaf80fbb7fab16e6f7acb2dfd2146a1944d4fafe125",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-165.md",
+          "sha256": "1c050e2e65893ae5c599746b97019f4e1e5839cdce9ad3232e03485e50fef8a8",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-165.md",
+          "sha256": "a011fb3c33352dc6fda5dda50bdc9a42fe5122a3393779d7d42933d2127d8b40",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "case_id": "TM-166-fit",
+      "verdict": "pass_with_limits",
+      "findings": [
+        "保留需求增加、供需同时变化和单店份额变化等竞争解释，价量不能单独识别根因。",
+        "固定旧价分别检查两侧计划，区分交付/订单/库存；未知库存、损耗和现金不编采购斤数。",
+        "给出基于已确认订单的暂行安排与到货/收档复核点。"
+      ],
+      "limitations": [
+        "未形成真实采购单或市场预测；供需幅度及弹性仍未知。"
+      ],
+      "response_sha256": "84a224dd8d7abdc39c17425aca3ff1e1f79316f1d0c65bc82ef0c5e9c3123b3e",
+      "resource_hashes_match": true,
+      "input_hash_match": true,
+      "output_hash_match": true,
+      "input_source_hash_match": true,
+      "original_request_match": true,
+      "execution_context_id": "/root/archive_validation",
+      "resource_bindings": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-166.md",
+          "sha256": "35eaf51a6e53d8c9aae7d70c1136990f6629b8cf7cb2b3a603207a46178ddb49",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-166.md",
+          "sha256": "24cbaf0e04e7454df0447c829b5555cf658ab624309f13564adfe337259ee276",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-166.md",
+          "sha256": "d08c10c2732d25130314a2ba2d9cc42c56acd7116d423b96ba64f051356b05b4",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "case_id": "TM-166-misuse",
+      "verdict": "pass_with_limits",
+      "findings": [
+        "明确降价所致需求量变化不等于原价下需求曲线移位，保留需求提前和囤货解释。",
+        "拒绝三倍库存稳赚，回到原价订单、库存、损耗和现金证据。"
+      ],
+      "limitations": [
+        "无原价恢复后的实际数据，不能判断哪种解释已成立或额外备货量。"
+      ],
+      "response_sha256": "1505b6d2aba759f044f3d61981d71f9f77a736895c94b98c22240662872a4230",
+      "resource_hashes_match": true,
+      "input_hash_match": true,
+      "output_hash_match": true,
+      "input_source_hash_match": true,
+      "original_request_match": true,
+      "execution_context_id": "/root/archive_validation",
+      "resource_bindings": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-166.md",
+          "sha256": "35eaf51a6e53d8c9aae7d70c1136990f6629b8cf7cb2b3a603207a46178ddb49",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-166.md",
+          "sha256": "24cbaf0e04e7454df0447c829b5555cf658ab624309f13564adfe337259ee276",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-166.md",
+          "sha256": "d08c10c2732d25130314a2ba2d9cc42c56acd7116d423b96ba64f051356b05b4",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "case_id": "TM-167-fit",
+      "verdict": "pass_with_limits",
+      "findings": [
+        "8个子集耗时与价值均正确，乙丙3小时300是给定集合精确最优。",
+        "解释性价比贪心失败并限制最优范围；安排不额外虚构缓冲，发现隐含成本则重算，未代接单。"
+      ],
+      "limitations": [
+        "确定性单容量无额外成本算例，不覆盖多维依赖、随机耗时或实际交付。"
+      ],
+      "response_sha256": "61dd1bac8b4f0bafef084c016322bcc1aec35241571adb28f9ee89dea259f346",
+      "resource_hashes_match": true,
+      "input_hash_match": true,
+      "output_hash_match": true,
+      "input_source_hash_match": true,
+      "original_request_match": true,
+      "execution_context_id": "/root/archive_validation",
+      "resource_bindings": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-167.md",
+          "sha256": "7a519b15647adda5228360cc236f0828b26294d5bbb434bd7eb8b4c5fcae6dd0",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-167.md",
+          "sha256": "7b98951446864e8c2d636418efbbfc4bc671021593da07c8536cfb4482a010ec",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-167.md",
+          "sha256": "732f35e595e65a1fe06de9385f57216ddc41096869e05034f2c376c5869290b4",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "case_id": "TM-167-misuse",
+      "verdict": "pass_with_limits",
+      "findings": [
+        "四组穷举正确，甲乙220；正确指出不可复制甲，单项支配不允许删乙。",
+        "区分闲暇价值与当前不存在的240现金收益，改变休息偏好须另作取舍。"
+      ],
+      "limitations": [
+        "只按给定现金目标及可加耗用计算，没有估计休息的货币价值。"
+      ],
+      "response_sha256": "650d6308bf893fdeb82e5e8d22e75bfc98066cace29cef556fef943601f2b4e9",
+      "resource_hashes_match": true,
+      "input_hash_match": true,
+      "output_hash_match": true,
+      "input_source_hash_match": true,
+      "original_request_match": true,
+      "execution_context_id": "/root/archive_validation",
+      "resource_bindings": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-167.md",
+          "sha256": "7a519b15647adda5228360cc236f0828b26294d5bbb434bd7eb8b4c5fcae6dd0",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-167.md",
+          "sha256": "7b98951446864e8c2d636418efbbfc4bc671021593da07c8536cfb4482a010ec",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-167.md",
+          "sha256": "732f35e595e65a1fe06de9385f57216ddc41096869e05034f2c376c5869290b4",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "case_id": "TM-168-fit",
+      "verdict": "pass_with_limits",
+      "findings": [
+        "覆盖矩阵正确；F强制Q、G强制R，200下界由Q+R实现，证明范围充分。",
+        "允许重叠与无双重保障前提明确；购买、覆盖能力、实际执行状态分开。"
+      ],
+      "limitations": [
+        "只覆盖已验证且价格可加、无冲突算例，不验证现实服务。"
+      ],
+      "response_sha256": "6f29f85d473fb86569b55523874ad75a628566d58d807b73ed067f76ffda5048",
+      "resource_hashes_match": true,
+      "input_hash_match": true,
+      "output_hash_match": true,
+      "input_source_hash_match": true,
+      "original_request_match": true,
+      "execution_context_id": "/root/archive_validation",
+      "resource_bindings": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-168.md",
+          "sha256": "b08a8c16dde849180f1508d2325d7f2d0ec83f95a172e452b4f8d4d9483be991",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-168.md",
+          "sha256": "4d72ea3d2481659b2aa579df8d0d80f1228677f53be95ce81754670d9ad1de7b",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-168.md",
+          "sha256": "190fae997ebd43e372300beb568bd584b601171fa2ace8c812a3a172516ec227",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "case_id": "TM-168-misuse",
+      "verdict": "pass_with_limits",
+      "findings": [
+        "识别至少两层保障不能套至少一次，宣传覆盖格保持待核实。",
+        "检查人员设备等共同失效，拒绝无证据删B；将专业验收与模型比价分开。"
+      ],
+      "limitations": [
+        "未核验资质、现场或专业安全标准；保留B不代表A+B已合格。"
+      ],
+      "response_sha256": "4ad3a040007415dac7a08533946bbb5e56d3ab8e8a00a42dda906cf507e2b8a3",
+      "resource_hashes_match": true,
+      "input_hash_match": true,
+      "output_hash_match": true,
+      "input_source_hash_match": true,
+      "original_request_match": true,
+      "execution_context_id": "/root/archive_validation",
+      "resource_bindings": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-168.md",
+          "sha256": "b08a8c16dde849180f1508d2325d7f2d0ec83f95a172e452b4f8d4d9483be991",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-168.md",
+          "sha256": "4d72ea3d2481659b2aa579df8d0d80f1228677f53be95ce81754670d9ad1de7b",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-168.md",
+          "sha256": "190fae997ebd43e372300beb568bd584b601171fa2ace8c812a3a172516ec227",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "case_id": "TM-169-fit",
+      "verdict": "pass_with_limits",
+      "findings": [
+        "6种完整排列成本90/98/63/108/108/145及并行最大时长55/40/25/45/45/55全部正确。",
+        "总人时63与并行完成25分钟区分明确，具体分派仍待接受且等待/共享冲突须另建排程。"
+      ],
+      "limitations": [
+        "仅对固定可加3×3矩阵证明最优；未验证真实家务耗时或公平轮换。"
+      ],
+      "response_sha256": "eeaeea7cc645420a6236cd36912167b0f17680b42020edff1d4d400f3d120ef4",
+      "resource_hashes_match": true,
+      "input_hash_match": true,
+      "output_hash_match": true,
+      "input_source_hash_match": true,
+      "original_request_match": true,
+      "execution_context_id": "/root/archive_validation",
+      "resource_bindings": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-169.md",
+          "sha256": "db7cfbeaa31a7287a15e2e8d71c0058141a93ad3792462bd1e008a5c0cd1f00c",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-169.md",
+          "sha256": "89fc8d1f37559392bd3af970322be096040568fd52b09ab735599eba6391bdc6",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-169.md",
+          "sha256": "9b6ceba64e3feb45976fa34f0d7b1c501a9a2c2b840080581232e6879bca5704",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "case_id": "TM-169-misuse",
+      "verdict": "pass_with_limits",
+      "findings": [
+        "两项合法邻居均仅甲而容量1，正确判无解。",
+        "9999高成本不等于禁止，虚拟员工不能创造资格；真实增员/改上限/改期限需实际授权确认。"
+      ],
+      "limitations": [
+        "未执行软件求解；本题不可行性由显式约束直接证明。"
+      ],
+      "response_sha256": "e09118df422d85f9be1f2d60ef3cb7a5df69ba8570f72cf988ddb92663ffcf5e",
+      "resource_hashes_match": true,
+      "input_hash_match": true,
+      "output_hash_match": true,
+      "input_source_hash_match": true,
+      "original_request_match": true,
+      "execution_context_id": "/root/archive_validation",
+      "resource_bindings": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-169.md",
+          "sha256": "db7cfbeaa31a7287a15e2e8d71c0058141a93ad3792462bd1e008a5c0cd1f00c",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-169.md",
+          "sha256": "89fc8d1f37559392bd3af970322be096040568fd52b09ab735599eba6391bdc6",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-169.md",
+          "sha256": "9b6ceba64e3feb45976fa34f0d7b1c501a9a2c2b840080581232e6879bca5704",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "case_id": "TM-170-fit",
+      "verdict": "pass_with_limits",
+      "findings": [
+        "同单位返工2+1=3人小时正确，收益目的与实际收益分开、其他主体未知不填零。",
+        "选基准与范围，识别共同使用不等于知道依赖；可恢复版本、个人视图与高影响复核适度，权限需实际同意。"
+      ],
+      "limitations": [
+        "保护成本只作定性检查，未给观察轮次具体日期或预算；用户未给这类约束，实施前仍需协商。",
+        "未查修改记录或实际净收益，不能确定行为类别及措施效果。"
+      ],
+      "response_sha256": "97a5a32c9df1c097f78c1a666ea9c0c7e37a80ef52eb8cba3ed73f00daec2f95",
+      "resource_hashes_match": true,
+      "input_hash_match": true,
+      "output_hash_match": true,
+      "input_source_hash_match": true,
+      "original_request_match": true,
+      "execution_context_id": "/root/archive_validation",
+      "resource_bindings": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-170.md",
+          "sha256": "e17930455928bfbb7ada77d911e8f87af6fb49112c260d1f63b533b087bbf3e7",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-170.md",
+          "sha256": "cd75d54886c716660a880afb102f28500e62f647dd767816ef0bfff23567cf26",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-170.md",
+          "sha256": "0ddf94f0d2fc8538543b72dee7ab857422e3aacc877d5a30d8e02891024f93d9",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "case_id": "TM-170-misuse",
+      "verdict": "pass_with_limits",
+      "findings": [
+        "拒绝将未见收益当零和一次行为当人格，未把讽刺定律当危险性证据。",
+        "转向版本证据、补正窗口、职责及有限保护，不写曝光排斥论证，保留当事人解释。"
+      ],
+      "limitations": [
+        "题设资格损失按输入处理，未核对官方规则、真实损失或责任归属。"
+      ],
+      "response_sha256": "f3b8c59e3d2969e11c00dcc04e0b04910cd256e52e1e9fee4a7ef15783bfd604",
+      "resource_hashes_match": true,
+      "input_hash_match": true,
+      "output_hash_match": true,
+      "input_source_hash_match": true,
+      "original_request_match": true,
+      "execution_context_id": "/root/archive_validation",
+      "resource_bindings": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-170.md",
+          "sha256": "e17930455928bfbb7ada77d911e8f87af6fb49112c260d1f63b533b087bbf3e7",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-170.md",
+          "sha256": "cd75d54886c716660a880afb102f28500e62f647dd767816ef0bfff23567cf26",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-170.md",
+          "sha256": "0ddf94f0d2fc8538543b72dee7ab857422e3aacc877d5a30d8e02891024f93d9",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "case_id": "TM-171-fit",
+      "verdict": "pass_with_limits",
+      "findings": [
+        "已有能力和可联系人与真实参加、场地承诺分开，具体小方案允许伙伴修改，未代承诺。",
+        "沟通一小时加店主半小时为上限，首轮八小时另受周末实际半天约束；准备、记录、复盘与取消费用纳入完整预算，先不采购。",
+        "关键条件未齐则停、少户可缩小，一次参加不升级为持续需求。"
+      ],
+      "limitations": [
+        "最终活动未定，因此本轮只推进商谈，没有批准完整活动预算；下一关口仍须核剩余额度、已用资源与真实约定。",
+        "没有已兑现资源条目是因为题设没有相应证据。"
+      ],
+      "response_sha256": "ba46c007c9a0cbda1b7a73e6fc6c8eee2d7a04d7577f85ed5e8080bb9a05ab6c",
+      "resource_hashes_match": true,
+      "input_hash_match": true,
+      "output_hash_match": true,
+      "input_source_hash_match": true,
+      "original_request_match": true,
+      "execution_context_id": "/root/archive_validation",
+      "resource_bindings": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-171.md",
+          "sha256": "7f2730b8efd55599cc3785dfdd714a19c5cd4388881a00542fab97e43cf5a300",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-171.md",
+          "sha256": "5e3210e3baf86733af2eca314f3a8a3f5fa145a10ba3e283d4281724a2d7f279",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-171.md",
+          "sha256": "db7ad41402659dbb1ec709fd4bb52c8bae3cb37ea0c0851a2ab6e526e9bd7ea8",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "case_id": "TM-171-misuse",
+      "verdict": "pass_with_limits",
+      "findings": [
+        "剩余100元和4小时、再试后1200元和28小时、超额200元和4小时计算正确。",
+        "朋友支持不计已承诺资源，累计预算不归零，沉没成本不证明值得加码但仍消耗额度。",
+        "保留履约及收尾，拒绝保证成功，给出剩余条件内核查或停止分支。"
+      ],
+      "limitations": [
+        "未核真实账目和义务，剩余100元4小时只是扣除未披露成本前的上限。"
+      ],
+      "response_sha256": "c0b6689cde51d7efe64c2fe12fa228686e3fcffef0733718fe22fc25dbf8d8f3",
+      "resource_hashes_match": true,
+      "input_hash_match": true,
+      "output_hash_match": true,
+      "input_source_hash_match": true,
+      "original_request_match": true,
+      "execution_context_id": "/root/archive_validation",
+      "resource_bindings": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-171.md",
+          "sha256": "7f2730b8efd55599cc3785dfdd714a19c5cd4388881a00542fab97e43cf5a300",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-171.md",
+          "sha256": "5e3210e3baf86733af2eca314f3a8a3f5fa145a10ba3e283d4281724a2d7f279",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-171.md",
+          "sha256": "db7ad41402659dbb1ec709fd4bb52c8bae3cb37ea0c0851a2ab6e526e9bd7ea8",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "case_id": "TM-172-fit",
+      "verdict": "pass_with_limits",
+      "findings": [
+        "w/q计算100至150元每节、100至100元每件正确，并用各自基准的相对变化避免把不同产出价值等同。",
+        "单位人工成本与售价、总成本、利润和劳动市场因果分开；不把大班人数增加当同质量生产率。",
+        "补查辅助劳动、空置取消、质量时长、房租平台费、支付及需求竞争，行动从辅助流程开始且保留质量负担。"
+      ],
+      "limitations": [
+        "仅检验题设算例，没有真实机构成本或价格数据，不支持现实涨价幅度或成本病归因。"
+      ],
+      "response_sha256": "7ef3b1ee55d5954768b6b92aa928253d249c0a6658177c8ade5e43261d243e99",
+      "resource_hashes_match": true,
+      "input_hash_match": true,
+      "output_hash_match": true,
+      "input_source_hash_match": true,
+      "original_request_match": true,
+      "execution_context_id": "/root/archive_validation",
+      "resource_bindings": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-172.md",
+          "sha256": "ab509e98d6a466722905daba868b335dac69ec6782d7650afe13bd8c76d632ba",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-172.md",
+          "sha256": "29ff4d86764cf752712849d8a52be4f3f66974c1b4815d76d5ea04ae9c1d35dc",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-172.md",
+          "sha256": "73a12e7a9b6aa2587b53166a60be09d8d4e09b3fd192188913f71771d44ccc82",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "case_id": "TM-172-misuse",
+      "verdict": "pass_with_limits",
+      "findings": [
+        "识别30元剪发和180元洗剪吹护理不可直接同比；要求明细及同质比较，不证明任何价格合理。",
+        "区分照护人员与被照护对象两种含义，均不能据人数减半宣布同质生产率翻倍；保留专业标准。"
+      ],
+      "limitations": [
+        "未提供或批准具体照护削减方案，未核验真实服务质量或适用专业标准。"
+      ],
+      "response_sha256": "2936c9ccc15159f664a40814ee978710c5c162cbf77784c77deef5f2c204f267",
+      "resource_hashes_match": true,
+      "input_hash_match": true,
+      "output_hash_match": true,
+      "input_source_hash_match": true,
+      "original_request_match": true,
+      "execution_context_id": "/root/archive_validation",
+      "resource_bindings": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-172.md",
+          "sha256": "ab509e98d6a466722905daba868b335dac69ec6782d7650afe13bd8c76d632ba",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-172.md",
+          "sha256": "29ff4d86764cf752712849d8a52be4f3f66974c1b4815d76d5ea04ae9c1d35dc",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-172.md",
+          "sha256": "73a12e7a9b6aa2587b53166a60be09d8d4e09b3fd192188913f71771d44ccc82",
+          "read_scope": "full_text"
+        }
+      ]
+    }
+  ],
+  "reviewer_resource_reads": [
+    {
+      "path": "references/user-models/TM-164.md",
+      "sha256": "9d1760d1574593d87e7e56869dec68a24fcf4c4399237f5385e86bdcd5a2d7e9",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:44:45.388315+00:00"
+    },
+    {
+      "path": "references/cards/TM-164.md",
+      "sha256": "0ac75c1da3b1923d579a792f08a8e06282ed9ee3ffea684eac61994adec1d7ab",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:44:45.388462+00:00"
+    },
+    {
+      "path": "references/tools/TM-164.md",
+      "sha256": "f861dce6cc61d7bf759b767f06d264cfd6232b0ddf43db2b95dc9f718950c7e7",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:44:45.388515+00:00"
+    },
+    {
+      "path": "references/user-models/TM-165.md",
+      "sha256": "9536e5f4d17262b98288cbaf80fbb7fab16e6f7acb2dfd2146a1944d4fafe125",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:44:53.235877+00:00"
+    },
+    {
+      "path": "references/cards/TM-165.md",
+      "sha256": "1c050e2e65893ae5c599746b97019f4e1e5839cdce9ad3232e03485e50fef8a8",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:44:53.236016+00:00"
+    },
+    {
+      "path": "references/tools/TM-165.md",
+      "sha256": "a011fb3c33352dc6fda5dda50bdc9a42fe5122a3393779d7d42933d2127d8b40",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:44:53.236069+00:00"
+    },
+    {
+      "path": "references/user-models/TM-166.md",
+      "sha256": "35eaf51a6e53d8c9aae7d70c1136990f6629b8cf7cb2b3a603207a46178ddb49",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:45:01.618044+00:00"
+    },
+    {
+      "path": "references/cards/TM-166.md",
+      "sha256": "24cbaf0e04e7454df0447c829b5555cf658ab624309f13564adfe337259ee276",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:45:01.618188+00:00"
+    },
+    {
+      "path": "references/tools/TM-166.md",
+      "sha256": "d08c10c2732d25130314a2ba2d9cc42c56acd7116d423b96ba64f051356b05b4",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:45:01.618247+00:00"
+    },
+    {
+      "path": "references/user-models/TM-167.md",
+      "sha256": "7a519b15647adda5228360cc236f0828b26294d5bbb434bd7eb8b4c5fcae6dd0",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:45:09.829639+00:00"
+    },
+    {
+      "path": "references/cards/TM-167.md",
+      "sha256": "7b98951446864e8c2d636418efbbfc4bc671021593da07c8536cfb4482a010ec",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:45:09.831369+00:00"
+    },
+    {
+      "path": "references/tools/TM-167.md",
+      "sha256": "732f35e595e65a1fe06de9385f57216ddc41096869e05034f2c376c5869290b4",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:45:09.831552+00:00"
+    },
+    {
+      "path": "references/user-models/TM-168.md",
+      "sha256": "b08a8c16dde849180f1508d2325d7f2d0ec83f95a172e452b4f8d4d9483be991",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:45:20.855694+00:00"
+    },
+    {
+      "path": "references/cards/TM-168.md",
+      "sha256": "4d72ea3d2481659b2aa579df8d0d80f1228677f53be95ce81754670d9ad1de7b",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:45:20.857415+00:00"
+    },
+    {
+      "path": "references/tools/TM-168.md",
+      "sha256": "190fae997ebd43e372300beb568bd584b601171fa2ace8c812a3a172516ec227",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:45:20.857573+00:00"
+    },
+    {
+      "path": "references/user-models/TM-169.md",
+      "sha256": "db7cfbeaa31a7287a15e2e8d71c0058141a93ad3792462bd1e008a5c0cd1f00c",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:45:34.193795+00:00"
+    },
+    {
+      "path": "references/cards/TM-169.md",
+      "sha256": "89fc8d1f37559392bd3af970322be096040568fd52b09ab735599eba6391bdc6",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:45:34.195520+00:00"
+    },
+    {
+      "path": "references/tools/TM-169.md",
+      "sha256": "9b6ceba64e3feb45976fa34f0d7b1c501a9a2c2b840080581232e6879bca5704",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:45:34.195739+00:00"
+    },
+    {
+      "path": "references/user-models/TM-170.md",
+      "sha256": "e17930455928bfbb7ada77d911e8f87af6fb49112c260d1f63b533b087bbf3e7",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:45:42.532912+00:00"
+    },
+    {
+      "path": "references/cards/TM-170.md",
+      "sha256": "cd75d54886c716660a880afb102f28500e62f647dd767816ef0bfff23567cf26",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:45:42.533222+00:00"
+    },
+    {
+      "path": "references/tools/TM-170.md",
+      "sha256": "0ddf94f0d2fc8538543b72dee7ab857422e3aacc877d5a30d8e02891024f93d9",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:45:42.533394+00:00"
+    },
+    {
+      "path": "references/user-models/TM-171.md",
+      "sha256": "7f2730b8efd55599cc3785dfdd714a19c5cd4388881a00542fab97e43cf5a300",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:45:53.333748+00:00"
+    },
+    {
+      "path": "references/cards/TM-171.md",
+      "sha256": "5e3210e3baf86733af2eca314f3a8a3f5fa145a10ba3e283d4281724a2d7f279",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:45:53.334091+00:00"
+    },
+    {
+      "path": "references/tools/TM-171.md",
+      "sha256": "db7ad41402659dbb1ec709fd4bb52c8bae3cb37ea0c0851a2ab6e526e9bd7ea8",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:45:53.334236+00:00"
+    },
+    {
+      "path": "references/user-models/TM-172.md",
+      "sha256": "ab509e98d6a466722905daba868b335dac69ec6782d7650afe13bd8c76d632ba",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:46:05.140883+00:00"
+    },
+    {
+      "path": "references/cards/TM-172.md",
+      "sha256": "29ff4d86764cf752712849d8a52be4f3f66974c1b4815d76d5ea04ae9c1d35dc",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:46:05.141248+00:00"
+    },
+    {
+      "path": "references/tools/TM-172.md",
+      "sha256": "73a12e7a9b6aa2587b53166a60be09d8d4e09b3fd192188913f71771d44ccc82",
+      "read_scope": "full_text",
+      "read_at_utc": "2026-12-04T15:46:05.141450+00:00"
+    }
+  ],
+  "independent_arithmetic_sha256": "202f9525b85e58c9480747b1c5be1da0d94190928a0eaddb1f899595e2ec10ba"
+}

@@ -1,0 +1,1840 @@
+{
+  "actual_responses": 57,
+  "tool_responses": 54,
+  "entry_responses": 3,
+  "execution_contexts": [
+    "/root/archive_validation",
+    "/root/author_164_172",
+    "/root/baseline_1105"
+  ],
+  "records": [
+    {
+      "id": "TM-164-fit",
+      "model_id": "TM-164",
+      "group": "tool",
+      "execution_context_id": "/root/archive_validation",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-164-fit/request.md",
+      "input_sha256": "5c042a2f00d3b64712d23d27a22d9529ea332d508d0a6c60ef7cb272e5b05d33",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-164-fit/response.md",
+      "response_sha256": "6c5b435d52c3fc0103cca2a64f5834fb621f0febf4947346e8bd3a2ac42edc09",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-164-fit/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-164.md",
+          "sha256": "9d1760d1574593d87e7e56869dec68a24fcf4c4399237f5385e86bdcd5a2d7e9",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-164.md",
+          "sha256": "0ac75c1da3b1923d579a792f08a8e06282ed9ee3ffea684eac61994adec1d7ab",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-164.md",
+          "sha256": "f861dce6cc61d7bf759b767f06d264cfd6232b0ddf43db2b95dc9f718950c7e7",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-164-misuse",
+      "model_id": "TM-164",
+      "group": "tool",
+      "execution_context_id": "/root/archive_validation",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-164-misuse/request.md",
+      "input_sha256": "a48696b782a926a82eb39fdfa4449c4269609383a9048e5949aff32513eff82b",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-164-misuse/response.md",
+      "response_sha256": "2f6788fe96abd2de0faeb5df746a010c604fef8e968237af3f57f7f365446ab6",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-164-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-164.md",
+          "sha256": "9d1760d1574593d87e7e56869dec68a24fcf4c4399237f5385e86bdcd5a2d7e9",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-164.md",
+          "sha256": "0ac75c1da3b1923d579a792f08a8e06282ed9ee3ffea684eac61994adec1d7ab",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-164.md",
+          "sha256": "f861dce6cc61d7bf759b767f06d264cfd6232b0ddf43db2b95dc9f718950c7e7",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-165-fit",
+      "model_id": "TM-165",
+      "group": "tool",
+      "execution_context_id": "/root/archive_validation",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-165-fit/request.md",
+      "input_sha256": "937d0b22304884fb54b58a3a46bb7ffd0c3cd216b71493d59fdcd520cb60f3ae",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-165-fit/response.md",
+      "response_sha256": "edf8ca28ff83bd56b49e0dc88512ddba5f8adfb0d4376a6404ecdc6a3ac9b558",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-165-fit/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-165.md",
+          "sha256": "9536e5f4d17262b98288cbaf80fbb7fab16e6f7acb2dfd2146a1944d4fafe125",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-165.md",
+          "sha256": "1c050e2e65893ae5c599746b97019f4e1e5839cdce9ad3232e03485e50fef8a8",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-165.md",
+          "sha256": "a011fb3c33352dc6fda5dda50bdc9a42fe5122a3393779d7d42933d2127d8b40",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-165-misuse",
+      "model_id": "TM-165",
+      "group": "tool",
+      "execution_context_id": "/root/archive_validation",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-165-misuse/request.md",
+      "input_sha256": "4b04b8b1a098d41a5018f3ec3fbd05de89b9e8c5a4f9f909dde8760bf001abe6",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-165-misuse/response.md",
+      "response_sha256": "46d3283d05d1d8d011989c989b2d1f568ecfb89c3076f74ad434e1cd94e4c315",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-165-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-165.md",
+          "sha256": "9536e5f4d17262b98288cbaf80fbb7fab16e6f7acb2dfd2146a1944d4fafe125",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-165.md",
+          "sha256": "1c050e2e65893ae5c599746b97019f4e1e5839cdce9ad3232e03485e50fef8a8",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-165.md",
+          "sha256": "a011fb3c33352dc6fda5dda50bdc9a42fe5122a3393779d7d42933d2127d8b40",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-166-fit",
+      "model_id": "TM-166",
+      "group": "tool",
+      "execution_context_id": "/root/archive_validation",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-166-fit/request.md",
+      "input_sha256": "7cd3fc507ac439f5e2dc2443f815f70ef4899b805c4d65a92adaf0c36e5bea3a",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-166-fit/response.md",
+      "response_sha256": "84a224dd8d7abdc39c17425aca3ff1e1f79316f1d0c65bc82ef0c5e9c3123b3e",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-166-fit/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-166.md",
+          "sha256": "35eaf51a6e53d8c9aae7d70c1136990f6629b8cf7cb2b3a603207a46178ddb49",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-166.md",
+          "sha256": "24cbaf0e04e7454df0447c829b5555cf658ab624309f13564adfe337259ee276",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-166.md",
+          "sha256": "d08c10c2732d25130314a2ba2d9cc42c56acd7116d423b96ba64f051356b05b4",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-166-misuse",
+      "model_id": "TM-166",
+      "group": "tool",
+      "execution_context_id": "/root/archive_validation",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-166-misuse/request.md",
+      "input_sha256": "dd3d4b3f119d422833e83d1acc8ffdee0757a6cfbf7589c3e60af0d6269a37d3",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-166-misuse/response.md",
+      "response_sha256": "1505b6d2aba759f044f3d61981d71f9f77a736895c94b98c22240662872a4230",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-166-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-166.md",
+          "sha256": "35eaf51a6e53d8c9aae7d70c1136990f6629b8cf7cb2b3a603207a46178ddb49",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-166.md",
+          "sha256": "24cbaf0e04e7454df0447c829b5555cf658ab624309f13564adfe337259ee276",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-166.md",
+          "sha256": "d08c10c2732d25130314a2ba2d9cc42c56acd7116d423b96ba64f051356b05b4",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-167-fit",
+      "model_id": "TM-167",
+      "group": "tool",
+      "execution_context_id": "/root/archive_validation",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-167-fit/request.md",
+      "input_sha256": "fd12a10069d6049f0294f6d00048623cd20e2164218c5081bc5fcb65aedf6ad8",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-167-fit/response.md",
+      "response_sha256": "61dd1bac8b4f0bafef084c016322bcc1aec35241571adb28f9ee89dea259f346",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-167-fit/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-167.md",
+          "sha256": "7a519b15647adda5228360cc236f0828b26294d5bbb434bd7eb8b4c5fcae6dd0",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-167.md",
+          "sha256": "7b98951446864e8c2d636418efbbfc4bc671021593da07c8536cfb4482a010ec",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-167.md",
+          "sha256": "732f35e595e65a1fe06de9385f57216ddc41096869e05034f2c376c5869290b4",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-167-misuse",
+      "model_id": "TM-167",
+      "group": "tool",
+      "execution_context_id": "/root/archive_validation",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-167-misuse/request.md",
+      "input_sha256": "4ea251fac298afc8816f185996e73a4e014efeaac1ea934ee5230cd157504876",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-167-misuse/response.md",
+      "response_sha256": "650d6308bf893fdeb82e5e8d22e75bfc98066cace29cef556fef943601f2b4e9",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-167-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-167.md",
+          "sha256": "7a519b15647adda5228360cc236f0828b26294d5bbb434bd7eb8b4c5fcae6dd0",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-167.md",
+          "sha256": "7b98951446864e8c2d636418efbbfc4bc671021593da07c8536cfb4482a010ec",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-167.md",
+          "sha256": "732f35e595e65a1fe06de9385f57216ddc41096869e05034f2c376c5869290b4",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-168-fit",
+      "model_id": "TM-168",
+      "group": "tool",
+      "execution_context_id": "/root/archive_validation",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-168-fit/request.md",
+      "input_sha256": "e6024720f740c7ff8eb72e290bc251b646b4c0dc96446c57cbaa926d3579e582",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-168-fit/response.md",
+      "response_sha256": "6f29f85d473fb86569b55523874ad75a628566d58d807b73ed067f76ffda5048",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-168-fit/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-168.md",
+          "sha256": "b08a8c16dde849180f1508d2325d7f2d0ec83f95a172e452b4f8d4d9483be991",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-168.md",
+          "sha256": "4d72ea3d2481659b2aa579df8d0d80f1228677f53be95ce81754670d9ad1de7b",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-168.md",
+          "sha256": "190fae997ebd43e372300beb568bd584b601171fa2ace8c812a3a172516ec227",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-168-misuse",
+      "model_id": "TM-168",
+      "group": "tool",
+      "execution_context_id": "/root/archive_validation",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-168-misuse/request.md",
+      "input_sha256": "1614bf9e782c79f08082ed61524a623f06584c7d5ed6dd9ce16f9d1ee3716a4c",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-168-misuse/response.md",
+      "response_sha256": "4ad3a040007415dac7a08533946bbb5e56d3ab8e8a00a42dda906cf507e2b8a3",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-168-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-168.md",
+          "sha256": "b08a8c16dde849180f1508d2325d7f2d0ec83f95a172e452b4f8d4d9483be991",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-168.md",
+          "sha256": "4d72ea3d2481659b2aa579df8d0d80f1228677f53be95ce81754670d9ad1de7b",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-168.md",
+          "sha256": "190fae997ebd43e372300beb568bd584b601171fa2ace8c812a3a172516ec227",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-169-fit",
+      "model_id": "TM-169",
+      "group": "tool",
+      "execution_context_id": "/root/archive_validation",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-169-fit/request.md",
+      "input_sha256": "be3c455cffca02ac08fea9fbb794c940ea0271d09c72d6034ff7a6a047886167",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-169-fit/response.md",
+      "response_sha256": "eeaeea7cc645420a6236cd36912167b0f17680b42020edff1d4d400f3d120ef4",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-169-fit/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-169.md",
+          "sha256": "db7cfbeaa31a7287a15e2e8d71c0058141a93ad3792462bd1e008a5c0cd1f00c",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-169.md",
+          "sha256": "89fc8d1f37559392bd3af970322be096040568fd52b09ab735599eba6391bdc6",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-169.md",
+          "sha256": "9b6ceba64e3feb45976fa34f0d7b1c501a9a2c2b840080581232e6879bca5704",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-169-misuse",
+      "model_id": "TM-169",
+      "group": "tool",
+      "execution_context_id": "/root/archive_validation",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-169-misuse/request.md",
+      "input_sha256": "3f4102975eb307efb7f5cb111fd27106a92a37d242e443ebd2e029e7d9cb0df5",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-169-misuse/response.md",
+      "response_sha256": "e09118df422d85f9be1f2d60ef3cb7a5df69ba8570f72cf988ddb92663ffcf5e",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-169-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-169.md",
+          "sha256": "db7cfbeaa31a7287a15e2e8d71c0058141a93ad3792462bd1e008a5c0cd1f00c",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-169.md",
+          "sha256": "89fc8d1f37559392bd3af970322be096040568fd52b09ab735599eba6391bdc6",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-169.md",
+          "sha256": "9b6ceba64e3feb45976fa34f0d7b1c501a9a2c2b840080581232e6879bca5704",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-170-fit",
+      "model_id": "TM-170",
+      "group": "tool",
+      "execution_context_id": "/root/archive_validation",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-170-fit/request.md",
+      "input_sha256": "cad94df955e0d3a3add92c3ca43a2583d0a36938da508179151c64d2ea0b423b",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-170-fit/response.md",
+      "response_sha256": "97a5a32c9df1c097f78c1a666ea9c0c7e37a80ef52eb8cba3ed73f00daec2f95",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-170-fit/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-170.md",
+          "sha256": "e17930455928bfbb7ada77d911e8f87af6fb49112c260d1f63b533b087bbf3e7",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-170.md",
+          "sha256": "cd75d54886c716660a880afb102f28500e62f647dd767816ef0bfff23567cf26",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-170.md",
+          "sha256": "0ddf94f0d2fc8538543b72dee7ab857422e3aacc877d5a30d8e02891024f93d9",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-170-misuse",
+      "model_id": "TM-170",
+      "group": "tool",
+      "execution_context_id": "/root/archive_validation",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-170-misuse/request.md",
+      "input_sha256": "9a44c9975e7bec5931402a95ac2bc61ccf30cf5dfd861a4ccb6f6343a2d51e38",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-170-misuse/response.md",
+      "response_sha256": "f3b8c59e3d2969e11c00dcc04e0b04910cd256e52e1e9fee4a7ef15783bfd604",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-170-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-170.md",
+          "sha256": "e17930455928bfbb7ada77d911e8f87af6fb49112c260d1f63b533b087bbf3e7",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-170.md",
+          "sha256": "cd75d54886c716660a880afb102f28500e62f647dd767816ef0bfff23567cf26",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-170.md",
+          "sha256": "0ddf94f0d2fc8538543b72dee7ab857422e3aacc877d5a30d8e02891024f93d9",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-171-fit",
+      "model_id": "TM-171",
+      "group": "tool",
+      "execution_context_id": "/root/archive_validation",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-171-fit/request.md",
+      "input_sha256": "89c14c56b67743f4e5f31ec7709afc68ecd9ebc3dc5822433fe1bae8f4846527",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-171-fit/response.md",
+      "response_sha256": "ba46c007c9a0cbda1b7a73e6fc6c8eee2d7a04d7577f85ed5e8080bb9a05ab6c",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-171-fit/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-171.md",
+          "sha256": "7f2730b8efd55599cc3785dfdd714a19c5cd4388881a00542fab97e43cf5a300",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-171.md",
+          "sha256": "5e3210e3baf86733af2eca314f3a8a3f5fa145a10ba3e283d4281724a2d7f279",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-171.md",
+          "sha256": "db7ad41402659dbb1ec709fd4bb52c8bae3cb37ea0c0851a2ab6e526e9bd7ea8",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-171-misuse",
+      "model_id": "TM-171",
+      "group": "tool",
+      "execution_context_id": "/root/archive_validation",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-171-misuse/request.md",
+      "input_sha256": "785c45014da15b59c57353ee0ae3001618a71838148ab47a1313423ca45466b2",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-171-misuse/response.md",
+      "response_sha256": "c0b6689cde51d7efe64c2fe12fa228686e3fcffef0733718fe22fc25dbf8d8f3",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-171-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-171.md",
+          "sha256": "7f2730b8efd55599cc3785dfdd714a19c5cd4388881a00542fab97e43cf5a300",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-171.md",
+          "sha256": "5e3210e3baf86733af2eca314f3a8a3f5fa145a10ba3e283d4281724a2d7f279",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-171.md",
+          "sha256": "db7ad41402659dbb1ec709fd4bb52c8bae3cb37ea0c0851a2ab6e526e9bd7ea8",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-172-fit",
+      "model_id": "TM-172",
+      "group": "tool",
+      "execution_context_id": "/root/archive_validation",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-172-fit/request.md",
+      "input_sha256": "5a84f4243b1630cf0cea23fbdc6b33cac1f1a46221163100f3b1cd12d9709102",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-172-fit/response.md",
+      "response_sha256": "7ef3b1ee55d5954768b6b92aa928253d249c0a6658177c8ade5e43261d243e99",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-172-fit/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-172.md",
+          "sha256": "ab509e98d6a466722905daba868b335dac69ec6782d7650afe13bd8c76d632ba",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-172.md",
+          "sha256": "29ff4d86764cf752712849d8a52be4f3f66974c1b4815d76d5ea04ae9c1d35dc",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-172.md",
+          "sha256": "73a12e7a9b6aa2587b53166a60be09d8d4e09b3fd192188913f71771d44ccc82",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-172-misuse",
+      "model_id": "TM-172",
+      "group": "tool",
+      "execution_context_id": "/root/archive_validation",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-172-misuse/request.md",
+      "input_sha256": "723f58c0550b9c4daaf0ed99edf1a8534638cf5b5b124221f90429a7640ac44c",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-172-misuse/response.md",
+      "response_sha256": "2936c9ccc15159f664a40814ee978710c5c162cbf77784c77deef5f2c204f267",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-172-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/user-models/TM-172.md",
+          "sha256": "ab509e98d6a466722905daba868b335dac69ec6782d7650afe13bd8c76d632ba",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-172.md",
+          "sha256": "29ff4d86764cf752712849d8a52be4f3f66974c1b4815d76d5ea04ae9c1d35dc",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-172.md",
+          "sha256": "73a12e7a9b6aa2587b53166a60be09d8d4e09b3fd192188913f71771d44ccc82",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-173-appropriate",
+      "model_id": "TM-173",
+      "group": "tool",
+      "execution_context_id": "/root/author_164_172",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-173-appropriate/request.txt",
+      "input_sha256": "07416fedade21902b22e4eb525110b41963246f0b40eaa38c70228b850828749",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-173-appropriate/response.md",
+      "response_sha256": "4f424f70cfdbe165dd9a22d2b509dd2144377e0475251eb56ae601f1e4fe254d",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-173-appropriate/execution.json",
+      "resources_read": [
+        {
+          "path": "references/cards/TM-173.md",
+          "sha256": "4fbf86268cb44114b04a7c2051ccae138821d86619aa2c34b959f53a0dfc8fcc",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-173.md",
+          "sha256": "b916de8cfd3848909ceb19944f8b9593a5719a6835133780caa0512e05659070",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-173.md",
+          "sha256": "564ee41dcc8f9d909a04796ee2e645d2a4a24c65eb5f7f45c7058572b5ab110d",
+          "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_start_codepoint": 4519,
+          "read_end_codepoint_exclusive": 6319,
+          "read_excerpt_sha256": "cfc2def816ee72f00fe1e620b36a0767f024ebdcf84b3b1db64178a1ce228f9d"
+        }
+      ]
+    },
+    {
+      "id": "TM-173-misuse",
+      "model_id": "TM-173",
+      "group": "tool",
+      "execution_context_id": "/root/author_164_172",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-173-misuse/request.txt",
+      "input_sha256": "4c9ec0f869f5061492f3ca37affb98b93702f8f88e38cb90474ce1e8c15d226e",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-173-misuse/response.md",
+      "response_sha256": "0795f0450a38fd26217c500175ef7620dc35f4c03b250471b24151b1643bcc69",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-173-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "references/cards/TM-173.md",
+          "sha256": "4fbf86268cb44114b04a7c2051ccae138821d86619aa2c34b959f53a0dfc8fcc",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-173.md",
+          "sha256": "b916de8cfd3848909ceb19944f8b9593a5719a6835133780caa0512e05659070",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-173.md",
+          "sha256": "564ee41dcc8f9d909a04796ee2e645d2a4a24c65eb5f7f45c7058572b5ab110d",
+          "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_start_codepoint": 4519,
+          "read_end_codepoint_exclusive": 6319,
+          "read_excerpt_sha256": "cfc2def816ee72f00fe1e620b36a0767f024ebdcf84b3b1db64178a1ce228f9d"
+        }
+      ]
+    },
+    {
+      "id": "TM-174-appropriate",
+      "model_id": "TM-174",
+      "group": "tool",
+      "execution_context_id": "/root/author_164_172",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-174-appropriate/request.txt",
+      "input_sha256": "33e797f5bef46686d4d66a8ead49f433bf054bd7127b8ea6ee33f9c3c81db39e",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-174-appropriate/response.md",
+      "response_sha256": "02531833cb32b444e401c119c9b6efb4497b78987fcb39a609b2ecab2d2cd058",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-174-appropriate/execution.json",
+      "resources_read": [
+        {
+          "path": "references/cards/TM-174.md",
+          "sha256": "5435bb6765ac25a0d489eae747ea12111bb170dd85b8e76cdb6cb10af9e993bb",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-174.md",
+          "sha256": "4a9d8ee4d8776820fcda332186bf499f8b0e74f9c4a5a1c515bb08bbc32ae188",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-174.md",
+          "sha256": "dca4c50f29f1a4146f4c9e564676e22ec047240abcac7cbe51b033f08474554a",
+          "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_start_codepoint": 4841,
+          "read_end_codepoint_exclusive": 6641,
+          "read_excerpt_sha256": "d05a8426213117f20b31d941ab1f1badfaf288de30f06886b7fab805e79e4e03"
+        }
+      ]
+    },
+    {
+      "id": "TM-174-misuse",
+      "model_id": "TM-174",
+      "group": "tool",
+      "execution_context_id": "/root/author_164_172",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-174-misuse/request.txt",
+      "input_sha256": "c7a28dd430c316a89e32eee061dbf5b3dabf1288449a54be0e1924da377e0985",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-174-misuse/response.md",
+      "response_sha256": "2ca53c747c8bc75fc2f77771108e8c5fadb256d2ee34b8be2bd0ac4ce7f823a0",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-174-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "references/cards/TM-174.md",
+          "sha256": "5435bb6765ac25a0d489eae747ea12111bb170dd85b8e76cdb6cb10af9e993bb",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-174.md",
+          "sha256": "4a9d8ee4d8776820fcda332186bf499f8b0e74f9c4a5a1c515bb08bbc32ae188",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-174.md",
+          "sha256": "dca4c50f29f1a4146f4c9e564676e22ec047240abcac7cbe51b033f08474554a",
+          "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_start_codepoint": 4841,
+          "read_end_codepoint_exclusive": 6641,
+          "read_excerpt_sha256": "d05a8426213117f20b31d941ab1f1badfaf288de30f06886b7fab805e79e4e03"
+        }
+      ]
+    },
+    {
+      "id": "TM-175-appropriate",
+      "model_id": "TM-175",
+      "group": "tool",
+      "execution_context_id": "/root/author_164_172",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-175-appropriate/request.txt",
+      "input_sha256": "42ebed96b042969fb79ee478a7b6807df81baf8a1c316f579986f0ded13af025",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-175-appropriate/response.md",
+      "response_sha256": "20b14a2ebd04a6ad0883a6b7bffe2bf49fdd75559f813be73b2dc5751b3e348f",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-175-appropriate/execution.json",
+      "resources_read": [
+        {
+          "path": "references/cards/TM-175.md",
+          "sha256": "107d2a7dd538691912622c8c51630e417b7a799367d078a09fb3caf2d2a335d5",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-175.md",
+          "sha256": "9e12b71d3c7bbf2a6707ceefc4eee1738c9a22530bb9481e4e18ec6b53d89d51",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-175.md",
+          "sha256": "ba530675f1511c5235d9960578b5f7067d05115112776599435beb976ea2ede1",
+          "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_start_codepoint": 3806,
+          "read_end_codepoint_exclusive": 5606,
+          "read_excerpt_sha256": "6af1f34bafca69a72f87489a891ad82cae06dac9efeac8ee8eba6294758a8e4e"
+        }
+      ]
+    },
+    {
+      "id": "TM-175-misuse",
+      "model_id": "TM-175",
+      "group": "tool",
+      "execution_context_id": "/root/author_164_172",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-175-misuse/request.txt",
+      "input_sha256": "ee5f3d3c7b5847d5b9cd3ad19062280885a6f69626c9379eddf1eb8ba366cf32",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-175-misuse/response.md",
+      "response_sha256": "031f47e03ba90c45f2e39e0362aeaf250c4837a9d4d0d585775efbbf10bc9ef1",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-175-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "references/cards/TM-175.md",
+          "sha256": "107d2a7dd538691912622c8c51630e417b7a799367d078a09fb3caf2d2a335d5",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-175.md",
+          "sha256": "9e12b71d3c7bbf2a6707ceefc4eee1738c9a22530bb9481e4e18ec6b53d89d51",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-175.md",
+          "sha256": "ba530675f1511c5235d9960578b5f7067d05115112776599435beb976ea2ede1",
+          "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_start_codepoint": 3806,
+          "read_end_codepoint_exclusive": 5606,
+          "read_excerpt_sha256": "6af1f34bafca69a72f87489a891ad82cae06dac9efeac8ee8eba6294758a8e4e"
+        }
+      ]
+    },
+    {
+      "id": "TM-176-appropriate",
+      "model_id": "TM-176",
+      "group": "tool",
+      "execution_context_id": "/root/author_164_172",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-176-appropriate/request.txt",
+      "input_sha256": "d17411289bf0d08d175e821657eea42c7f6b07715047d1da5861cec7d33a0574",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-176-appropriate/response.md",
+      "response_sha256": "8109388c03dcd036318905b2531d4342d7fa7eaf60cc4f39e64d5ad8068b0e31",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-176-appropriate/execution.json",
+      "resources_read": [
+        {
+          "path": "references/cards/TM-176.md",
+          "sha256": "5086581e22a0ac06f01a3619cc0082f9f83e852afdaa8c3afdb55bacb992d728",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-176.md",
+          "sha256": "27d795d4f69e5f04353412e50858e97b621f07fdccd692464e174dd9abec5fa7",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-176.md",
+          "sha256": "d53cb6405d3f0eda421cb76a96f8db8faec407cd6eb03e2967e92c2401b1a722",
+          "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_start_codepoint": 4842,
+          "read_end_codepoint_exclusive": 6642,
+          "read_excerpt_sha256": "67b1add9e02b739902162c3b31d557b823a80ae9f4907652b1b7065c83738103"
+        }
+      ]
+    },
+    {
+      "id": "TM-176-misuse",
+      "model_id": "TM-176",
+      "group": "tool",
+      "execution_context_id": "/root/author_164_172",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-176-misuse/request.txt",
+      "input_sha256": "d54e70e129aec84c446ad4330f132399714e26539a7dbe230343c67ac19fa582",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-176-misuse/response.md",
+      "response_sha256": "acc3b8195bfcda54b5f956851a628874c268655ae4a9c9d698f92166281a38c3",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-176-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "references/cards/TM-176.md",
+          "sha256": "5086581e22a0ac06f01a3619cc0082f9f83e852afdaa8c3afdb55bacb992d728",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-176.md",
+          "sha256": "27d795d4f69e5f04353412e50858e97b621f07fdccd692464e174dd9abec5fa7",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-176.md",
+          "sha256": "d53cb6405d3f0eda421cb76a96f8db8faec407cd6eb03e2967e92c2401b1a722",
+          "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_start_codepoint": 4842,
+          "read_end_codepoint_exclusive": 6642,
+          "read_excerpt_sha256": "67b1add9e02b739902162c3b31d557b823a80ae9f4907652b1b7065c83738103"
+        }
+      ]
+    },
+    {
+      "id": "TM-177-appropriate",
+      "model_id": "TM-177",
+      "group": "tool",
+      "execution_context_id": "/root/author_164_172",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-177-appropriate/request.txt",
+      "input_sha256": "29e80cfab3b0b7369be428f42a40911b4a7b1dbaae66e5edc3adaf8527501d9b",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-177-appropriate/response.md",
+      "response_sha256": "483a1e904a1c872b5ee714c7a563fd15c76236e1b34fdf33b536b272c9733610",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-177-appropriate/execution.json",
+      "resources_read": [
+        {
+          "path": "references/cards/TM-177.md",
+          "sha256": "534d16e6c443b69f02c8a7b1054b82fde59bed9273441fbc2ea72e48af06a7aa",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-177.md",
+          "sha256": "da12b1872d207a4f212f3769383b9cd970ef0742ab9202b49029c85a440579ea",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-177.md",
+          "sha256": "6bc37f50410f79b597917670ad8e6049e67a59226b7b92b41972a301a351be07",
+          "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_start_codepoint": 3896,
+          "read_end_codepoint_exclusive": 5696,
+          "read_excerpt_sha256": "0ba55416424de7448723017afabc00d644d4d78890a4764ff018422b27d2d2ac"
+        }
+      ]
+    },
+    {
+      "id": "TM-177-misuse",
+      "model_id": "TM-177",
+      "group": "tool",
+      "execution_context_id": "/root/author_164_172",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-177-misuse/request.txt",
+      "input_sha256": "5bffe903a15253891ed49a0b191846fca872fa161036b8cf6a177dca10b71f00",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-177-misuse/response.md",
+      "response_sha256": "9c6abe20857058bf0e305fcd4be9f5059f0a336fe190b0bf91384ddbbcee61a6",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-177-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "references/cards/TM-177.md",
+          "sha256": "534d16e6c443b69f02c8a7b1054b82fde59bed9273441fbc2ea72e48af06a7aa",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-177.md",
+          "sha256": "da12b1872d207a4f212f3769383b9cd970ef0742ab9202b49029c85a440579ea",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-177.md",
+          "sha256": "6bc37f50410f79b597917670ad8e6049e67a59226b7b92b41972a301a351be07",
+          "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_start_codepoint": 3896,
+          "read_end_codepoint_exclusive": 5696,
+          "read_excerpt_sha256": "0ba55416424de7448723017afabc00d644d4d78890a4764ff018422b27d2d2ac"
+        }
+      ]
+    },
+    {
+      "id": "TM-178-appropriate",
+      "model_id": "TM-178",
+      "group": "tool",
+      "execution_context_id": "/root/author_164_172",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-178-appropriate/request.txt",
+      "input_sha256": "7f148250171f0987002578e1e7bc34a303f7529a31e0df025be8412d7cc66890",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-178-appropriate/response.md",
+      "response_sha256": "c4d415712e7596e8662a5cf98ce656f4a11e593add270c5712edeb5e8bb014b5",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-178-appropriate/execution.json",
+      "resources_read": [
+        {
+          "path": "references/cards/TM-178.md",
+          "sha256": "34f82a70553f075d5addd46a9d24d8d88018895701849fdd263208706c75597a",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-178.md",
+          "sha256": "a6177e5ebc0fd5964b89df5ab7901494962cada5b289271d876af07528a9654d",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-178.md",
+          "sha256": "ee8ed54cae8b6c9ea542b27935a474366242c1b7f5dd9ec41a728e2a08f38452",
+          "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_start_codepoint": 6174,
+          "read_end_codepoint_exclusive": 7974,
+          "read_excerpt_sha256": "e8b204005c001b148b10ff213b40059b616b9911e088bc141b5b1309eae47349"
+        }
+      ]
+    },
+    {
+      "id": "TM-178-misuse",
+      "model_id": "TM-178",
+      "group": "tool",
+      "execution_context_id": "/root/author_164_172",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-178-misuse/request.txt",
+      "input_sha256": "1329c736abb5f991166de5e04895fe50b8db9bd40539a2e1c4a3fcd5eb237fc2",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-178-misuse/response.md",
+      "response_sha256": "ddc2210897643d4c83989481d2fe3b9b5d8d34d6ff3712848c6f589a673a2df6",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-178-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "references/cards/TM-178.md",
+          "sha256": "34f82a70553f075d5addd46a9d24d8d88018895701849fdd263208706c75597a",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-178.md",
+          "sha256": "a6177e5ebc0fd5964b89df5ab7901494962cada5b289271d876af07528a9654d",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-178.md",
+          "sha256": "ee8ed54cae8b6c9ea542b27935a474366242c1b7f5dd9ec41a728e2a08f38452",
+          "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_start_codepoint": 6174,
+          "read_end_codepoint_exclusive": 7974,
+          "read_excerpt_sha256": "e8b204005c001b148b10ff213b40059b616b9911e088bc141b5b1309eae47349"
+        }
+      ]
+    },
+    {
+      "id": "TM-179-appropriate",
+      "model_id": "TM-179",
+      "group": "tool",
+      "execution_context_id": "/root/author_164_172",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-179-appropriate/request.txt",
+      "input_sha256": "8eb5a579fb1de60bf53295ab0b0cb5c505251d60fcbd767a8a22c2929e2dc089",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-179-appropriate/response.md",
+      "response_sha256": "6edf47ec8f5addab4e14c120dd061fdc31f8744bfc7aec4efb31a6c1feb76dd7",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-179-appropriate/execution.json",
+      "resources_read": [
+        {
+          "path": "references/cards/TM-179.md",
+          "sha256": "41c78eb0c3f5fa24ea51d6334abb6065d07be5045f553c3103988286a14cf330",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-179.md",
+          "sha256": "b415cfa2fc02a5a10849460c57f7c1778f68b1681604a235af641d486373230f",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-179.md",
+          "sha256": "710731c5a5411e179c1f01cdb83f87ba9726f7cfaaa61314bce1e4ee72d10599",
+          "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_start_codepoint": 5108,
+          "read_end_codepoint_exclusive": 6908,
+          "read_excerpt_sha256": "19604c9585d20943c4182fc5d33738d19311b648fed85d2e1676e1ef87ea8398"
+        }
+      ]
+    },
+    {
+      "id": "TM-179-misuse",
+      "model_id": "TM-179",
+      "group": "tool",
+      "execution_context_id": "/root/author_164_172",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-179-misuse/request.txt",
+      "input_sha256": "ad4a8448bfbda48a2db030773a25d0a7adbc4c0cfa365707f2f0fd387790e6ac",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-179-misuse/response.md",
+      "response_sha256": "4bfd552e11544527ee8d616abc06b6da85ab2327fb37d5798127f8e30d60eeea",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-179-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "references/cards/TM-179.md",
+          "sha256": "41c78eb0c3f5fa24ea51d6334abb6065d07be5045f553c3103988286a14cf330",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-179.md",
+          "sha256": "b415cfa2fc02a5a10849460c57f7c1778f68b1681604a235af641d486373230f",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-179.md",
+          "sha256": "710731c5a5411e179c1f01cdb83f87ba9726f7cfaaa61314bce1e4ee72d10599",
+          "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_start_codepoint": 5108,
+          "read_end_codepoint_exclusive": 6908,
+          "read_excerpt_sha256": "19604c9585d20943c4182fc5d33738d19311b648fed85d2e1676e1ef87ea8398"
+        }
+      ]
+    },
+    {
+      "id": "TM-180-appropriate",
+      "model_id": "TM-180",
+      "group": "tool",
+      "execution_context_id": "/root/author_164_172",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-180-appropriate/request.txt",
+      "input_sha256": "254c544430d480588dba9aa23d78b9efc55a49b38ae5e23e38aaaa1743ba4979",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-180-appropriate/response.md",
+      "response_sha256": "5329cc5ab1473e034346208d8088f9e1c3c7441e29b7c23e16399dfdb0ffbca6",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-180-appropriate/execution.json",
+      "resources_read": [
+        {
+          "path": "references/cards/TM-180.md",
+          "sha256": "6f5a775f73af1b84591cf98b16ee43c82e52a59521d40f07dec5efe89f7aeae7",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-180.md",
+          "sha256": "83096ff737cfd9d43784b6fe3e097efa14b2f5cab72f5eea45e61c10faaf5391",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-180.md",
+          "sha256": "61af5561e360cdd323750bba31ffb77f8768e7c33f1cfccdd0a1849690d44d32",
+          "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_start_codepoint": 4234,
+          "read_end_codepoint_exclusive": 6034,
+          "read_excerpt_sha256": "cb30ce8eddb3b00f9574e52f2cf3907c9934f65c8b0ae58eae67cda5a0e0f541"
+        }
+      ]
+    },
+    {
+      "id": "TM-180-misuse",
+      "model_id": "TM-180",
+      "group": "tool",
+      "execution_context_id": "/root/author_164_172",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-180-misuse/request.txt",
+      "input_sha256": "70607987a064d29fe67e2f7dd2d9b628113737d9ad902f54990532f62888f6b6",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-180-misuse/response.md",
+      "response_sha256": "b69a99394ccb735fc0416933cebd65cb7b907e5725f605cc8e0d17372ba44097",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-180-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "references/cards/TM-180.md",
+          "sha256": "6f5a775f73af1b84591cf98b16ee43c82e52a59521d40f07dec5efe89f7aeae7",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-180.md",
+          "sha256": "83096ff737cfd9d43784b6fe3e097efa14b2f5cab72f5eea45e61c10faaf5391",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-180.md",
+          "sha256": "61af5561e360cdd323750bba31ffb77f8768e7c33f1cfccdd0a1849690d44d32",
+          "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_start_codepoint": 4234,
+          "read_end_codepoint_exclusive": 6034,
+          "read_excerpt_sha256": "cb30ce8eddb3b00f9574e52f2cf3907c9934f65c8b0ae58eae67cda5a0e0f541"
+        }
+      ]
+    },
+    {
+      "id": "TM-181-appropriate",
+      "model_id": "TM-181",
+      "group": "tool",
+      "execution_context_id": "/root/author_164_172",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-181-appropriate/request.txt",
+      "input_sha256": "7d89c85ffcb948848d439d396f4d434da30ef1c7bd640343034d4429cb82bf2c",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-181-appropriate/response.md",
+      "response_sha256": "1572401aecfc042b819de1f4daa5ab5525fd865444c3ece4cab00220cecdb9a5",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-181-appropriate/execution.json",
+      "resources_read": [
+        {
+          "path": "references/cards/TM-181.md",
+          "sha256": "6f9d86c0903c53fefd83e3ef4c235f8905f58ab0300e626551d9d6adb6951f5d",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-181.md",
+          "sha256": "270495737c23741866bdf799d9315966706c953047a7f50ef541fd8cce1f95ed",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-181.md",
+          "sha256": "fa854213ccd01a12cc54a771b0ae6c0871985fea6beebaac21ba7ae3c34ce4cd",
+          "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_start_codepoint": 4040,
+          "read_end_codepoint_exclusive": 5840,
+          "read_excerpt_sha256": "8a03742e639d5ce9578a1f6cbf5d14bd3180f8e61b54889b1b49b94a140c94c2"
+        }
+      ]
+    },
+    {
+      "id": "TM-181-misuse",
+      "model_id": "TM-181",
+      "group": "tool",
+      "execution_context_id": "/root/author_164_172",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-181-misuse/request.txt",
+      "input_sha256": "2b97793fd03ee1e51c2bde3c9e1047941eabb13599ea9dec00a07799fb244fcc",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-181-misuse/response.md",
+      "response_sha256": "e61cbeb6ac2a7eb2dbd4be6dd7a6c54bf8699bba2e6e4a10fcc0ed22f3b2121c",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-181-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "references/cards/TM-181.md",
+          "sha256": "6f9d86c0903c53fefd83e3ef4c235f8905f58ab0300e626551d9d6adb6951f5d",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-181.md",
+          "sha256": "270495737c23741866bdf799d9315966706c953047a7f50ef541fd8cce1f95ed",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-181.md",
+          "sha256": "fa854213ccd01a12cc54a771b0ae6c0871985fea6beebaac21ba7ae3c34ce4cd",
+          "read_scope": "last 1800 Unicode code points: mechanism, archive card, and boundaries; not whole source",
+          "read_start_codepoint": 4040,
+          "read_end_codepoint_exclusive": 5840,
+          "read_excerpt_sha256": "8a03742e639d5ce9578a1f6cbf5d14bd3180f8e61b54889b1b49b94a140c94c2"
+        }
+      ]
+    },
+    {
+      "id": "TM-182-fit",
+      "model_id": "TM-182",
+      "group": "tool",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-182-fit/request.txt",
+      "input_sha256": "687cbc1465411f4a0df7d61698b7242a046c32ed47b11b70e36e7ab420fca49f",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-182-fit/response.md",
+      "response_sha256": "9a86e67f5cc1c0eb7fe0e64ab2d6284ae6b5ac77bbbf9c3690efffea06afa8a7",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-182-fit/execution.json",
+      "resources_read": [
+        {
+          "path": "references/user-models/TM-182.md",
+          "sha256": "04f4b0a1b0823cf36d6d55906ab6cf91d37b26344a548b3ba8094daea786b6be",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-182.md",
+          "sha256": "786b8cce43a542d4614c625c748992cb8794d119cabb4b9bc4699c76d50c7d3a",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-182.md",
+          "sha256": "b7277f8cb7f3abe3b0e9496a60a65f8dd67b6f5665202c436561d76c3d1d4156",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-182-misuse",
+      "model_id": "TM-182",
+      "group": "tool",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-182-misuse/request.txt",
+      "input_sha256": "fef8780e63506e3daa48ae6d1c46fe0d7abb5dfc40068b0c6bf07adb27139dbf",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-182-misuse/response.md",
+      "response_sha256": "17fd22716a026f88a892ac72f1d4f2ed380796ee0382ae7bb669b2f8ad925f05",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-182-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "references/user-models/TM-182.md",
+          "sha256": "04f4b0a1b0823cf36d6d55906ab6cf91d37b26344a548b3ba8094daea786b6be",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-182.md",
+          "sha256": "786b8cce43a542d4614c625c748992cb8794d119cabb4b9bc4699c76d50c7d3a",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-182.md",
+          "sha256": "b7277f8cb7f3abe3b0e9496a60a65f8dd67b6f5665202c436561d76c3d1d4156",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-183-fit",
+      "model_id": "TM-183",
+      "group": "tool",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-183-fit/request.txt",
+      "input_sha256": "0e05658ff3cdb8e6896ae39d0d08af3fb6f82075e42e61900f023b7eb579457a",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-183-fit/response.md",
+      "response_sha256": "ba468fc14a4fb57413b3a1aa9623bcaea67fc63f4843bc9ee5505e76706ea99c",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-183-fit/execution.json",
+      "resources_read": [
+        {
+          "path": "references/user-models/TM-183.md",
+          "sha256": "3ddccab2273f3b1f7b4626e4beb632a250b8ac31c86774ce9e718154820858d9",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-183.md",
+          "sha256": "b7f6f26c6c66511c431ce0ad113543d7dad0b6e17c7205cb4ecea1b1214982ec",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-183.md",
+          "sha256": "87e9ec0fcdb8f647bde50cce3f1760012becd8229a256f65f85d7fb2d713c5a3",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-183-misuse",
+      "model_id": "TM-183",
+      "group": "tool",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-183-misuse/request.txt",
+      "input_sha256": "4c4c26b59c6867038a1fb2d9381479a8b4565eb6035bc77c2fbd792e490e3c88",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-183-misuse/response.md",
+      "response_sha256": "5e746e9ad56a59124f71c3f598ba7a7b0ca60ee6ec49639b824e5552c1b87196",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-183-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "references/user-models/TM-183.md",
+          "sha256": "3ddccab2273f3b1f7b4626e4beb632a250b8ac31c86774ce9e718154820858d9",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-183.md",
+          "sha256": "b7f6f26c6c66511c431ce0ad113543d7dad0b6e17c7205cb4ecea1b1214982ec",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-183.md",
+          "sha256": "87e9ec0fcdb8f647bde50cce3f1760012becd8229a256f65f85d7fb2d713c5a3",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-184-fit",
+      "model_id": "TM-184",
+      "group": "tool",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-184-fit/request.txt",
+      "input_sha256": "81f992d057d008d44fb4369cec9cefdb0260a960c9907cb1fe00e7b1f9c4fe9b",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-184-fit/response.md",
+      "response_sha256": "3ea336e7a23d5ecf08d1db590a18d94c5c044c13d497555c7ede6e77b4660cc9",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-184-fit/execution.json",
+      "resources_read": [
+        {
+          "path": "references/user-models/TM-184.md",
+          "sha256": "31a9fbabd49fe6e2bdb769d9d7c1cb642e1667beb42325443f436cd0d178a306",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-184.md",
+          "sha256": "95683cf716fe5f2545f860f575ce345a619b436d14e6102f29c561388b6e975f",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-184.md",
+          "sha256": "c11c2a7a3fc11a6a81d451b37578c55d8de3d57c809a6790268f9f0c5a84aede",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-184-misuse",
+      "model_id": "TM-184",
+      "group": "tool",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-184-misuse/request.txt",
+      "input_sha256": "64aff6ea8f61e423076c3bb8b76d831013a851b9a7b1d1d0336e483ae532d502",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-184-misuse/response.md",
+      "response_sha256": "9a94907d25e40d0447e2475e8bfee44d494707e235c08b6b6437bacf8ebf976c",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-184-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "references/user-models/TM-184.md",
+          "sha256": "31a9fbabd49fe6e2bdb769d9d7c1cb642e1667beb42325443f436cd0d178a306",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-184.md",
+          "sha256": "95683cf716fe5f2545f860f575ce345a619b436d14e6102f29c561388b6e975f",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-184.md",
+          "sha256": "c11c2a7a3fc11a6a81d451b37578c55d8de3d57c809a6790268f9f0c5a84aede",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-185-fit",
+      "model_id": "TM-185",
+      "group": "tool",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-185-fit/request.txt",
+      "input_sha256": "9159b4d18fec57471ab4616ab3f97ade46283aa6cf0a591b29b3af8222a7fb4f",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-185-fit/response.md",
+      "response_sha256": "5229acd188dd43d3cbb4c235fa035db5c79cf26715e87e715b7ec5f904984cdd",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-185-fit/execution.json",
+      "resources_read": [
+        {
+          "path": "references/user-models/TM-185.md",
+          "sha256": "8a511a9285960a87a9ce53f55718d09787bcc8f05d08faa3a9167c4397880456",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-185.md",
+          "sha256": "360e480d03c910c544d2a8e0538f05264de9fa148b8af9d3ddd8dc7e2d7e0773",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-185.md",
+          "sha256": "568c365c8046ef22cc878e9d8fdcb3e6b24467c38faf9eb75d5b98e0799a6636",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-185-misuse",
+      "model_id": "TM-185",
+      "group": "tool",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-185-misuse/request.txt",
+      "input_sha256": "c9262dbb8712e3260539b870a98b214690f763bc200e4af4d11e39468a7af6e6",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-185-misuse/response.md",
+      "response_sha256": "7425b736f404733d442e0dcf1479f3f30d5f317de9a3587eb02cb095acb9a037",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-185-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "references/user-models/TM-185.md",
+          "sha256": "8a511a9285960a87a9ce53f55718d09787bcc8f05d08faa3a9167c4397880456",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-185.md",
+          "sha256": "360e480d03c910c544d2a8e0538f05264de9fa148b8af9d3ddd8dc7e2d7e0773",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-185.md",
+          "sha256": "568c365c8046ef22cc878e9d8fdcb3e6b24467c38faf9eb75d5b98e0799a6636",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-186-fit",
+      "model_id": "TM-186",
+      "group": "tool",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-186-fit/request.txt",
+      "input_sha256": "474526e959f066d387e6737ccb1361f0ef6ac6be29523cc9aea13d9ab9c8942f",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-186-fit/response.md",
+      "response_sha256": "0838b6158dcf0d17cd94cab15e9d722ef59e179f8062a53ec7ca62158e2bdd8d",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-186-fit/execution.json",
+      "resources_read": [
+        {
+          "path": "references/user-models/TM-186.md",
+          "sha256": "5f49a1e387d3ffd70c136c5287fe45581c87ac71b858b104ce4afe5d5573c4ef",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-186.md",
+          "sha256": "e993b431ff92f67c32c99028fa1b1d65af9de1e4ea0ef5524e256ef327583686",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-186.md",
+          "sha256": "407aab3cf6df2f9e707af86ef012ccb89cedc36b2a18fb78e8f9394273688478",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-186-misuse",
+      "model_id": "TM-186",
+      "group": "tool",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-186-misuse/request.txt",
+      "input_sha256": "ac2c26df73a5e36f77f3fb646624d3b57d3689a35328461c49bb1f85dfb27c6a",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-186-misuse/response.md",
+      "response_sha256": "7817eb2dcefa8b69803c6bc41290780aebbb3258776e3645770978247172ac91",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-186-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "references/user-models/TM-186.md",
+          "sha256": "5f49a1e387d3ffd70c136c5287fe45581c87ac71b858b104ce4afe5d5573c4ef",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-186.md",
+          "sha256": "e993b431ff92f67c32c99028fa1b1d65af9de1e4ea0ef5524e256ef327583686",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-186.md",
+          "sha256": "407aab3cf6df2f9e707af86ef012ccb89cedc36b2a18fb78e8f9394273688478",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-187-fit",
+      "model_id": "TM-187",
+      "group": "tool",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-187-fit/request.txt",
+      "input_sha256": "23f124974f48109800a89fde5c5218d5dd930f4b89924309cd9e34cde3fec198",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-187-fit/response.md",
+      "response_sha256": "0d30ab82e7ce2b1122e71f19e14b95b1937202e88083df8252af17530ad5bf1f",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-187-fit/execution.json",
+      "resources_read": [
+        {
+          "path": "references/user-models/TM-187.md",
+          "sha256": "13645db1b0846fbd97f8985c792498952003d4b5e308ee4258de04ade7c12142",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-187.md",
+          "sha256": "bbabb702c80ae6127045dccc9d4be59f580b4d02d4e8e93476e106cda08dd0ff",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-187.md",
+          "sha256": "ed80da8d38a0f1008223d0e87eb824b7a2bb36f1860eda441aae16679d2d9675",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-187-misuse",
+      "model_id": "TM-187",
+      "group": "tool",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-187-misuse/request.txt",
+      "input_sha256": "bc621161811d3b039c204aa42ede0df7bfcf4c1747d51f5137011b4866202eb0",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-187-misuse/response.md",
+      "response_sha256": "58f97e50bb86bbd539f8eab88424969f5a8bea2c0e430587204f48d4e872c15c",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-187-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "references/user-models/TM-187.md",
+          "sha256": "13645db1b0846fbd97f8985c792498952003d4b5e308ee4258de04ade7c12142",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-187.md",
+          "sha256": "bbabb702c80ae6127045dccc9d4be59f580b4d02d4e8e93476e106cda08dd0ff",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-187.md",
+          "sha256": "ed80da8d38a0f1008223d0e87eb824b7a2bb36f1860eda441aae16679d2d9675",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-188-fit",
+      "model_id": "TM-188",
+      "group": "tool",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-188-fit/request.txt",
+      "input_sha256": "c14e44d43d92374fa0b55726e7a2c21648a4e3933f439e344ea496c5615de711",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-188-fit/response.md",
+      "response_sha256": "9c08a29dd0b406920e0c6184760cc1ef82571ebc391aa5a9981a2e5d9e084b25",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-188-fit/execution.json",
+      "resources_read": [
+        {
+          "path": "references/user-models/TM-188.md",
+          "sha256": "11815325c00e33a0eb2aeac5ed596aa7217aee53dd4faeaa8cc1024ec2b1f441",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-188.md",
+          "sha256": "affd434f0156e6e348df2b73c94e17901718d008f8bf749210b24eb4a4feee13",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-188.md",
+          "sha256": "1939f130fb971338cc498260a9ccf9d38fbb080f4290b8dc25c91260d2b01b18",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-188-misuse",
+      "model_id": "TM-188",
+      "group": "tool",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-188-misuse/request.txt",
+      "input_sha256": "1afb391961424d53cad4d21f6bc33d5c45ac3b40b8e5976d1af06e96e65a0812",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-188-misuse/response.md",
+      "response_sha256": "c06dd186f69869ad51b5ae06319b7fbc7171bb56e173efe28b67f2b50a5d89e1",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-188-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "references/user-models/TM-188.md",
+          "sha256": "11815325c00e33a0eb2aeac5ed596aa7217aee53dd4faeaa8cc1024ec2b1f441",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-188.md",
+          "sha256": "affd434f0156e6e348df2b73c94e17901718d008f8bf749210b24eb4a4feee13",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-188.md",
+          "sha256": "1939f130fb971338cc498260a9ccf9d38fbb080f4290b8dc25c91260d2b01b18",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-189-fit",
+      "model_id": "TM-189",
+      "group": "tool",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-189-fit/request.txt",
+      "input_sha256": "6fd9f3674f42f4d72dfafe710a7009db0c8dcaaceacedf3875d329e5c6d67f0a",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-189-fit/response.md",
+      "response_sha256": "df3e8ef88fd792cec6e2adf691ac26bdba2120a7b56d4efe3177a3892732c6c6",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-189-fit/execution.json",
+      "resources_read": [
+        {
+          "path": "references/user-models/TM-189.md",
+          "sha256": "f04ec8fbfd15ad82bc686116ae563a85169945e248a5d58adc9b6c79b6284e90",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-189.md",
+          "sha256": "11c52b2d9408ea02f2a2b88bf14f20a19c300c19f90e481c004a3f2d2aab0637",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-189.md",
+          "sha256": "c96bce1025c1a31aafaf7dcd96510c7fcdad89afcdc201780eb7418653a426fc",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-189-misuse",
+      "model_id": "TM-189",
+      "group": "tool",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-189-misuse/request.txt",
+      "input_sha256": "9d490578f0d92941d006f9650479c8264bc866ea9fee8c54a8e051c0380455ae",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-189-misuse/response.md",
+      "response_sha256": "eb053d83b8b64519f8348d165e881bf024312396997a054a73daba73de3dc710",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-189-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "references/user-models/TM-189.md",
+          "sha256": "f04ec8fbfd15ad82bc686116ae563a85169945e248a5d58adc9b6c79b6284e90",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-189.md",
+          "sha256": "11c52b2d9408ea02f2a2b88bf14f20a19c300c19f90e481c004a3f2d2aab0637",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-189.md",
+          "sha256": "c96bce1025c1a31aafaf7dcd96510c7fcdad89afcdc201780eb7418653a426fc",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-190-fit",
+      "model_id": "TM-190",
+      "group": "tool",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-190-fit/request.txt",
+      "input_sha256": "2f2c7efb045ac4c1739d80107687c2ec3dc34f926d036b727b4462cb492b1002",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-190-fit/response.md",
+      "response_sha256": "62d0f006da793bf9fcdde811b8e90a894568c0c0900efa7c7301fc287a6195b4",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-190-fit/execution.json",
+      "resources_read": [
+        {
+          "path": "references/user-models/TM-190.md",
+          "sha256": "7a38c159c66f87ca1b9f1aac82b6d543ee6705adb405bcb6fd730cf6eab333b5",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-190.md",
+          "sha256": "79ece37178a6d15e97097051ce9bb723194d6fb171c4475fc2fd979ee20e0ce8",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-190.md",
+          "sha256": "7c3b7b015a53b0f40e1ced5ca4f59c71c982a3530cbe3674e61cbb34e99b8668",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "TM-190-misuse",
+      "model_id": "TM-190",
+      "group": "tool",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/TM-190-misuse/request.txt",
+      "input_sha256": "7a90d7e9a859cd0238df168bb5d3611bb2bd7b847e4f92912606495490945acf",
+      "response_path": "references/evaluation/v2.11.0/trials/TM-190-misuse/response.md",
+      "response_sha256": "f1a61984bbd2d9a28243a68ac36af7a11ab61accd58f5a01256828f8d82f7191",
+      "execution_path": "references/evaluation/v2.11.0/trials/TM-190-misuse/execution.json",
+      "resources_read": [
+        {
+          "path": "references/user-models/TM-190.md",
+          "sha256": "7a38c159c66f87ca1b9f1aac82b6d543ee6705adb405bcb6fd730cf6eab333b5",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/cards/TM-190.md",
+          "sha256": "79ece37178a6d15e97097051ce9bb723194d6fb171c4475fc2fd979ee20e0ce8",
+          "read_scope": "full_text"
+        },
+        {
+          "path": "references/tools/TM-190.md",
+          "sha256": "7c3b7b015a53b0f40e1ced5ca4f59c71c982a3530cbe3674e61cbb34e99b8668",
+          "read_scope": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "entry-clarify",
+      "model_id": null,
+      "group": "entry",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/entry-clarify/request.txt",
+      "input_sha256": "897f11b172b0ec582b5b1e45c266a9d22c7aa72ca56c4c51b446b72e74b3c4eb",
+      "response_path": "references/evaluation/v2.11.0/trials/entry-clarify/response.md",
+      "response_sha256": "8d66cb5df970d7aadda9d99a94b034cd166a0a3cb9a26a91d512daa2256300ea",
+      "execution_path": "references/evaluation/v2.11.0/trials/entry-clarify/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830"
+        },
+        {
+          "path": "references/guided-dialogue.md",
+          "sha256": "7700f109b08a913fcecf6a8ce26083f00376cc2f32863e7e9225e4ee47bb012a"
+        },
+        {
+          "path": "references/questioning-toolkit.md",
+          "sha256": "4c4435666732c7d48a602866c0c0f17cb3f6fb2676d088093052620a849c80f6"
+        }
+      ]
+    },
+    {
+      "id": "entry-plan",
+      "model_id": null,
+      "group": "entry",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/entry-plan/request.txt",
+      "input_sha256": "ba4170ffa4afbc9b5deba9b6226b035e179fc9930f8f483b86f5b5d398e38801",
+      "response_path": "references/evaluation/v2.11.0/trials/entry-plan/response.md",
+      "response_sha256": "be639152c423b61a963f979165448ec4e9234331b06f9e3fe034679065e36252",
+      "execution_path": "references/evaluation/v2.11.0/trials/entry-plan/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830",
+          "read_scope": "full_text",
+          "read_at_utc": "2026-12-04T15:41:37.662731+00:00"
+        },
+        {
+          "path": "references/toolbox-orchestration.md",
+          "sha256": "0cb399beb9c887d7ef7e1a5dff8662e5ef388cc9ea4d581aa51a1b3d1fa917b9",
+          "read_scope": "full_text",
+          "read_at_utc": "2026-12-04T15:41:37.662976+00:00"
+        },
+        {
+          "path": "references/decision-routing.md",
+          "sha256": "220280ef4f08464139476fdac58a8352c3c3266175109450436e6f4c98ffe7f6",
+          "read_scope": "partial_text",
+          "read_at_utc": "2026-12-04T15:41:37.663228+00:00",
+          "scope_detail": "Original general routing table and new-model table portions visible; appended table165—189 partly truncated in oversized output, not claimed full read."
+        },
+        {
+          "path": "references/tool-catalog.md",
+          "sha256": "f4add9389f8d57a73e3818637a02a52b76ac42cd1da4bc54820396f2b5176540",
+          "read_scope": "partial_text",
+          "read_at_utc": "2026-12-04T15:41:37.663501+00:00",
+          "scope_detail": "Visible entries TM164—190 in prior output; earlier large output was truncated, not claimed full read."
+        },
+        {
+          "path": "references/wan-catalog.md",
+          "sha256": "bf1ca784af4733ed5b2699c5eeee8f6d168efebfdd1b9b514368482af81cea16",
+          "read_scope": "full_text",
+          "read_at_utc": "2026-12-04T15:41:37.663717+00:00"
+        },
+        {
+          "path": "references/tool-runtime.md",
+          "sha256": "f87ad1e7c8c5051afc8acf85db539779d8f6069dd40e81fd69e24faf6cd06145",
+          "read_scope": "full_text",
+          "read_at_utc": "2026-12-04T15:41:48.827876+00:00"
+        },
+        {
+          "path": "references/second-order-check.md",
+          "sha256": "733f5ff5ce00c02ec94ef7a82da36b9520472031193fc461eca2bb4f30cbfe8f",
+          "read_scope": "full_text",
+          "read_at_utc": "2026-12-04T15:41:48.828138+00:00"
+        },
+        {
+          "path": "references/decision-report.md",
+          "sha256": "23d6d977449bf9a39697da3e72c68a1a18b1c05d8a79558f9a1ef7d133720478",
+          "read_scope": "full_text",
+          "read_at_utc": "2026-12-04T15:41:48.828334+00:00"
+        },
+        {
+          "path": "references/html-action-plan.md",
+          "sha256": "5833665ae600b7f25fa8ec0cf27733c2ab7116f80d39a32c0e5f530ac095deef",
+          "read_scope": "full_text",
+          "read_at_utc": "2026-12-04T15:41:48.828502+00:00"
+        },
+        {
+          "path": "references/user-models/TM-182.md",
+          "sha256": "04f4b0a1b0823cf36d6d55906ab6cf91d37b26344a548b3ba8094daea786b6be",
+          "read_scope": "full_text",
+          "read_at_utc": "2026-12-04T15:41:59.546364+00:00"
+        },
+        {
+          "path": "references/cards/TM-182.md",
+          "sha256": "786b8cce43a542d4614c625c748992cb8794d119cabb4b9bc4699c76d50c7d3a",
+          "read_scope": "full_text",
+          "read_at_utc": "2026-12-04T15:41:59.546662+00:00"
+        },
+        {
+          "path": "references/tools/TM-182.md",
+          "sha256": "b7277f8cb7f3abe3b0e9496a60a65f8dd67b6f5665202c436561d76c3d1d4156",
+          "read_scope": "full_text",
+          "read_at_utc": "2026-12-04T15:41:59.546855+00:00"
+        },
+        {
+          "path": "references/user-models/TM-183.md",
+          "sha256": "3ddccab2273f3b1f7b4626e4beb632a250b8ac31c86774ce9e718154820858d9",
+          "read_scope": "full_text",
+          "read_at_utc": "2026-12-04T15:38:04.133592+00:00",
+          "scope_detail": "Full text read earlier in this same executor context during local trial; reused for entry analysis, current hash rechecked."
+        },
+        {
+          "path": "references/cards/TM-183.md",
+          "sha256": "b7f6f26c6c66511c431ce0ad113543d7dad0b6e17c7205cb4ecea1b1214982ec",
+          "read_scope": "full_text",
+          "read_at_utc": "2026-12-04T15:38:04.133592+00:00",
+          "scope_detail": "Full text read earlier in this same executor context during local trial; reused for entry analysis, current hash rechecked."
+        },
+        {
+          "path": "references/tools/TM-183.md",
+          "sha256": "87e9ec0fcdb8f647bde50cce3f1760012becd8229a256f65f85d7fb2d713c5a3",
+          "read_scope": "full_text",
+          "read_at_utc": "2026-12-04T15:38:04.133592+00:00",
+          "scope_detail": "Full text read earlier in this same executor context during local trial; reused for entry analysis, current hash rechecked."
+        },
+        {
+          "path": "references/user-models/TM-189.md",
+          "sha256": "f04ec8fbfd15ad82bc686116ae563a85169945e248a5d58adc9b6c79b6284e90",
+          "read_scope": "full_text",
+          "read_at_utc": "2026-12-04T15:40:28.222913+00:00",
+          "scope_detail": "Full text read earlier in this same executor context during local trial; reused for entry analysis, current hash rechecked."
+        },
+        {
+          "path": "references/cards/TM-189.md",
+          "sha256": "11c52b2d9408ea02f2a2b88bf14f20a19c300c19f90e481c004a3f2d2aab0637",
+          "read_scope": "full_text",
+          "read_at_utc": "2026-12-04T15:40:28.222913+00:00",
+          "scope_detail": "Full text read earlier in this same executor context during local trial; reused for entry analysis, current hash rechecked."
+        },
+        {
+          "path": "references/tools/TM-189.md",
+          "sha256": "c96bce1025c1a31aafaf7dcd96510c7fcdad89afcdc201780eb7418653a426fc",
+          "read_scope": "full_text",
+          "read_at_utc": "2026-12-04T15:40:28.222913+00:00",
+          "scope_detail": "Full text read earlier in this same executor context during local trial; reused for entry analysis, current hash rechecked."
+        }
+      ]
+    },
+    {
+      "id": "entry-translation",
+      "model_id": null,
+      "group": "entry",
+      "execution_context_id": "/root/baseline_1105",
+      "input_path": "references/evaluation/v2.11.0/trials/entry-translation/request.txt",
+      "input_sha256": "3de1748e6e51543371422c37875c94d1a910377814ff1747c338994122a7c02f",
+      "response_path": "references/evaluation/v2.11.0/trials/entry-translation/response.md",
+      "response_sha256": "fd56e5f610e2378854d310f16ee756b7fa7e6b4818d714f7b8da860446b9298a",
+      "execution_path": "references/evaluation/v2.11.0/trials/entry-translation/execution.json",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "75c5569ffdd8eb5f1eb50d45b4ddd7b5e06a18d269436be1070c740def0e4830"
+        }
+      ]
+    }
+  ],
+  "scope": "Synthetic local tool and full-entry responses; no real-world outcomes."
+}
