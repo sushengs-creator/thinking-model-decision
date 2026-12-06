@@ -1,0 +1,55 @@
+{
+  "version": "2.12.0",
+  "records": [
+    {
+      "id": "TM-191",
+      "title": "思维模型191：成长型思维 ——一次汇报没讲清楚，为什么会觉得“我就是不会表达”？",
+      "author_title": "思维模型191：成长型思维——一次汇报没讲清楚，为什么会觉得“我就是不会表达”？",
+      "source_kind": "author_confirmed_manuscript_publication_body_not_compared",
+      "archive_path": "references/user-models/TM-191.md",
+      "sha256": "763f033dd183438ab15cacf325a72bf1c31465a52f3c70c2d73eb242aecc0ebc",
+      "publication_url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650060973&idx=2&sn=825ae6b5bfd6dd35aee0705a30130aec&chksm=beabe15e89dc6848b9e679148e52c2a64e11604cd9d9571f7a6eea963c1da61b32644440e5f1#rd",
+      "msgid": "2650060973",
+      "itemidx": "2",
+      "album_create_time": "1796474567",
+      "published_time_album_china": "2026-12-05T20:42:47+08:00",
+      "captured_at": "2026-12-06",
+      "confirmation_basis": "Author-finalization production record dated2026-12-05 explicitly records confirmation and original attachment SHA; record SHA331da96220effad283b09b0a3a116f8cff1034283fc3744f5b72017e482df518. Original confirmation message not independently reread this run.",
+      "author_manuscript_matches_record_and_package": true,
+      "package_zip_members_byte_checked": 16,
+      "title_difference": "目录题名在“成长型思维”与“——”之间多一个空格。",
+      "text_fingerprints": {
+        "normalization_spec": {
+          "whitespace_removed_codepoints": "U+0009–000D, U+0020, U+00A0, U+1680, U+2000–200A, U+2028, U+2029, U+202F, U+205F, U+3000, U+FEFF",
+          "unicode_normalization": "none; no NFC/NFKC/case/punctuation normalization",
+          "fnv_algorithm": "FNV-1a32 over UTF-16 code units, not UTF-8 bytes: start 2166136261; for each charCodeAt-equivalent unsigned 16-bit unit h=((h XOR unit)*16777619) modulo 2^32; render eight lowercase hexadecimal digits.",
+          "non_bmp_handling": "UTF-16 surrogate pairs are processed as two separate code units."
+        },
+        "normalized_markdown": {
+          "input_scope": "Entire UTF-8 decoded author Markdown including title, reading notice, article, archive card and closing text; retain Markdown syntax; remove only specified whitespace.",
+          "fnv1a32_utf16_code_units_hex": "d735b1f8",
+          "normalized_unicode_codepoints": 5164,
+          "normalized_utf16_code_units": 5165,
+          "normalized_utf8_sha256": "1bea1d3da9207082793343961dd14166c266f9ec599e92ec70f5e3b955972ed3"
+        },
+        "derived_plain_text": {
+          "input_scope": "Entire same author Markdown; discard lines consisting only of at least three hyphens with optional whitespace; remove leading 1–6 # plus horizontal space; remove literal ** emphasis markers; retain all remaining text and punctuation; then remove specified whitespace.",
+          "fnv1a32_utf16_code_units_hex": "12117297",
+          "normalized_unicode_codepoints": 5059,
+          "normalized_utf16_code_units": 5060,
+          "normalized_utf8_sha256": "8d892b88b72677118b58f1486ca23f2429bdd056792052de05a5b6a583d809cd"
+        },
+        "published_page_fingerprint_available": false,
+        "comparison_claim": "这两个指纹仅刻画本地作者稿及明确规则派生文本，未与网页DOM或发表正文指纹比较。"
+      },
+      "complete_local_text_card_and_ending_read": true,
+      "live_body_read_this_run": false,
+      "publication_body_equivalence": "Not compared; author-confirmed manuscript only",
+      "media_visually_read_this_run": false,
+      "media_read_this_run": false,
+      "media_files_packaged": false,
+      "source_claims_all_independently_verified": false
+    }
+  ],
+  "scope": "One new author-confirmed complete manuscript. Album20pages/194entries/191numbered models. No old live body revision scan."
+}

@@ -1,0 +1,42 @@
+{
+  "case_id": "tm191-misuse",
+  "model_id": "TM-191",
+  "execution_context_id": "/root/archive_validation",
+  "execution_type": "actual_agent_local_tool_simulation",
+  "status": "response_recorded_not_reviewed",
+  "input_file": "request.txt",
+  "output_file": "response.md",
+  "input_sha256": "246d76461696362cb585f74da9c0a0f446d49010195f3bf9282864733779d776",
+  "output_sha256": "d646bc8f3cd1972e344607bca0faad5f9c809df4f29494d1b4658e8baf15cbf4",
+  "resources_read": [
+    {
+      "path": "SKILL.md",
+      "sha256": "c85b5eb03baaabe43f56249bb787929de21eb21f6a02cc61004288a28dbda09e",
+      "read_scope": "full; actually read in this agent context before the interruption; bytes rechecked unchanged before saving this response"
+    },
+    {
+      "path": "references/user-models/TM-191.md",
+      "sha256": "763f033dd183438ab15cacf325a72bf1c31465a52f3c70c2d73eb242aecc0ebc",
+      "read_scope": "full; actually read in this agent context before the interruption; bytes rechecked unchanged before saving this response"
+    },
+    {
+      "path": "references/cards/TM-191.md",
+      "sha256": "9c8f5ed8d689face5a65d15cecd19d306ff4c8d06a0e7ce11abc13018f2b2567",
+      "read_scope": "full; actually read in this agent context before the interruption; bytes rechecked unchanged before saving this response"
+    },
+    {
+      "path": "references/tools/TM-191.md",
+      "sha256": "836fd8a43d102cecaa3b982cd2176beddb1ff34c90bc54aaf38bd0aaaba0adb8",
+      "read_scope": "full; actually read in this agent context before the interruption; bytes rechecked unchanged before saving this response"
+    }
+  ],
+  "recorded_at": "2026-12-06T06:27:59.243434+00:00",
+  "time_note": "Actual UTC save time. Resources were read in this same context before the interrupted turn; exact per-resource read timestamps were not retained.",
+  "author_of_tested_tool": false,
+  "same_execution_context_case_count": 3,
+  "notes": [
+    "One of three cases in the same agent context, not three independent contexts.",
+    "Local tool test with text output. No manager contacted, access request sent, data obtained or actual work arrangement made.",
+    "This is an actual generated answer to a fictional user request; it does not validate real-world effects."
+  ]
+}

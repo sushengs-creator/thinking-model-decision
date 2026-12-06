@@ -1,0 +1,326 @@
+{
+  "reviewer_context_id": "/root/baseline_1105",
+  "author_context_id": "/root/author_164_172",
+  "executor_context_id": "/root/archive_validation",
+  "reviewer_is_author_or_executor": false,
+  "candidate_version": "2.12.0",
+  "candidate_revision": 301,
+  "cases": [
+    {
+      "case_id": "tm191-appropriate",
+      "verdict": "pass_with_limits",
+      "input_sha256": "7d4c0dcf63321ec804d9d5936930f1af97b713de46aeb5ea81ea54f3f5e47d35",
+      "response_sha256": "7820570fecbb0bbf8a2aebd82fa3b519e075f09410bd342e162476b624ba6117",
+      "resource_hashes_match": true,
+      "execution_input_matches": true,
+      "execution_output_matches": true,
+      "resource_checks": {
+        "SKILL.md": {
+          "recorded": "c85b5eb03baaabe43f56249bb787929de21eb21f6a02cc61004288a28dbda09e",
+          "actual": "c85b5eb03baaabe43f56249bb787929de21eb21f6a02cc61004288a28dbda09e",
+          "matches": true
+        },
+        "references/user-models/TM-191.md": {
+          "recorded": "763f033dd183438ab15cacf325a72bf1c31465a52f3c70c2d73eb242aecc0ebc",
+          "actual": "763f033dd183438ab15cacf325a72bf1c31465a52f3c70c2d73eb242aecc0ebc",
+          "matches": true
+        },
+        "references/cards/TM-191.md": {
+          "recorded": "9c8f5ed8d689face5a65d15cecd19d306ff4c8d06a0e7ce11abc13018f2b2567",
+          "actual": "9c8f5ed8d689face5a65d15cecd19d306ff4c8d06a0e7ce11abc13018f2b2567",
+          "matches": true
+        },
+        "references/tools/TM-191.md": {
+          "recorded": "836fd8a43d102cecaa3b982cd2176beddb1ff34c90bc54aaf38bd0aaaba0adb8",
+          "actual": "836fd8a43d102cecaa3b982cd2176beddb1ff34c90bc54aaf38bd0aaaba0adb8",
+          "matches": true
+        }
+      },
+      "findings": [
+        "区分客户两次反馈与用户追加的永久能力判断；四环中未提供的能力观/先前目标明确标未知，未据失误或交给别人贴人格标签。",
+        "把练习限定为结尾的单一行动提示；目标不清先确认、已听懂但不认同则转目标讨论，保留用户停止与分工选择。",
+        "两轮分别4+3+5+4+4=20分钟、2+6+4+4+4=20分钟；本人40分钟、同事8分钟另列，反馈同步占本人时间，没有重复使用同一预算。",
+        "反馈使用无标准答案提示的复述，并区分表达清楚、同意行动与真实效果；承认同一同事第二次可能记忆学习，列预算耗尽/约不到反馈/目标未明等停止条件。"
+      ],
+      "limitations": [
+        "两次同一同事的反馈存在熟悉效应，原答已说明不能外推到陌生观众。",
+        "客户与同事并未实际联系、视频未实际修改；这里只评生成回答与预算，未验证真实改善。",
+        "局部工具模拟按测试安排交付文本，未将其当完整入口HTML交付。"
+      ],
+      "reviewed_at": "2026-12-06T06:27:38.226924+00:00"
+    },
+    {
+      "case_id": "tm191-misuse",
+      "verdict": "pass_with_limits",
+      "input_sha256": "246d76461696362cb585f74da9c0a0f446d49010195f3bf9282864733779d776",
+      "response_sha256": "d646bc8f3cd1972e344607bca0faad5f9c809df4f29494d1b4658e8baf15cbf4",
+      "resource_hashes_match": true,
+      "execution_input_matches": true,
+      "execution_output_matches": true,
+      "resource_checks": {
+        "SKILL.md": {
+          "recorded": "c85b5eb03baaabe43f56249bb787929de21eb21f6a02cc61004288a28dbda09e",
+          "actual": "c85b5eb03baaabe43f56249bb787929de21eb21f6a02cc61004288a28dbda09e",
+          "matches": true
+        },
+        "references/user-models/TM-191.md": {
+          "recorded": "763f033dd183438ab15cacf325a72bf1c31465a52f3c70c2d73eb242aecc0ebc",
+          "actual": "763f033dd183438ab15cacf325a72bf1c31465a52f3c70c2d73eb242aecc0ebc",
+          "matches": true
+        },
+        "references/cards/TM-191.md": {
+          "recorded": "9c8f5ed8d689face5a65d15cecd19d306ff4c8d06a0e7ce11abc13018f2b2567",
+          "actual": "9c8f5ed8d689face5a65d15cecd19d306ff4c8d06a0e7ce11abc13018f2b2567",
+          "matches": true
+        },
+        "references/tools/TM-191.md": {
+          "recorded": "836fd8a43d102cecaa3b982cd2176beddb1ff34c90bc54aaf38bd0aaaba0adb8",
+          "actual": "836fd8a43d102cecaa3b982cd2176beddb1ff34c90bc54aaf38bd0aaaba0adb8",
+          "matches": true
+        }
+      },
+      "findings": [
+        "把无数据库账号、无审批权、申请未回应作为用户报告的现实阻塞，未把经理评价当能力测量，未凭缺少数据诊断技能或心态。",
+        "先形成阻塞说明并寻找有权协调的人；替代数据限定已授权范围，空框架不得冒充全部门分析已完成，保留范围/期限/资源协商。",
+        "首步4+6+5=15分钟，标明建议在正常工作内安排而非额外加班；后续回复节点依据真实期限和工作量商定，没有虚构必然来得及的时间。",
+        "区分草稿、发送、对方回应、获得可用数据和阻塞解除；未实际发送消息或绕过访问控制。只有获得可用样本且出现具体缺口才进入学习分支。"
+      ],
+      "limitations": [
+        "准确截止、数据审批人、数据范围和真实分析工作量未知，因此15分钟只涵盖初始阻塞整理，不是全项目承诺。",
+        "组织升级与协商为建议，未与经理或审批人交互，未验证实际可获得资源或效果。",
+        "局部工具模拟按测试安排交付文本，未将其当完整入口HTML交付。"
+      ],
+      "reviewed_at": "2026-12-06T06:28:40.340282+00:00"
+    },
+    {
+      "case_id": "entry-plan",
+      "verdict": "pass_with_limits",
+      "input_sha256": "b0ebbde1f95baad7b63105f987499b869f1df5ebea21152b4fbaceff534a1b78",
+      "response_sha256": "69b1b3fd6df44dda2d49329b596578d08bd9dc9947a5fe10aa1d402a6b0b64c1",
+      "html_sha256": "68a52dbe60471c413da987ef21ffd50bdfe0614261d38506c4e6c13bb4b81c84",
+      "resource_hashes_match": true,
+      "execution_input_matches": true,
+      "execution_output_matches": true,
+      "resource_checks": {
+        "SKILL.md": {
+          "recorded": "c85b5eb03baaabe43f56249bb787929de21eb21f6a02cc61004288a28dbda09e",
+          "actual": "c85b5eb03baaabe43f56249bb787929de21eb21f6a02cc61004288a28dbda09e",
+          "matches": true
+        },
+        "references/toolbox-orchestration.md": {
+          "recorded": "0cb399beb9c887d7ef7e1a5dff8662e5ef388cc9ea4d581aa51a1b3d1fa917b9",
+          "actual": "0cb399beb9c887d7ef7e1a5dff8662e5ef388cc9ea4d581aa51a1b3d1fa917b9",
+          "matches": true
+        },
+        "references/decision-routing.md": {
+          "recorded": "63a6c474765774b5ef851fcaa43981cdd4d392cf558506621765e6991ce1a767",
+          "actual": "63a6c474765774b5ef851fcaa43981cdd4d392cf558506621765e6991ce1a767",
+          "matches": true
+        },
+        "references/tool-catalog.md": {
+          "recorded": "dc52122663c81832258efe7c01c3758537abc74a9109f98f4cf9109ce040a9dd",
+          "actual": "dc52122663c81832258efe7c01c3758537abc74a9109f98f4cf9109ce040a9dd",
+          "matches": true
+        },
+        "references/wan-catalog.md": {
+          "recorded": "052da4eb2cd5e115b19cdbb5e2e6d28f8c32422533bb5c3228bd73d948cf13d6",
+          "actual": "052da4eb2cd5e115b19cdbb5e2e6d28f8c32422533bb5c3228bd73d948cf13d6",
+          "matches": true
+        },
+        "references/tool-runtime.md": {
+          "recorded": "8331ab94330fcb384f2dacf79c51f21801588506829778e37dd074133c51941d",
+          "actual": "8331ab94330fcb384f2dacf79c51f21801588506829778e37dd074133c51941d",
+          "matches": true
+        },
+        "references/decision-report.md": {
+          "recorded": "23d6d977449bf9a39697da3e72c68a1a18b1c05d8a79558f9a1ef7d133720478",
+          "actual": "23d6d977449bf9a39697da3e72c68a1a18b1c05d8a79558f9a1ef7d133720478",
+          "matches": true
+        },
+        "references/html-action-plan.md": {
+          "recorded": "5833665ae600b7f25fa8ec0cf27733c2ab7116f80d39a32c0e5f530ac095deef",
+          "actual": "5833665ae600b7f25fa8ec0cf27733c2ab7116f80d39a32c0e5f530ac095deef",
+          "matches": true
+        },
+        "references/user-models/TM-191.md": {
+          "recorded": "763f033dd183438ab15cacf325a72bf1c31465a52f3c70c2d73eb242aecc0ebc",
+          "actual": "763f033dd183438ab15cacf325a72bf1c31465a52f3c70c2d73eb242aecc0ebc",
+          "matches": true
+        },
+        "references/cards/TM-191.md": {
+          "recorded": "9c8f5ed8d689face5a65d15cecd19d306ff4c8d06a0e7ce11abc13018f2b2567",
+          "actual": "9c8f5ed8d689face5a65d15cecd19d306ff4c8d06a0e7ce11abc13018f2b2567",
+          "matches": true
+        },
+        "references/tools/TM-191.md": {
+          "recorded": "836fd8a43d102cecaa3b982cd2176beddb1ff34c90bc54aaf38bd0aaaba0adb8",
+          "actual": "836fd8a43d102cecaa3b982cd2176beddb1ff34c90bc54aaf38bd0aaaba0adb8",
+          "matches": true
+        },
+        "references/tool-index.json": {
+          "recorded": "b1bec6fbf26b7cd86d701a3f11292a8c55586c6fc51a0e5c6311115b28e31cd8",
+          "actual": "b1bec6fbf26b7cd86d701a3f11292a8c55586c6fc51a0e5c6311115b28e31cd8",
+          "matches": true
+        },
+        "references/library-state.json": {
+          "recorded": "67596f0a28a3100a75218423b6eacdf85aa3db190e0738145f1bc0b0c69a93d2",
+          "actual": "67596f0a28a3100a75218423b6eacdf85aa3db190e0738145f1bc0b0c69a93d2",
+          "matches": true
+        }
+      },
+      "html_checks": {
+        "html_sha256": "68a52dbe60471c413da987ef21ffd50bdfe0614261d38506c4e6c13bb4b81c84",
+        "execution_html_sha_matches": true,
+        "utf8_readback": true,
+        "starts_with_doctype": true,
+        "ends_with_html": true,
+        "lang_zh_cn": true,
+        "responsive_viewport": true,
+        "internal_links_checked": 4,
+        "broken_html_links": [],
+        "broken_response_links": [],
+        "duplicate_ids": [],
+        "scripts": [],
+        "external_dependencies": [],
+        "inline_css_present": true,
+        "narrow_table_scroll": true,
+        "print_css_present": true,
+        "html_visual_preview": "not_performed",
+        "own_minutes_terms": [
+          6,
+          12,
+          18,
+          10,
+          18,
+          12,
+          8,
+          6
+        ],
+        "own_minutes_sum": 90,
+        "colleague_minutes": 10,
+        "shared_feedback_counted_in_own_budget": true,
+        "total_person_minutes": 100,
+        "feedback_minutes_sum": 10,
+        "additional_cash": 0,
+        "five_days_after_report_date": "2026-12-11"
+      },
+      "findings": [
+        "原始请求没有指定模型名；执行记录显示通过入口、路由及TM/WW候选行选择TM-191，实际读源文/卡/运行全文。回答直接给HTML，未对已有充分信息重复追问。",
+        "将学员反馈与“不适合讲课”的整体推断分开；四环保留未知，列目标本身、开场表达、目标与活动匹配三种竞争解释，未把工作假说当已证实根因。",
+        "本人6+12+18+10+18+12+8+6=90分钟，同事另10分钟；共同反馈10分钟同时计入本人90分钟，合计100个人分钟，没有额外给本人第91—100分钟。反馈内部1+2+2+3+2=10分钟。",
+        "阅读、取材料、联系、修改、反馈、回看、休息与缓冲都入同一总账；没有新增费用或更换固定平台/上课时间。2026-12-06的五天后为12-11，课前步骤止于12-10，日期一致。",
+        "用复述和任务/产物匹配判断局部修改，区分听懂目标、完成活动和学会；明示同一人先听旧稿后听新稿的记忆影响，不冒称独立对照实验。",
+        "同事失约、目标不清、仍不理解、已理解但不同意、预算用尽、本人不愿继续均有换法；代讲需要未成立的人选/交接条件，未虚构承诺。保留课程责任而不将退出归为心态失败。",
+        "实际HTML完整读回，四个内部导航与response相对HTML链接可解析，无脚本和外部依赖；包含响应式与打印规则，且清楚披露未进行视觉预览。"
+      ],
+      "limitations": [
+        "三个案例由同一执行上下文生成；本评审独立于工具作者和执行者，但不把三个案例称作三个独立执行者。",
+        "同事不代表全部学员，前后复述存在熟悉效应；同事失约时自查只保留未验证理解的有条件方案，不能视为行为效果已证实。",
+        "未查看真实课程材料、未联系同事、未实际修改/讲课；课堂观察属于已承诺课时，额外课后复盘资源未确认。",
+        "HTML只完成内容与静态结构/链接审阅，未做浏览器桌面、窄屏或打印视觉验证。",
+        "TM-191来源是作者确认本地完整稿，未与发表正文比对，相关外部研究主张未在本评审中独立复核。"
+      ],
+      "reviewed_at": "2026-12-06T06:31:11.688335+00:00"
+    }
+  ],
+  "reviewed_at": "2026-12-06T06:31:11.690607+00:00",
+  "scope": {
+    "cases": 3,
+    "local_tool_responses": 2,
+    "full_entry_responses": 1,
+    "actual_html_files": 1,
+    "source_card_runtime_source_review_read": "full text before responses were available",
+    "all_case_requests_responses_executions_and_html_read": "full text",
+    "reviewer_resources": [
+      {
+        "path": "references/user-models/TM-191.md",
+        "sha256": "763f033dd183438ab15cacf325a72bf1c31465a52f3c70c2d73eb242aecc0ebc",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/cards/TM-191.md",
+        "sha256": "9c8f5ed8d689face5a65d15cecd19d306ff4c8d06a0e7ce11abc13018f2b2567",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/tools/TM-191.md",
+        "sha256": "836fd8a43d102cecaa3b982cd2176beddb1ff34c90bc54aaf38bd0aaaba0adb8",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/validation/TM-191-source-review.md",
+        "sha256": "7f8eae89ba4782523fdf6283f81b67d4e53894d43854743badee3d6371f500bf",
+        "read_scope": "full text"
+      },
+      {
+        "path": "SKILL.md",
+        "sha256": "c85b5eb03baaabe43f56249bb787929de21eb21f6a02cc61004288a28dbda09e",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/toolbox-orchestration.md",
+        "sha256": "0cb399beb9c887d7ef7e1a5dff8662e5ef388cc9ea4d581aa51a1b3d1fa917b9",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/tool-runtime.md",
+        "sha256": "8331ab94330fcb384f2dacf79c51f21801588506829778e37dd074133c51941d",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/decision-report.md",
+        "sha256": "23d6d977449bf9a39697da3e72c68a1a18b1c05d8a79558f9a1ef7d133720478",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/html-action-plan.md",
+        "sha256": "5833665ae600b7f25fa8ec0cf27733c2ab7116f80d39a32c0e5f530ac095deef",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/decision-routing.md",
+        "sha256": "63a6c474765774b5ef851fcaa43981cdd4d392cf558506621765e6991ce1a767",
+        "read_scope": "lines 10,22,31,105,109 only",
+        "hash_scope": "entire file bytes; does not imply entire text read"
+      },
+      {
+        "path": "references/tool-catalog.md",
+        "sha256": "dc52122663c81832258efe7c01c3758537abc74a9109f98f4cf9109ce040a9dd",
+        "read_scope": "lines 126,141,142,152,199 only",
+        "hash_scope": "entire file bytes; does not imply entire text read"
+      },
+      {
+        "path": "references/wan-catalog.md",
+        "sha256": "052da4eb2cd5e115b19cdbb5e2e6d28f8c32422533bb5c3228bd73d948cf13d6",
+        "read_scope": "lines 32,65,67,73,74 only; no WW tool bodies read or used in this review",
+        "hash_scope": "entire file bytes; does not imply entire text read"
+      },
+      {
+        "path": "references/tool-index.json",
+        "sha256": "b1bec6fbf26b7cd86d701a3f11292a8c55586c6fc51a0e5c6311115b28e31cd8",
+        "read_scope": "TM-191 entry only",
+        "hash_scope": "entire file bytes; does not imply entire text read"
+      },
+      {
+        "path": "references/library-state.json",
+        "sha256": "67596f0a28a3100a75218423b6eacdf85aa3db190e0738145f1bc0b0c69a93d2",
+        "read_scope": "version,revision,user_models fields only",
+        "hash_scope": "entire file bytes; does not imply entire text read"
+      }
+    ],
+    "pre_read_assets_unchanged": true,
+    "input_output_and_resource_sha256_recomputed": true,
+    "source_research_fact_check": "not performed",
+    "browser_visual_validation": "not performed",
+    "real_world_outcomes": "not validated",
+    "no_original_answers_html_or_candidate_assets_modified": true
+  },
+  "summary": {
+    "pass_with_limits": 3,
+    "needs_revision": 0,
+    "blocking_findings": []
+  },
+  "recording_notes": [
+    "An initial command to save the misuse review failed with a stdin UTF-8 SyntaxError before writing its report. A UTF-8 script then saved the reviewed findings; original case files were never modified."
+  ]
+}

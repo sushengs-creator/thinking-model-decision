@@ -1,0 +1,151 @@
+{
+  "exit_code": 0,
+  "output": {
+    "query": "先试一小步",
+    "notice": "词面召回候选；分数不是适用性或可信度。先读原文，再判断机制、边界和选型。",
+    "total_candidates": 25,
+    "candidates": [
+      {
+        "id": "TM-175",
+        "title": "思维模型175：净现值 ——两年赚2万，按10%折现为什么只剩4132元？",
+        "path": "references/user-models/TM-175.md",
+        "card_path": "references/cards/TM-175.md",
+        "effective_card_status": "source_reviewed",
+        "lexical_score": 6,
+        "match_reasons": [
+          {
+            "field": "body",
+            "matched": [
+              "先试一小步"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "TM-057",
+        "title": "思维模型057：期望值思维——成功率很高，为什么仍然可能是个亏钱的决定？",
+        "path": "references/user-models/TM-057.md",
+        "card_path": "references/cards/TM-057.md",
+        "effective_card_status": "source_reviewed",
+        "lexical_score": 4,
+        "match_reasons": [
+          {
+            "field": "body",
+            "matched_bigrams": [
+              "先试",
+              "试一",
+              "一小",
+              "小步"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "TM-066",
+        "title": "思维模型066：沉没成本——钱都付了，票都买了，现在走，岂不是更亏吗？",
+        "path": "references/user-models/TM-066.md",
+        "card_path": "references/cards/TM-066.md",
+        "effective_card_status": "source_reviewed",
+        "lexical_score": 3,
+        "match_reasons": [
+          {
+            "field": "body",
+            "matched_bigrams": [
+              "试一",
+              "一小",
+              "小步"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "TM-133",
+        "title": "思维模型133：反馈干预理论——你给同事方案写了3条修改建议，他点头说“收到”，为什么下次还是老样子？",
+        "path": "references/user-models/TM-133.md",
+        "card_path": "references/cards/TM-133.md",
+        "effective_card_status": "behavior_checked",
+        "lexical_score": 3,
+        "match_reasons": [
+          {
+            "field": "body",
+            "matched_bigrams": [
+              "试一",
+              "一小",
+              "小步"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "TM-186",
+        "title": "思维模型186：最小可行产品 ——想了半年的点子，值得花两个月开发吗？",
+        "path": "references/user-models/TM-186.md",
+        "card_path": "references/cards/TM-186.md",
+        "effective_card_status": "source_reviewed",
+        "lexical_score": 3,
+        "match_reasons": [
+          {
+            "field": "body",
+            "matched_bigrams": [
+              "先试",
+              "试一",
+              "一小"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "TM-005",
+        "title": "思维模型005篇：锚定效应——一个随机数字，怎么就改变了法官的判决？",
+        "path": "references/user-models/TM-005.md",
+        "card_path": "references/cards/TM-005.md",
+        "effective_card_status": "source_reviewed",
+        "lexical_score": 2,
+        "match_reasons": [
+          {
+            "field": "body",
+            "matched_bigrams": [
+              "一小",
+              "小步"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "TM-033",
+        "title": "思维模型033：旁观者效应——Ta在街头呼救，为什么没人先行动？这真的是公德沦丧吗？",
+        "path": "references/user-models/TM-033.md",
+        "card_path": "references/cards/TM-033.md",
+        "effective_card_status": "source_reviewed",
+        "lexical_score": 2,
+        "match_reasons": [
+          {
+            "field": "body",
+            "matched_bigrams": [
+              "一小",
+              "小步"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "TM-093",
+        "title": "思维模型093：涌现——每个人都在做合理的事，为什么整体反而出了问题？",
+        "path": "references/user-models/TM-093.md",
+        "card_path": "references/cards/TM-093.md",
+        "effective_card_status": "source_reviewed",
+        "lexical_score": 2,
+        "match_reasons": [
+          {
+            "field": "body",
+            "matched_bigrams": [
+              "先试",
+              "一小"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "interpretation": "The vague regression probe did not retrieveTM077 even before this increment; it is not evidence of a new regression. Preserve this result and use explicit可逆决策 as the control. No old metadata changed."
+}

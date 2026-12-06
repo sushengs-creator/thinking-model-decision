@@ -1,4 +1,4 @@
-# 思维模型决策工具 · v2.11
+# 思维模型决策工具 · v2.12
 
 **遇到难题，先一步步看清，再找到处理办法。**
 
@@ -6,15 +6,13 @@
 
 你不用先学思维模型，也不用先列好选项。从一句“我最近有件事想不明白……”就能开始。
 
-**当前版本：2.11.0** · 190 个鬼子不言思维工具 · 100 个万维钢工具来源条目 · 面向支持技能或完整资料读取的 AI 智能体
+**当前版本：2.12.0** · 191 个鬼子不言思维工具 · 100 个万维钢工具来源条目 · 面向支持技能或完整资料读取的 AI 智能体
 
 [开始使用](#开始使用) · [完整操作示范](#操作示范) · [会得到什么](#你会得到怎样的解决方案) · [卡住了怎么办](#卡住了怎么办)
 
-本次新增 **TM-164—TM-190，共27个工具**：从合作分配、故障分析、资源安排，到情境规划、沟通、问题定义与持续改进。
+本次新增 **TM-191：成长型思维**。当你因为一次表现不好，就觉得“我就是不会表达”“我天生学不会”，助手会帮你分清实际反馈与能力标签，找到可练习的具体动作，再用新表现检验是否有改善。缺资源、权限或合适机会时，先处理这些条件。
 
-例如：“开了好几次会，原因写了一白板，问题还是反复出现。”助手可以先用六顶思考帽分清事实、感受与方案，再用鱼骨图整理待验证的解释，最后用 PDCA 安排一次有判断标准的改进。是否使用这些工具取决于你的具体困难；你只需描述问题。
-
-来源范围：第164—180篇复用完整的历史发表归档，并在本轮重算指纹；第181—190篇来自作者确认的完整稿件，已核对发表目录身份，**尚未比对发表页正文**。本轮没有重读旧文章的网页正文。各工具的实际试跑与发布范围见[v2.11检查记录](docs/QUALITY-AUDIT-V2.11.md)。
+来源范围：第191篇采用作者确认完整稿，核对了确认记录、发布包与发表目录身份，**尚未比对发表页正文**。本轮未重读旧文章网页正文。来源、实际试跑与限制见[v2.12检查记录](docs/QUALITY-AUDIT-V2.12.md)。
 
 ## 怎样帮助你解决难题
 
@@ -41,7 +39,7 @@
 
 这是一个 **Skill（技能包）**：供 AI 助手读取的流程与资料。你在自己的智能体里对话，GitHub 页面用于下载和查看说明。不同产品的安装方式和文件能力可能不同，先让助手检查即可。
 
-**已安装的用户：** 确认是 **2.11.0** 且能读取资料后，直接跳到[说出第一件困惑](#说出第一件困惑)。不确定版本时用下面第2步检查；旧版请按[更新已有版本](docs/INSTALL.md#更新已安装版本)备份、保留本地修改后升级。GitHub 更新不会自动更新你的副本。
+**已安装的用户：** 确认是 **2.12.0** 且能读取资料后，直接跳到[说出第一件困惑](#说出第一件困惑)。不确定版本时用下面第2步检查；旧版请按[更新已有版本](docs/INSTALL.md#更新已安装版本)备份、保留本地修改后升级。GitHub 更新不会自动更新你的副本。
 
 ### 1. 让你正在使用的智能体安装或加载
 
@@ -60,12 +58,12 @@ https://github.com/sushengs-creator/thinking-model-decision/tree/main/skills/thi
 若无法完成，请说明具体缺口与下一步，不要声称已经安装。
 ```
 
-不能自动安装时，可[下载 v2.11.0 独立技能包](https://raw.githubusercontent.com/sushengs-creator/thinking-model-decision/main/dist/thinking-model-decision-v2.11.0.zip)。解压后，按当前产品的技能导入或工作区文件入口提供**完整的 `thinking-model-decision` 文件夹**，不要只复制 `SKILL.md`。需要核对下载完整性时，可查看 [SHA-256 校验值](dist/thinking-model-decision-v2.11.0.zip.sha256)。
+不能自动安装时，可[下载 v2.12.0 独立技能包](https://raw.githubusercontent.com/sushengs-creator/thinking-model-decision/main/dist/thinking-model-decision-v2.12.0.zip)。解压后，按当前产品的技能导入或工作区文件入口提供**完整的 `thinking-model-decision` 文件夹**，不要只复制 `SKILL.md`。需要核对下载完整性时，可查看 [SHA-256 校验值](dist/thinking-model-decision-v2.12.0.zip.sha256)。
 
 <details>
 <summary>下载打不开、产品不支持 Skills，怎么办？</summary>
 
-- 直链打不开：用[完整仓库备用下载](https://codeload.github.com/sushengs-creator/thinking-model-decision/zip/refs/heads/main)，解压后在 `dist` 中找到 `thinking-model-decision-v2.11.0.zip`。
+- 直链打不开：用[完整仓库备用下载](https://codeload.github.com/sushengs-creator/thinking-model-decision/zip/refs/heads/main)，解压后在 `dist` 中找到 `thinking-model-decision-v2.12.0.zip`。
 - 产品接受 ZIP：按其导入格式要求使用；接受工作区目录：提供完整文件夹。具体见[手动安装与会话加载](docs/INSTALL.md#手动安装与会话加载)。
 - 只能收聊天文字、无法读取完整资料：暂时不能运行完整工具库。只发一个 GitHub 链接不等于安装。
 - 仅本次会话加载：换会话后需要重新提供目录。原生安装能否跨会话调用，取决于产品与安装范围。
@@ -86,7 +84,7 @@ https://github.com/sushengs-creator/thinking-model-decision/tree/main/skills/thi
 说明资料从哪里读取、是原生安装还是仅本次加载；不能读取就如实说明。
 ```
 
-应读到 **2.11.0** 及“可逆决策”卡，并能依据资料解释边界。这个检查确认当前会话可以读取资料，不代表所有客户端或未来会话都已验证。
+应读到 **2.12.0** 及“可逆决策”卡，并能依据资料解释边界。这个检查确认当前会话可以读取资料，不代表所有客户端或未来会话都已验证。
 
 </details>
 
@@ -220,7 +218,7 @@ https://github.com/sushengs-creator/thinking-model-decision/tree/main/skills/thi
 
 ## 资料、来源与维护
 
-**v2.11.0 包含190篇鬼子不言思维模型原文、190张操作卡、190个逐项设计的运行工具，以及100个万维钢工具来源条目。** TM 是作者模型编号，WW 是万维钢工具编号。两套资料平等参与选择，存在机制重叠，不把290个来源条目算成290个互不重复、全部验证过的模型。
+**v2.12.0 包含191篇鬼子不言思维模型原文、191张操作卡、191个逐项设计的运行工具，以及100个万维钢工具来源条目。** TM 是作者模型编号，WW 是万维钢工具编号。两套资料平等参与选择，存在机制重叠，不把291个来源条目算成291个互不重复、全部验证过的模型。
 
 v2系列重构增加了提问工具箱、互补工具编排、分析成果交接、综合方案和整体资源核算。原文与卡片保留，运行工具单独维护输入、操作、成果、边界与验证范围。以后每新增一篇文稿，会按流程补齐对应工具、目录和试跑记录。日常用户无需了解维护细节。
 
@@ -231,8 +229,8 @@ v2系列重构增加了提问工具箱、互补工具编排、分析成果交接
 个人报告留在当前任务，不自动公开或写回通用库；模型帮助分析，选择由你作出。会变化的外部事实及专业问题仍需核实，聊天数据处理遵循你所用平台的规则。
 
 - **使用资料：** [详细安装](docs/INSTALL.md) · [详细使用](docs/USAGE.md) · [2.0升级说明](docs/V2-UPGRADE.md)
-- **质量检查：** [v2.11 新增27工具检查](docs/QUALITY-AUDIT-V2.11.md) · [v2.10 TM-163 把背包扔过墙（承诺装置）增量检查](docs/QUALITY-AUDIT-V2.10.md) · [v2.9 外部性与比较优势增量检查](docs/QUALITY-AUDIT-V2.9.md) · [v2.8 报童与稳定匹配增量检查](docs/QUALITY-AUDIT-V2.8.md) · [v2.7 排队模型增量检查](docs/QUALITY-AUDIT-V2.7.md) · [v2.6 马尔科夫链增量检查](docs/QUALITY-AUDIT-V2.6.md) · [v2.5 决策树增量检查](docs/QUALITY-AUDIT-V2.5.md) · [v2.4 十工具增量检查](docs/QUALITY-AUDIT-V2.4.md) · [v2.3 增量检查](docs/QUALITY-AUDIT-V2.3.md) · [v2.2 增量检查](docs/QUALITY-AUDIT-V2.2.md) · [v2.1 深度检查与修复](docs/QUALITY-AUDIT-V2.1.md)
-- **工具资料：** [190个运行工具](skills/thinking-model-decision/references/tool-catalog.md) · [原文与模型卡](skills/thinking-model-decision/references/user-catalog.md) · [万维钢工具](skills/thinking-model-decision/references/wan-catalog.md)
+- **质量检查：** [v2.12 新增工具检查](docs/QUALITY-AUDIT-V2.12.md) · [v2.11 新增27工具检查](docs/QUALITY-AUDIT-V2.11.md) · [v2.10 TM-163 把背包扔过墙（承诺装置）增量检查](docs/QUALITY-AUDIT-V2.10.md) · [v2.9 外部性与比较优势增量检查](docs/QUALITY-AUDIT-V2.9.md) · [v2.8 报童与稳定匹配增量检查](docs/QUALITY-AUDIT-V2.8.md) · [v2.7 排队模型增量检查](docs/QUALITY-AUDIT-V2.7.md) · [v2.6 马尔科夫链增量检查](docs/QUALITY-AUDIT-V2.6.md) · [v2.5 决策树增量检查](docs/QUALITY-AUDIT-V2.5.md) · [v2.4 十工具增量检查](docs/QUALITY-AUDIT-V2.4.md) · [v2.3 增量检查](docs/QUALITY-AUDIT-V2.3.md) · [v2.2 增量检查](docs/QUALITY-AUDIT-V2.2.md) · [v2.1 深度检查与修复](docs/QUALITY-AUDIT-V2.1.md)
+- **工具资料：** [191个运行工具](skills/thinking-model-decision/references/tool-catalog.md) · [原文与模型卡](skills/thinking-model-decision/references/user-catalog.md) · [万维钢工具](skills/thinking-model-decision/references/wan-catalog.md)
 - **维护资料：** [新增与修订流程](skills/thinking-model-decision/references/maintenance.md) · [版本记录](docs/VERSION-HISTORY.md) · [来源说明](skills/thinking-model-decision/references/source-notes.md) · [使用与署名](NOTICE.md)
 
 由 [sushengs-creator](https://github.com/sushengs-creator) 整理与维护。万维钢部分来自提供者的技能资料快照，不代表本人参与制作或背书。

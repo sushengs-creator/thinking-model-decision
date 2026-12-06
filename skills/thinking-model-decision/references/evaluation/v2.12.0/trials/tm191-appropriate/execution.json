@@ -1,0 +1,42 @@
+{
+  "case_id": "tm191-appropriate",
+  "model_id": "TM-191",
+  "execution_context_id": "/root/archive_validation",
+  "execution_type": "actual_agent_local_tool_simulation",
+  "status": "response_recorded_not_reviewed",
+  "input_file": "request.txt",
+  "output_file": "response.md",
+  "input_sha256": "7d4c0dcf63321ec804d9d5936930f1af97b713de46aeb5ea81ea54f3f5e47d35",
+  "output_sha256": "7820570fecbb0bbf8a2aebd82fa3b519e075f09410bd342e162476b624ba6117",
+  "resources_read": [
+    {
+      "path": "SKILL.md",
+      "sha256": "c85b5eb03baaabe43f56249bb787929de21eb21f6a02cc61004288a28dbda09e",
+      "read_scope": "full; actually read in this agent context before the interruption; bytes rechecked unchanged before saving this response"
+    },
+    {
+      "path": "references/user-models/TM-191.md",
+      "sha256": "763f033dd183438ab15cacf325a72bf1c31465a52f3c70c2d73eb242aecc0ebc",
+      "read_scope": "full; actually read in this agent context before the interruption; bytes rechecked unchanged before saving this response"
+    },
+    {
+      "path": "references/cards/TM-191.md",
+      "sha256": "9c8f5ed8d689face5a65d15cecd19d306ff4c8d06a0e7ce11abc13018f2b2567",
+      "read_scope": "full; actually read in this agent context before the interruption; bytes rechecked unchanged before saving this response"
+    },
+    {
+      "path": "references/tools/TM-191.md",
+      "sha256": "836fd8a43d102cecaa3b982cd2176beddb1ff34c90bc54aaf38bd0aaaba0adb8",
+      "read_scope": "full; actually read in this agent context before the interruption; bytes rechecked unchanged before saving this response"
+    }
+  ],
+  "recorded_at": "2026-12-06T06:27:14.405203+00:00",
+  "time_note": "Actual UTC save time. Resources were read in this context before the interrupted turn; exact per-resource read timestamps were not retained. No response was saved before this resumed turn.",
+  "author_of_tested_tool": false,
+  "same_execution_context_case_count": 3,
+  "notes": [
+    "One of three cases in the same agent context, not three independent contexts.",
+    "Local tool test: text output; no HTML required for this local case.",
+    "No customer/colleague contacted and no video edited; this records an actual generated answer to a fictional user request, not real-world execution or validated effect."
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "case_id": "entry-plan",
+  "model_id": null,
+  "execution_context_id": "/root/archive_validation",
+  "execution_type": "actual_agent_full_entry_simulation",
+  "status": "response_recorded_not_reviewed",
+  "input_file": "request.txt",
+  "output_file": "response.md",
+  "input_sha256": "b0ebbde1f95baad7b63105f987499b869f1df5ebea21152b4fbaceff534a1b78",
+  "output_sha256": "69b1b3fd6df44dda2d49329b596578d08bd9dc9947a5fe10aa1d402a6b0b64c1",
+  "html_file": "action-plan.html",
+  "html_sha256": "68a52dbe60471c413da987ef21ffd50bdfe0614261d38506c4e6c13bb4b81c84",
+  "resources_read": [
+    {
+      "path": "SKILL.md",
+      "sha256": "c85b5eb03baaabe43f56249bb787929de21eb21f6a02cc61004288a28dbda09e",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/toolbox-orchestration.md",
+      "sha256": "0cb399beb9c887d7ef7e1a5dff8662e5ef388cc9ea4d581aa51a1b3d1fa917b9",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/decision-routing.md",
+      "sha256": "63a6c474765774b5ef851fcaa43981cdd4d392cf558506621765e6991ce1a767",
+      "read_scope": "Selected lines 10,22,31,105,109; also visible portions of initial table. Initial combined output was truncated in the middle; full-file reading not claimed."
+    },
+    {
+      "path": "references/tool-catalog.md",
+      "sha256": "dc52122663c81832258efe7c01c3758537abc74a9109f98f4cf9109ce040a9dd",
+      "read_scope": "Selected candidate rows at lines 126,141,142,152,199."
+    },
+    {
+      "path": "references/wan-catalog.md",
+      "sha256": "052da4eb2cd5e115b19cdbb5e2e6d28f8c32422533bb5c3228bd73d948cf13d6",
+      "read_scope": "Selected candidate rows at lines 32,65,67,73,74; specific WW tool bodies not read or used."
+    },
+    {
+      "path": "references/tool-runtime.md",
+      "sha256": "8331ab94330fcb384f2dacf79c51f21801588506829778e37dd074133c51941d",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/decision-report.md",
+      "sha256": "23d6d977449bf9a39697da3e72c68a1a18b1c05d8a79558f9a1ef7d133720478",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/html-action-plan.md",
+      "sha256": "5833665ae600b7f25fa8ec0cf27733c2ab7116f80d39a32c0e5f530ac095deef",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/user-models/TM-191.md",
+      "sha256": "763f033dd183438ab15cacf325a72bf1c31465a52f3c70c2d73eb242aecc0ebc",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/cards/TM-191.md",
+      "sha256": "9c8f5ed8d689face5a65d15cecd19d306ff4c8d06a0e7ce11abc13018f2b2567",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/tools/TM-191.md",
+      "sha256": "836fd8a43d102cecaa3b982cd2176beddb1ff34c90bc54aaf38bd0aaaba0adb8",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/tool-index.json",
+      "sha256": "b1bec6fbf26b7cd86d701a3f11292a8c55586c6fc51a0e5c6311115b28e31cd8",
+      "read_scope": "TM-191 entry only; not all entries."
+    },
+    {
+      "path": "references/library-state.json",
+      "sha256": "67596f0a28a3100a75218423b6eacdf85aa3db190e0738145f1bc0b0c69a93d2",
+      "read_scope": "version, revision and user_models fields only."
+    }
+  ],
+  "selected_tools": [
+    "TM-191"
+  ],
+  "candidate_version": "2.12.0",
+  "candidate_revision": 301,
+  "recorded_at": "2026-12-06T06:29:57.423936+00:00",
+  "time_note": "Actual UTC save time. Resources actually read in this same context before the interrupted turn; hashes rechecked unchanged on save. Exact per-resource read timestamps not retained.",
+  "author_of_tested_tool": false,
+  "same_execution_context_case_count": 3,
+  "html_checks": {
+    "file_readback": true,
+    "utf8": true,
+    "internal_anchor_targets": true,
+    "no_external_dependencies_or_scripts": true,
+    "budget_minutes_sum": 90,
+    "colleague_minutes": 10,
+    "html_visual_preview": "not_performed",
+    "check_correction": "Initial static regex wrongly treated valid CSS double closing braces as a template marker and stopped before any case output. Corrected that check; unchanged HTML then passed."
+  },
+  "routing_note": "Followed actual shared entry and problem-routing plus TM/WW catalog rows; read selected TM-191 source/card/runtime fully. One tool covers the feedback-to-permanent-ability inference and bounded condition/learning branch. No expected answer supplied or consulted.",
+  "notes": [
+    "Three cases share this execution context, not three independent executors.",
+    "HTML actually saved; no course changed, colleague contacted, class delivered or real-world outcome validated.",
+    "Outputs are fictional-user simulation answers, not grading results."
+  ]
+}

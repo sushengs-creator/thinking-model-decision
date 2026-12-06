@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": "2.11.0",
-  "scope": "190 TM runtime tools plus 100 WW source entries; source review, simulated trials, independent review and real outcomes are distinct.",
+  "version": "2.12.0",
+  "scope": "191 TM runtime tools plus100 WW source entries; provenance, simulations and real outcomes are distinct.",
   "tools": [
     {
       "id": "TM-001",
@@ -6674,6 +6674,55 @@
       "card_sha256": "79ece37178a6d15e97097051ce9bb723194d6fb171c4475fc2fd979ee20e0ce8",
       "runtime_path": "references/tools/TM-190.md",
       "runtime_sha256": "7c3b7b015a53b0f40e1ced5ca4f59c71c982a3530cbe3674e61cbb34e99b8668"
+    },
+    {
+      "id": "TM-191",
+      "name": "成长型思维",
+      "task": "将受挫后的永久能力定性还原为具体反馈，检查能力观、目标、解释与行动的联系，区分技能与条件缺口，给出有限学习、补条件或停止的下一步",
+      "roles": [
+        "澄清",
+        "证据",
+        "解释",
+        "约束",
+        "学习",
+        "复盘"
+      ],
+      "signals": [
+        "成长型思维",
+        "固定型思维",
+        "一次没做好就觉得自己不行",
+        "我就是不会表达",
+        "被批评就觉得自己不行",
+        "汇报没讲清楚",
+        "天生不擅长",
+        "以后也学不会",
+        "不敢再上台",
+        "害怕再上台",
+        "努力了还是没进步",
+        "能力能不能改变",
+        "反馈原话和自我评价",
+        "别人听懂但不同意",
+        "缺人手不是心态问题",
+        "还没学会"
+      ],
+      "output": "原反馈与追加解释的对照、四环已知/未知、具体卡点与竞争解释，以及补条件/有限学习/停止动作、观察点和切换条件",
+      "runtime_status": "sample_trials_reviewed",
+      "trial_records": [
+        "references/evaluation/v2.12.0/trials/tm191-appropriate/response.md",
+        "references/evaluation/v2.12.0/trials/tm191-misuse/response.md"
+      ],
+      "review_records": [
+        "references/evaluation/v2.12.0/independent-review.json"
+      ],
+      "source_review_records": [
+        "references/validation/TM-191-source-review.md"
+      ],
+      "source_path": "references/user-models/TM-191.md",
+      "source_sha256": "763f033dd183438ab15cacf325a72bf1c31465a52f3c70c2d73eb242aecc0ebc",
+      "card_path": "references/cards/TM-191.md",
+      "card_sha256": "9c8f5ed8d689face5a65d15cecd19d306ff4c8d06a0e7ce11abc13018f2b2567",
+      "runtime_path": "references/tools/TM-191.md",
+      "runtime_sha256": "836fd8a43d102cecaa3b982cd2176beddb1ff34c90bc54aaf38bd0aaaba0adb8"
     }
   ]
 }

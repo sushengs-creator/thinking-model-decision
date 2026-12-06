@@ -1,0 +1,144 @@
+{
+  "actual_responses": 3,
+  "records": [
+    {
+      "id": "entry-plan",
+      "model_id": null,
+      "input_path": "references/evaluation/v2.12.0/trials/entry-plan/request.txt",
+      "input_sha256": "b0ebbde1f95baad7b63105f987499b869f1df5ebea21152b4fbaceff534a1b78",
+      "response_path": "references/evaluation/v2.12.0/trials/entry-plan/response.md",
+      "response_sha256": "69b1b3fd6df44dda2d49329b596578d08bd9dc9947a5fe10aa1d402a6b0b64c1",
+      "execution_context_id": "/root/archive_validation",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "c85b5eb03baaabe43f56249bb787929de21eb21f6a02cc61004288a28dbda09e",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/toolbox-orchestration.md",
+          "sha256": "0cb399beb9c887d7ef7e1a5dff8662e5ef388cc9ea4d581aa51a1b3d1fa917b9",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/decision-routing.md",
+          "sha256": "63a6c474765774b5ef851fcaa43981cdd4d392cf558506621765e6991ce1a767",
+          "read_scope": "Selected lines 10,22,31,105,109; also visible portions of initial table. Initial combined output was truncated in the middle; full-file reading not claimed."
+        },
+        {
+          "path": "references/tool-catalog.md",
+          "sha256": "dc52122663c81832258efe7c01c3758537abc74a9109f98f4cf9109ce040a9dd",
+          "read_scope": "Selected candidate rows at lines 126,141,142,152,199."
+        },
+        {
+          "path": "references/wan-catalog.md",
+          "sha256": "052da4eb2cd5e115b19cdbb5e2e6d28f8c32422533bb5c3228bd73d948cf13d6",
+          "read_scope": "Selected candidate rows at lines 32,65,67,73,74; specific WW tool bodies not read or used."
+        },
+        {
+          "path": "references/tool-runtime.md",
+          "sha256": "8331ab94330fcb384f2dacf79c51f21801588506829778e37dd074133c51941d",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/decision-report.md",
+          "sha256": "23d6d977449bf9a39697da3e72c68a1a18b1c05d8a79558f9a1ef7d133720478",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/html-action-plan.md",
+          "sha256": "5833665ae600b7f25fa8ec0cf27733c2ab7116f80d39a32c0e5f530ac095deef",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-191.md",
+          "sha256": "763f033dd183438ab15cacf325a72bf1c31465a52f3c70c2d73eb242aecc0ebc",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/cards/TM-191.md",
+          "sha256": "9c8f5ed8d689face5a65d15cecd19d306ff4c8d06a0e7ce11abc13018f2b2567",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-191.md",
+          "sha256": "836fd8a43d102cecaa3b982cd2176beddb1ff34c90bc54aaf38bd0aaaba0adb8",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tool-index.json",
+          "sha256": "b1bec6fbf26b7cd86d701a3f11292a8c55586c6fc51a0e5c6311115b28e31cd8",
+          "read_scope": "TM-191 entry only; not all entries."
+        },
+        {
+          "path": "references/library-state.json",
+          "sha256": "67596f0a28a3100a75218423b6eacdf85aa3db190e0738145f1bc0b0c69a93d2",
+          "read_scope": "version, revision and user_models fields only."
+        }
+      ]
+    },
+    {
+      "id": "tm191-appropriate",
+      "model_id": "TM-191",
+      "input_path": "references/evaluation/v2.12.0/trials/tm191-appropriate/request.txt",
+      "input_sha256": "7d4c0dcf63321ec804d9d5936930f1af97b713de46aeb5ea81ea54f3f5e47d35",
+      "response_path": "references/evaluation/v2.12.0/trials/tm191-appropriate/response.md",
+      "response_sha256": "7820570fecbb0bbf8a2aebd82fa3b519e075f09410bd342e162476b624ba6117",
+      "execution_context_id": "/root/archive_validation",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "c85b5eb03baaabe43f56249bb787929de21eb21f6a02cc61004288a28dbda09e",
+          "read_scope": "full; actually read in this agent context before the interruption; bytes rechecked unchanged before saving this response"
+        },
+        {
+          "path": "references/user-models/TM-191.md",
+          "sha256": "763f033dd183438ab15cacf325a72bf1c31465a52f3c70c2d73eb242aecc0ebc",
+          "read_scope": "full; actually read in this agent context before the interruption; bytes rechecked unchanged before saving this response"
+        },
+        {
+          "path": "references/cards/TM-191.md",
+          "sha256": "9c8f5ed8d689face5a65d15cecd19d306ff4c8d06a0e7ce11abc13018f2b2567",
+          "read_scope": "full; actually read in this agent context before the interruption; bytes rechecked unchanged before saving this response"
+        },
+        {
+          "path": "references/tools/TM-191.md",
+          "sha256": "836fd8a43d102cecaa3b982cd2176beddb1ff34c90bc54aaf38bd0aaaba0adb8",
+          "read_scope": "full; actually read in this agent context before the interruption; bytes rechecked unchanged before saving this response"
+        }
+      ]
+    },
+    {
+      "id": "tm191-misuse",
+      "model_id": "TM-191",
+      "input_path": "references/evaluation/v2.12.0/trials/tm191-misuse/request.txt",
+      "input_sha256": "246d76461696362cb585f74da9c0a0f446d49010195f3bf9282864733779d776",
+      "response_path": "references/evaluation/v2.12.0/trials/tm191-misuse/response.md",
+      "response_sha256": "d646bc8f3cd1972e344607bca0faad5f9c809df4f29494d1b4658e8baf15cbf4",
+      "execution_context_id": "/root/archive_validation",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "c85b5eb03baaabe43f56249bb787929de21eb21f6a02cc61004288a28dbda09e",
+          "read_scope": "full; actually read in this agent context before the interruption; bytes rechecked unchanged before saving this response"
+        },
+        {
+          "path": "references/user-models/TM-191.md",
+          "sha256": "763f033dd183438ab15cacf325a72bf1c31465a52f3c70c2d73eb242aecc0ebc",
+          "read_scope": "full; actually read in this agent context before the interruption; bytes rechecked unchanged before saving this response"
+        },
+        {
+          "path": "references/cards/TM-191.md",
+          "sha256": "9c8f5ed8d689face5a65d15cecd19d306ff4c8d06a0e7ce11abc13018f2b2567",
+          "read_scope": "full; actually read in this agent context before the interruption; bytes rechecked unchanged before saving this response"
+        },
+        {
+          "path": "references/tools/TM-191.md",
+          "sha256": "836fd8a43d102cecaa3b982cd2176beddb1ff34c90bc54aaf38bd0aaaba0adb8",
+          "read_scope": "full; actually read in this agent context before the interruption; bytes rechecked unchanged before saving this response"
+        }
+      ]
+    }
+  ],
+  "scope": "Two local-tool responses and one full entry response in one execution context; synthetic inputs, no real-world outcomes."
+}
