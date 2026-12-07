@@ -1,0 +1,94 @@
+{
+  "version": "2.13.0",
+  "records": [
+    {
+      "model_id": "TM-192",
+      "title": "思维模型192：皮格马利翁效应——你说他不行，是他真的不行，还是你一直没给他机会试？",
+      "source_label": "author_confirmed_manuscript_publication_body_not_compared",
+      "source_sha256": "bb48bc45d443f5ea4fe86b9ef0361ef1ec4f788f684bed4edb533f116bc23705",
+      "source_bytes": 14547,
+      "source_unicode_codepoints": 5133,
+      "archived_at_utc": "2026-12-07T01:08:54.273012+00:00",
+      "album_entry": {
+        "title": "思维模型192：皮格马利翁效应 ——你说他不行，是他真的不行，还是你一直没给他机会试？",
+        "url": "http://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650061010&idx=2&sn=0ef12c8f5b0158583b0e24aca7fba910&chksm=beabe12189dc6837dd28e9d71fae991dd1ef4bd608b5fc917ce54e4ac51b1ea6a68302e7474c#rd",
+        "msgid": "2650061010",
+        "itemidx": "2",
+        "create_time": "1796560213",
+        "model_number": 192,
+        "published_time_album_china": "2026-12-06T20:30:13+08:00"
+      },
+      "title_normalization": "Remove Markdown heading marker from local title, then remove specified ECMAScript whitespace only. No punctuation normalization.",
+      "normalized_title_matches_album": true,
+      "text_completeness": {
+        "model_number": 192,
+        "archive_card_fields": [
+          "一句话定义",
+          "来源",
+          "核心机制",
+          "解决什么问题",
+          "调用提醒",
+          "边界"
+        ],
+        "archive_card_fields_all_nonempty": true,
+        "archive_card_format": "six bold-label paragraphs, not a table",
+        "markdown_table_count": 0,
+        "series_footer_and_closing_paragraph_present": true,
+        "author_package_zip_manuscript_bytes_identical": true
+      },
+      "text_fingerprints": {
+        "normalization_spec": {
+          "whitespace_removed_codepoints": "U+0009–000D, U+0020, U+00A0, U+1680, U+2000–200A, U+2028, U+2029, U+202F, U+205F, U+3000, U+FEFF",
+          "unicode_normalization": "none; no NFC/NFKC, case or punctuation replacement",
+          "fnv_algorithm": "FNV-1a32 over unsigned UTF-16 code units, not UTF-8 bytes. Start 2166136261; h=((h XOR unit)*16777619) modulo 2^32; eight lowercase hexadecimal digits. Non-BMP characters contribute two surrogate code units."
+        },
+        "normalized_markdown": {
+          "scope": "Entire decoded author Markdown including title, reading notice, article, archive card and closing text; preserve Markdown syntax and remove only specified whitespace.",
+          "fnv1a32_utf16_code_units_hex": "984234b4",
+          "normalized_unicode_codepoints": 4922,
+          "normalized_utf16_code_units": 4923,
+          "normalized_utf8_sha256": "cffdbfffaa0496f01c0061ae6c53429f130859e0943b4226aa0c938e824533ed"
+        },
+        "derived_plain_text": {
+          "scope": "Same entire text; discard lines consisting only of at least three hyphens and optional whitespace; remove leading 1–6 # plus horizontal space and literal ** emphasis markers; then remove specified whitespace.",
+          "fnv1a32_utf16_code_units_hex": "42b374cd",
+          "normalized_unicode_codepoints": 4785,
+          "normalized_utf16_code_units": 4786,
+          "normalized_utf8_sha256": "5a3fc5da382a00bf61b8067451bbefd1e9284be964ebdc62848184f6103e17b8"
+        },
+        "comparison_with_published_page": "not performed; fingerprints represent local author text only"
+      },
+      "media_scope": {
+        "inline_image_references_in_author_markdown": 0,
+        "supplementary_package_images_present": 7,
+        "media_visually_inspected": false,
+        "media_text_read": false,
+        "necessary_media_missing": "No missing media dependency identified for the local text, whose mechanism and boundaries are described in prose. Published-page media not assessed.",
+        "images_copied_with_text_archive": false
+      },
+      "source_boundaries": {
+        "published_body_reread_this_run": false,
+        "published_body_matches_manuscript_verified": false,
+        "underlying_research_reaudited": false,
+        "all_text_read": true,
+        "original_text_rewritten": false
+      },
+      "derivation_limits": [
+        "期待可能通过互动、支持、机会与反馈影响表现；原稿部分确定语气不应在派生工具中升级为必然因果或给机会必成功。",
+        "既有能力和经验可同时影响评价与后来表现，准确预测与期待造成的影响需要区分，也可以并存；仅观察到结果符合预期不能识别因果。",
+        "四类行为是观察方向，不是必须凑齐或有固定剂量的有效配方；五分钟内部演练及小林三个月/三次讲解均为作者假设情境。",
+        "神话只解释名称或承载作者诠释，不是心理因果证据；反馈循环修辞不能变成必然累积的曲线、增长率或终点。",
+        "既有制作注意将柯林斯办学迁移顺序、学生“大多数”比例和两项课堂具体动作列为未充分核实，不在派生卡/工具中作为已核事实或复原实录。",
+        "劳登布什研究在文内涉及研究者额外诱导期待与IQ测验结果，不能扩展为关系越熟所有期待效应越小。",
+        "正向期待与低期待方向需区分，原文指出小林情境更接近戈勒姆效应；不能把积极期待的实证范围直接外推为负向效应的定量保证。",
+        "本人意愿、培养成本、既定岗位标准、时间与任务风险仍是条件；安全资质与必要训练不能由相信或给机会替代。",
+        "旧稿的审核状态不自动延伸到最新作者稿；本轮读完作者稿及现有制作注意，但没有联网重核原研究。"
+      ],
+      "id": "TM-192",
+      "archive_path": "references/user-models/TM-192.md",
+      "sha256": "bb48bc45d443f5ea4fe86b9ef0361ef1ec4f788f684bed4edb533f116bc23705",
+      "source_kind": "author_confirmed_manuscript_publication_body_not_compared"
+    }
+  ],
+  "scope": "One author-confirmed complete manuscript. Album20pages/195entries/192numbered models. No old live body revision scan."
+}

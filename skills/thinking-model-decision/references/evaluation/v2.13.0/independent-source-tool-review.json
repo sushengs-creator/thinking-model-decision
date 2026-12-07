@@ -1,0 +1,224 @@
+{
+  "model_id": "TM-192",
+  "reviewer_context_id": "/root/baseline_1105",
+  "author_context_id": "/root/author_164_172",
+  "reviewer_is_source_tool_author": false,
+  "reviewed_at": "2026-12-07T01:14:21.652367+00:00",
+  "candidate_version": "2.13.0",
+  "candidate_revision": 305,
+  "verdict": "pass_with_limits",
+  "blocking_findings": [],
+  "source_hash_bindings_match": {
+    "source_manifest": true,
+    "source_user_index": true,
+    "card_user_index": true,
+    "runtime_source_card": true
+  },
+  "resources_read": [
+    {
+      "path": "references/user-models/TM-192.md",
+      "sha256": "bb48bc45d443f5ea4fe86b9ef0361ef1ec4f788f684bed4edb533f116bc23705",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/cards/TM-192.md",
+      "sha256": "65405ae448d7fdbdee38f98cc46c5cb94513997b61fa56828b2a87b47021c680",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/tools/TM-192.md",
+      "sha256": "431ce38be77594de31016580460ca9dda19a17ed1a01b4520542ea3218c31bae",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/validation/TM-192-source-review.md",
+      "sha256": "59f9c5ab12fe8b02b42fca42251bea9cca12a8f6b38c03b2e6e1708cf3a9bb8b",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/evaluation/v2.13.0/source-manifest.json",
+      "sha256": "28103524038e6453587e45f8a14a41382fbc17c07b4517a15a9fb5e58d222b98",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/wan-tools/WW-3.3.md",
+      "sha256": "5425dbb23486cabcf040c4208e285c22543f128d9cddde9f92972475379113b4",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/wan-tools/WW-4.9.md",
+      "sha256": "307a2e3964cb7fce2cff1772146df86680637c0a0f27d4da5a4b9813f103fbee",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/cards/TM-002.md",
+      "sha256": "8d79bcee0529ca8d26a308d9932e7ab647a2af292118a414c07c7b23cadd3e63",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/tools/TM-002.md",
+      "sha256": "289e2f428d6a4bffb3f8b2096074c2c3826c86ce1856c31d56ea1a334ade3979",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/cards/TM-133.md",
+      "sha256": "2b7289c473ef1966850865e72edf14104509421e8a118e2dbe1e973074613824",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/tools/TM-133.md",
+      "sha256": "99380754e97b43d411f17b9a87c36b504a0e89d79adb0086b4cd33b54ddffd67",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/cards/TM-191.md",
+      "sha256": "9c8f5ed8d689face5a65d15cecd19d306ff4c8d06a0e7ce11abc13018f2b2567",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/tools/TM-191.md",
+      "sha256": "836fd8a43d102cecaa3b982cd2176beddb1ff34c90bc54aaf38bd0aaaba0adb8",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/decision-routing.md",
+      "sha256": "73bf7571efb89900a91f5e62fffa6f8f9f26878c1e22b08b3e30e3a42085922a",
+      "read_scope": "TM-192 section lines 110–115 only",
+      "hash_scope": "entire file bytes; does not imply entire text reading"
+    },
+    {
+      "path": "references/tool-catalog.md",
+      "sha256": "0515ac3cf92c6dc40f8313e422c3e993431667162e0fa196a904a9743163639a",
+      "read_scope": "TM-191/TM-192 rows, lines 199–200 only",
+      "hash_scope": "entire file bytes; does not imply entire text reading"
+    },
+    {
+      "path": "references/relation-catalog.md",
+      "sha256": "ae9ded7b75aa037d933d2c482f59897eba1fc7f05015c85dd905bb03864009f5",
+      "read_scope": "TM-192 relations and adjacent TM-191 row/footer, lines 167–171 only",
+      "hash_scope": "entire file bytes; does not imply entire text reading"
+    },
+    {
+      "path": "references/user-index.json",
+      "sha256": "9e8fd5886bfa7d0d04f250504e896c46a9f91344c15b25f35fd71aa893cda375",
+      "read_scope": "TM-192 entry only",
+      "hash_scope": "entire file bytes; does not imply entire text reading"
+    },
+    {
+      "path": "references/tool-index.json",
+      "sha256": "e76a105a2a266232121bd42b4964bfbd587003f34d10a0d6f8b26268ad82b97f",
+      "read_scope": "TM-192 entry only",
+      "hash_scope": "entire file bytes; does not imply entire text reading"
+    },
+    {
+      "path": "references/library-state.json",
+      "sha256": "86b8487d777ef4a588532ff53220dbb5af641b497bcfcb4d060c9dc9fc2ff646",
+      "read_scope": "version,revision,user_models fields only",
+      "hash_scope": "entire file bytes; does not imply entire text reading"
+    }
+  ],
+  "findings": [
+    {
+      "area": "来源身份与完整范围",
+      "result": "consistent",
+      "evidence": [
+        "references/user-models/TM-192.md",
+        "references/evaluation/v2.13.0/source-manifest.json",
+        "references/validation/TM-192-source-review.md"
+      ],
+      "observation": "完整原文含开篇虚构团队情境、四类对待方式、准确预测与自我实现的区分、条件化练习、研究限制、六项档案卡和结尾。卡/工具明确本地作者确认稿、合集仅核身份、发表正文及原研究未核查，没有把目录链接或源审升级为发表全文匹配。"
+    },
+    {
+      "area": "机制与因果边界",
+      "result": "consistent",
+      "evidence": [
+        "references/cards/TM-192.md",
+        "references/tools/TM-192.md"
+      ],
+      "observation": "保留期待可能经气氛/投入/机会/反馈改变学习与表现条件，并由后续表现更新判断。四类是观察方向而非必齐配方；准确判断、条件不足及二者并存保持竞争，结果符合预测或前后改善均不能独立识别期待的因果作用。原稿部分确定语气没有扩展为必然生效或固定累积曲线。"
+    },
+    {
+      "area": "正负期待与证据强度",
+      "result": "consistent",
+      "evidence": [
+        "references/cards/TM-192.md",
+        "references/validation/TM-192-source-review.md"
+      ],
+      "observation": "卡明确低期待方向常称戈勒姆效应；未把神话、柯林斯实践案例或研究数值作为本工具有效证明。未将未核时间线、学生比例或课堂动作写作已证事实，也未从积极期待的研究外推负向效应的量化承诺。"
+    },
+    {
+      "area": "当前门槛与培养空间",
+      "result": "consistent",
+      "evidence": [
+        "references/user-models/TM-192.md",
+        "references/cards/TM-192.md",
+        "references/tools/TM-192.md"
+      ],
+      "observation": "将当前尚不能独立完成与适当支持下没有改善空间分开；当前交付可由具备条件者承担。本人意愿、培养成本、约定评价点、资质、安全及不可逆责任仍约束行动。没有以给机会抹掉真实短板、让服务对象承担不必要风险或无限延长培养。"
+    },
+    {
+      "area": "可操作产物与停止条件",
+      "result": "consistent",
+      "evidence": [
+        "references/tools/TM-192.md"
+      ],
+      "observation": "先问一项关键表现证据，已有材料直接使用；区分评价者与被评价者权限，不推定恶意或把困境归责受评价者。产物包括证据状态判断链、竞争解释、补条件/有限观察/保留门槛选择、责任资源、观察与停止条件。支持落实、受提示表现、独立胜任和授权分开检查；五分钟为情境例，不设统一训练剂量。"
+    },
+    {
+      "area": "路由与检索元数据",
+      "result": "consistent",
+      "evidence": [
+        "references/decision-routing.md",
+        "references/tool-catalog.md",
+        "references/user-index.json",
+        "references/tool-index.json"
+      ],
+      "observation": "TM-192入口与信号聚焦他人期待、指导机会与表现条件，而非泛泛自我鼓励。任务/产物/警告与源卡运行一致；安全资质相关问法作为易误用触发由门槛分支处理。当前source_checked及空trial/review记录符合尚待实际试跑评审状态。此结论不代替召回性能测试。"
+    },
+    {
+      "area": "WW-3.3关联",
+      "result": "consistent",
+      "evidence": [
+        "references/wan-tools/WW-3.3.md",
+        "references/relation-catalog.md"
+      ],
+      "observation": "已完整读WW-3.3。其最小因果链、中介、替代机制及箭头需证据的要求，与TM-192检查实际对待方式的分工一致；关联标互补/局部重叠，没有同义替换或重复效果证明。"
+    },
+    {
+      "area": "WW-4.9关联",
+      "result": "consistent",
+      "evidence": [
+        "references/wan-tools/WW-4.9.md",
+        "references/relation-catalog.md"
+      ],
+      "observation": "已完整读WW-4.9。真实选择、清晰边界、必要支架及按胜任证据撤支持与培养分支相符；卡/工具保留高风险监督，不将自主当无条件放手，也不以积极期待强迫服从。"
+    },
+    {
+      "area": "TM近邻边界",
+      "result": "consistent",
+      "evidence": [
+        "references/cards/TM-002.md",
+        "references/tools/TM-002.md",
+        "references/cards/TM-133.md",
+        "references/tools/TM-133.md",
+        "references/cards/TM-191.md",
+        "references/tools/TM-191.md"
+      ],
+      "observation": "本轮全文读三组近邻卡/运行。TM-002查证据审查偏向，TM-133查反馈理解采用及独立掌握，TM-191查自我能力观与目标解释选择；TM-192另查评价者是否参与形成学习表现条件。分工有依据，未继承近邻中未读WW关系。"
+    }
+  ],
+  "limitations": [
+    "仅审来源—派生机制、边界与路由一致性，不是行为试跑通过或现实效果验证；未阅读测试预期或生成任何案例答案。",
+    "来源按本地作者确认完整稿与清单审阅，未访问发表正文、媒体、研究原文或万维钢原课程；不重作历史事实核验。",
+    "本轮近邻只全文读卡/运行文件，未重新全文读TM-002/TM-133/TM-191原文；相关性结论限于实际读到的包内机制。",
+    "未重跑已通过的全库结构检查、召回测试或发布审计；保存的全文件SHA用于绑定读到的版本，部分读取文件不因此称作全文已读。"
+  ],
+  "scope": {
+    "full_text_resources": 13,
+    "partially_read_resources": 6,
+    "candidate_modified": false,
+    "formal_targets_modified": false,
+    "network_or_browser_used": false,
+    "behavior_trials_reviewed": false
+  }
+}

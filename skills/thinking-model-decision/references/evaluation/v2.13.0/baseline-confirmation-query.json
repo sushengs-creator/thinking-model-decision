@@ -1,0 +1,446 @@
+[
+  {
+    "query": "只找支持我的证据",
+    "exit_code": 0,
+    "output": {
+      "query": "只找支持我的证据",
+      "notice": "词面召回候选；分数不是适用性或可信度。先读原文，再判断机制、边界和选型。",
+      "total_candidates": 125,
+      "candidates": [
+        {
+          "id": "TM-043",
+          "title": "思维模型043：我侧偏误——为什么支持你的证据更可信，反对你的证据更可疑？",
+          "path": "references/user-models/TM-043.md",
+          "card_path": "references/cards/TM-043.md",
+          "effective_card_status": "source_reviewed",
+          "lexical_score": 9,
+          "match_reasons": [
+            {
+              "field": "title",
+              "matched_bigrams": [
+                "支持",
+                "的证",
+                "证据"
+              ]
+            },
+            {
+              "field": "search_terms",
+              "matched_bigrams": [
+                "支持",
+                "的证",
+                "证据"
+              ]
+            },
+            {
+              "field": "card_trigger",
+              "matched_bigrams": [
+                "支持"
+              ]
+            },
+            {
+              "field": "card_search_terms",
+              "matched_bigrams": [
+                "我的",
+                "证据"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "WW-4.9",
+          "title": "自主支持（Autonomy Support）",
+          "path": "references/wan-tools/WW-4.9.md",
+          "card_path": null,
+          "effective_card_status": "not_extracted",
+          "lexical_score": 5,
+          "match_reasons": [
+            {
+              "field": "short_name",
+              "matched_bigrams": [
+                "支持"
+              ]
+            },
+            {
+              "field": "title",
+              "matched_bigrams": [
+                "支持"
+              ]
+            },
+            {
+              "field": "trigger",
+              "matched_bigrams": [
+                "支持"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "TM-004",
+          "title": "思维模型004篇：幸存者偏差——弹孔最少的地方，为什么最危险？",
+          "path": "references/user-models/TM-004.md",
+          "card_path": "references/cards/TM-004.md",
+          "effective_card_status": "source_reviewed",
+          "lexical_score": 4,
+          "match_reasons": [
+            {
+              "field": "body",
+              "matched_bigrams": [
+                "只找",
+                "找支",
+                "支持",
+                "我的",
+                "的证",
+                "证据"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "TM-009",
+          "title": "思维模型009篇：频率错觉——为什么你总觉得某些事物无处不在？",
+          "path": "references/user-models/TM-009.md",
+          "card_path": "references/cards/TM-009.md",
+          "effective_card_status": "source_reviewed",
+          "lexical_score": 4,
+          "match_reasons": [
+            {
+              "field": "body",
+              "matched_bigrams": [
+                "支持",
+                "持我",
+                "我的",
+                "证据"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "TM-021",
+          "title": "思维模型021：铁锤人思维——当你手里拿把锤子，看所有的东西都像钉子",
+          "path": "references/user-models/TM-021.md",
+          "card_path": "references/cards/TM-021.md",
+          "effective_card_status": "source_reviewed",
+          "lexical_score": 4,
+          "match_reasons": [
+            {
+              "field": "body",
+              "matched_bigrams": [
+                "支持",
+                "我的",
+                "的证",
+                "证据"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "TM-025",
+          "title": "思维模型025：基本归因谬误——为什么别人的一次行为，会被我们解读成一个人的本性？",
+          "path": "references/user-models/TM-025.md",
+          "card_path": "references/cards/TM-025.md",
+          "effective_card_status": "source_reviewed",
+          "lexical_score": 4,
+          "match_reasons": [
+            {
+              "field": "body",
+              "matched_bigrams": [
+                "支持",
+                "我的",
+                "的证",
+                "证据"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "TM-026",
+          "title": "思维模型026：达克效应——为什么一瓶不响，反而半瓶水满世界晃荡？",
+          "path": "references/user-models/TM-026.md",
+          "card_path": "references/cards/TM-026.md",
+          "effective_card_status": "source_reviewed",
+          "lexical_score": 4,
+          "match_reasons": [
+            {
+              "field": "body",
+              "matched_bigrams": [
+                "支持",
+                "我的",
+                "的证",
+                "证据"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "TM-039",
+          "title": "思维模型039：外群体同质性偏误——为什么我们看自己人各有各的不同，却给外人贴上“都一样”的标签？",
+          "path": "references/user-models/TM-039.md",
+          "card_path": "references/cards/TM-039.md",
+          "effective_card_status": "source_reviewed",
+          "lexical_score": 4,
+          "match_reasons": [
+            {
+              "field": "body",
+              "matched_bigrams": [
+                "找支",
+                "支持",
+                "的证",
+                "证据"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "query": "确认性偏差",
+    "exit_code": 0,
+    "output": {
+      "query": "确认性偏差",
+      "notice": "词面召回候选；分数不是适用性或可信度。先读原文，再判断机制、边界和选型。",
+      "total_candidates": 88,
+      "candidates": [
+        {
+          "id": "TM-002",
+          "title": "思维模型002篇：确认性偏差——你是在思考，还是在给结论找保镖？",
+          "path": "references/user-models/TM-002.md",
+          "card_path": "references/cards/TM-002.md",
+          "effective_card_status": "source_reviewed",
+          "lexical_score": 269,
+          "match_reasons": [
+            {
+              "field": "short_name",
+              "matched": [
+                "确认性偏差"
+              ]
+            },
+            {
+              "field": "title",
+              "matched": [
+                "确认性偏差"
+              ]
+            },
+            {
+              "field": "search_terms",
+              "matched": [
+                "确认性偏差"
+              ]
+            },
+            {
+              "field": "decision_stage",
+              "matched_bigrams": [
+                "偏差"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "TM-001",
+          "title": "思维模型001篇：易得性偏差——你脑子里的搜索结果，是谁排的序？",
+          "path": "references/user-models/TM-001.md",
+          "card_path": "references/cards/TM-001.md",
+          "effective_card_status": "source_reviewed",
+          "lexical_score": 11,
+          "match_reasons": [
+            {
+              "field": "short_name",
+              "matched_bigrams": [
+                "性偏",
+                "偏差"
+              ]
+            },
+            {
+              "field": "title",
+              "matched_bigrams": [
+                "性偏",
+                "偏差"
+              ]
+            },
+            {
+              "field": "search_terms",
+              "matched_bigrams": [
+                "性偏",
+                "偏差"
+              ]
+            },
+            {
+              "field": "decision_stage",
+              "matched_bigrams": [
+                "偏差"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "TM-004",
+          "title": "思维模型004篇：幸存者偏差——弹孔最少的地方，为什么最危险？",
+          "path": "references/user-models/TM-004.md",
+          "card_path": "references/cards/TM-004.md",
+          "effective_card_status": "source_reviewed",
+          "lexical_score": 6,
+          "match_reasons": [
+            {
+              "field": "short_name",
+              "matched_bigrams": [
+                "偏差"
+              ]
+            },
+            {
+              "field": "title",
+              "matched_bigrams": [
+                "偏差"
+              ]
+            },
+            {
+              "field": "search_terms",
+              "matched_bigrams": [
+                "偏差"
+              ]
+            },
+            {
+              "field": "decision_stage",
+              "matched_bigrams": [
+                "偏差"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "TM-007",
+          "title": "思维模型007篇：路径依赖——火箭直径，由两千年前的两匹马屁股决定？",
+          "path": "references/user-models/TM-007.md",
+          "card_path": "references/cards/TM-007.md",
+          "effective_card_status": "source_reviewed",
+          "lexical_score": 6,
+          "match_reasons": [
+            {
+              "field": "body",
+              "matched": [
+                "确认性偏差"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "TM-022",
+          "title": "思维模型022：默认选项偏差——你明明没有选，为什么结果已经定了？",
+          "path": "references/user-models/TM-022.md",
+          "card_path": "references/cards/TM-022.md",
+          "effective_card_status": "source_reviewed",
+          "lexical_score": 6,
+          "match_reasons": [
+            {
+              "field": "short_name",
+              "matched_bigrams": [
+                "偏差"
+              ]
+            },
+            {
+              "field": "title",
+              "matched_bigrams": [
+                "偏差"
+              ]
+            },
+            {
+              "field": "search_terms",
+              "matched_bigrams": [
+                "偏差"
+              ]
+            },
+            {
+              "field": "decision_stage",
+              "matched_bigrams": [
+                "偏差"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "TM-038",
+          "title": "思维模型038：内群体偏差——为什么自己人犯错，你总想替他解释？",
+          "path": "references/user-models/TM-038.md",
+          "card_path": "references/cards/TM-038.md",
+          "effective_card_status": "source_reviewed",
+          "lexical_score": 6,
+          "match_reasons": [
+            {
+              "field": "short_name",
+              "matched_bigrams": [
+                "偏差"
+              ]
+            },
+            {
+              "field": "title",
+              "matched_bigrams": [
+                "偏差"
+              ]
+            },
+            {
+              "field": "search_terms",
+              "matched_bigrams": [
+                "偏差"
+              ]
+            },
+            {
+              "field": "decision_stage",
+              "matched_bigrams": [
+                "偏差"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "TM-039",
+          "title": "思维模型039：外群体同质性偏误——为什么我们看自己人各有各的不同，却给外人贴上“都一样”的标签？",
+          "path": "references/user-models/TM-039.md",
+          "card_path": "references/cards/TM-039.md",
+          "effective_card_status": "source_reviewed",
+          "lexical_score": 6,
+          "match_reasons": [
+            {
+              "field": "short_name",
+              "matched_bigrams": [
+                "性偏"
+              ]
+            },
+            {
+              "field": "title",
+              "matched_bigrams": [
+                "性偏"
+              ]
+            },
+            {
+              "field": "search_terms",
+              "matched_bigrams": [
+                "性偏"
+              ]
+            },
+            {
+              "field": "decision_stage",
+              "matched_bigrams": [
+                "偏差"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "TM-050",
+          "title": "思维模型050：竞争性假设分析——为什么不能只验证最先想到的解释？",
+          "path": "references/user-models/TM-050.md",
+          "card_path": "references/cards/TM-050.md",
+          "effective_card_status": "source_reviewed",
+          "lexical_score": 6,
+          "match_reasons": [
+            {
+              "field": "body",
+              "matched": [
+                "确认性偏差"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,406 @@
+{
+  "version": "2.13.0",
+  "check_date": "2026-12-07",
+  "run_id": "20261207T011220233683Z",
+  "scope": "Current source/index integrity and lexical retrieval only; no suitability probability or real-world validation",
+  "checks": [
+    {
+      "exit_code": 0,
+      "name": "library_validate",
+      "output": {
+        "ok": true,
+        "partial_fixture_mode": false,
+        "version": "2.13.0",
+        "revision": 305,
+        "counts": {
+          "user_models": 192,
+          "wan_tools": 100,
+          "cards": 192,
+          "card_statuses": {
+            "source_reviewed": 146,
+            "sample_reviewed": 8,
+            "behavior_checked": 38
+          },
+          "content_statuses": {
+            "source_archived": 192,
+            "existing_skill_snapshot": 100
+          }
+        },
+        "needs_review": [],
+        "errors": [],
+        "warnings": [],
+        "provenance_note": "source_sha256 保存原来源指纹；未提供 source_path 的原始来源不在包内，不能重算验证。可携带正文、HTML、卡片及验证记录按各自哈希核验。"
+      }
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_validate",
+      "output": {
+        "ok": true,
+        "errors": [],
+        "scope": "Structural and fingerprint checks only; not behavioral proof"
+      }
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "皮格马利翁效应",
+      "expected_candidate": "TM-192",
+      "returned_ids": [
+        "TM-192",
+        "TM-089",
+        "TM-185",
+        "TM-003",
+        "TM-005",
+        "TM-006",
+        "TM-008",
+        "TM-010"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "总觉得新人不适合，重要任务一直没让他试",
+      "expected_candidate": "TM-192",
+      "returned_ids": [
+        "TM-192",
+        "TM-169",
+        "TM-177",
+        "TM-191",
+        "TM-009",
+        "TM-152",
+        "TM-002",
+        "TM-011"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "同样是新人，我只给看好的人指导",
+      "expected_candidate": "TM-192",
+      "returned_ids": [
+        "TM-192",
+        "TM-166",
+        "TM-182",
+        "TM-012",
+        "TM-014",
+        "TM-015",
+        "TM-016",
+        "TM-023"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "说他没进步，可他一直只做准备工作",
+      "expected_candidate": "TM-192",
+      "returned_ids": [
+        "TM-192",
+        "TM-152",
+        "TM-167",
+        "TM-025",
+        "TM-034",
+        "TM-045",
+        "TM-049",
+        "TM-057"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "领导说我不行，却从来不让我接手",
+      "expected_candidate": "TM-192",
+      "returned_ids": [
+        "TM-192",
+        "TM-144",
+        "TM-156",
+        "TM-182",
+        "TM-014",
+        "TM-016",
+        "TM-023",
+        "TM-025"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "是不是只要相信他，他就一定能做好",
+      "expected_candidate": "TM-192",
+      "returned_ids": [
+        "TM-192",
+        "TM-144",
+        "TM-190",
+        "TM-191",
+        "TM-127",
+        "TM-150",
+        "TM-153",
+        "TM-154"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "给机会必须放宽安全资质吗",
+      "expected_candidate": "TM-192",
+      "returned_ids": [
+        "TM-192",
+        "TM-064",
+        "TM-139",
+        "TM-058",
+        "WW-2.11",
+        "WW-5.4",
+        "TM-004",
+        "TM-010"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "我就是不会表达",
+      "expected_candidate": "TM-191",
+      "returned_ids": [
+        "TM-191",
+        "TM-127",
+        "TM-170",
+        "TM-153",
+        "TM-154",
+        "TM-190",
+        "TM-018",
+        "TM-022"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "收到修改建议还是老样子",
+      "expected_candidate": "TM-133",
+      "returned_ids": [
+        "TM-133",
+        "TM-189",
+        "TM-156",
+        "TM-166",
+        "TM-192",
+        "TM-128",
+        "TM-151",
+        "TM-154"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "只找支持我的证据",
+      "expected_candidate": "TM-002",
+      "returned_ids": [
+        "TM-043",
+        "WW-4.9",
+        "TM-004",
+        "TM-009",
+        "TM-021",
+        "TM-025",
+        "TM-026",
+        "TM-039"
+      ],
+      "candidate_found": false,
+      "rank": null
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "皮格马利翁效应",
+      "expected_candidate": "TM-192",
+      "returned_ids": [
+        "TM-192",
+        "TM-185",
+        "TM-003",
+        "TM-005",
+        "TM-006",
+        "TM-008",
+        "TM-010",
+        "TM-012"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "总觉得新人不适合，重要任务一直没让他试",
+      "expected_candidate": "TM-192",
+      "returned_ids": [
+        "TM-192",
+        "TM-177",
+        "TM-022",
+        "TM-142",
+        "TM-147",
+        "TM-046",
+        "TM-118",
+        "TM-120"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "同样是新人，我只给看好的人指导",
+      "expected_candidate": "TM-192",
+      "returned_ids": [
+        "TM-192",
+        "TM-004",
+        "TM-059",
+        "TM-098",
+        "TM-107",
+        "TM-129",
+        "TM-130",
+        "TM-002"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "说他没进步，可他一直只做准备工作",
+      "expected_candidate": "TM-192",
+      "returned_ids": [
+        "TM-192",
+        "TM-118",
+        "TM-154",
+        "TM-157",
+        "TM-191",
+        "TM-111",
+        "TM-007",
+        "TM-022"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "领导说我不行，却从来不让我接手",
+      "expected_candidate": "TM-192",
+      "returned_ids": [
+        "TM-192",
+        "TM-011",
+        "TM-020",
+        "TM-030",
+        "TM-044",
+        "TM-119",
+        "TM-144",
+        "TM-153"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "是不是只要相信他，他就一定能做好",
+      "expected_candidate": "TM-192",
+      "returned_ids": [
+        "TM-192",
+        "TM-191",
+        "TM-052",
+        "TM-069",
+        "TM-025",
+        "TM-096",
+        "TM-104",
+        "TM-143"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "给机会必须放宽安全资质吗",
+      "expected_candidate": "TM-192",
+      "returned_ids": [
+        "TM-192",
+        "TM-173",
+        "TM-058",
+        "TM-064",
+        "TM-139",
+        "WW-2.11",
+        "WW-5.4",
+        "TM-124"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "我就是不会表达",
+      "expected_candidate": "TM-191",
+      "returned_ids": [
+        "TM-191",
+        "TM-025",
+        "TM-107",
+        "TM-115",
+        "TM-144",
+        "TM-184",
+        "TM-149",
+        "TM-180"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "收到修改建议还是老样子",
+      "expected_candidate": "TM-133",
+      "returned_ids": [
+        "TM-133",
+        "TM-109",
+        "TM-180",
+        "TM-110",
+        "TM-012",
+        "TM-047",
+        "TM-066",
+        "TM-089"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "只找支持我的证据",
+      "expected_candidate": "TM-002",
+      "returned_ids": [
+        "TM-002",
+        "WW-4.9",
+        "TM-043",
+        "TM-122",
+        "TM-145",
+        "TM-151",
+        "TM-008",
+        "TM-054"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    }
+  ],
+  "ok": false
+}

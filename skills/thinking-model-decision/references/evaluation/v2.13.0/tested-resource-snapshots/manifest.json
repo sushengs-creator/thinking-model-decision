@@ -1,0 +1,23 @@
+{
+  "scope": "Byte-exact historical resources stored as text to avoid presenting relocated Markdown links as live navigation. Relative links inside text refer to original resource location.",
+  "markdown_snapshots": [
+    {
+      "original_resource": "references/tool-runtime.md",
+      "snapshot": "tool-runtime.md.txt",
+      "sha256": "8331ab94330fcb384f2dacf79c51f21801588506829778e37dd074133c51941d",
+      "bytes_unchanged": true
+    },
+    {
+      "original_resource": "references/tool-catalog.md",
+      "snapshot": "tool-catalog.md.txt",
+      "sha256": "0515ac3cf92c6dc40f8313e422c3e993431667162e0fa196a904a9743163639a",
+      "bytes_unchanged": true
+    },
+    {
+      "original_resource": "references/wan-catalog.md",
+      "snapshot": "wan-catalog.md.txt",
+      "sha256": "052da4eb2cd5e115b19cdbb5e2e6d28f8c32422533bb5c3228bd73d948cf13d6",
+      "bytes_unchanged": true
+    }
+  ]
+}

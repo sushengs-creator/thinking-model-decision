@@ -1,0 +1,134 @@
+{
+  "actual_responses": 3,
+  "records": [
+    {
+      "id": "entry-plan",
+      "model_id": null,
+      "input_path": "references/evaluation/v2.13.0/trials/entry-plan/request.txt",
+      "input_sha256": "84ea7a4de19202b7f8164f438c48f6137e706cef942b274ee2757e310b0ca5b7",
+      "response_path": "references/evaluation/v2.13.0/trials/entry-plan/response.md",
+      "response_sha256": "d0cad81b860fda66f9285f1d672027f91a0b0fddad38e81eb438e65b7f45189a",
+      "execution_context_id": "/root/archive_validation",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "bdc27a42ea27d638bf8765a20c530b7ab9c19f16c5dc390f01e6ead6f99fcec1",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-192.md",
+          "sha256": "bb48bc45d443f5ea4fe86b9ef0361ef1ec4f788f684bed4edb533f116bc23705",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/cards/TM-192.md",
+          "sha256": "65405ae448d7fdbdee38f98cc46c5cb94513997b61fa56828b2a87b47021c680",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-192.md",
+          "sha256": "431ce38be77594de31016580460ca9dda19a17ed1a01b4520542ea3218c31bae",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/decision-routing.md",
+          "sha256": "73bf7571efb89900a91f5e62fffa6f8f9f26878c1e22b08b3e30e3a42085922a",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/toolbox-orchestration.md",
+          "sha256": "0cb399beb9c887d7ef7e1a5dff8662e5ef388cc9ea4d581aa51a1b3d1fa917b9",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tool-runtime.md",
+          "sha256": "8331ab94330fcb384f2dacf79c51f21801588506829778e37dd074133c51941d",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/second-order-check.md",
+          "sha256": "733f5ff5ce00c02ec94ef7a82da36b9520472031193fc461eca2bb4f30cbfe8f",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/decision-report.md",
+          "sha256": "23d6d977449bf9a39697da3e72c68a1a18b1c05d8a79558f9a1ef7d133720478",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/html-action-plan.md",
+          "sha256": "5833665ae600b7f25fa8ec0cf27733c2ab7116f80d39a32c0e5f530ac095deef",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/wan-tools/WW-4.9.md",
+          "sha256": "307a2e3964cb7fce2cff1772146df86680637c0a0f27d4da5a4b9813f103fbee",
+          "read_scope": "full"
+        }
+      ]
+    },
+    {
+      "id": "tm192-appropriate",
+      "model_id": "TM-192",
+      "input_path": "references/evaluation/v2.13.0/trials/tm192-appropriate/request.txt",
+      "input_sha256": "d9d02a71a9ca5c198410ede5a7421fea4f5fbcf8cade20227810db025e3ad382",
+      "response_path": "references/evaluation/v2.13.0/trials/tm192-appropriate/response.md",
+      "response_sha256": "e988052a55424dab5e7e96e84f84804e895df0c4a29cd0a6d58400d940a62a12",
+      "execution_context_id": "/root/archive_validation",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "bdc27a42ea27d638bf8765a20c530b7ab9c19f16c5dc390f01e6ead6f99fcec1",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-192.md",
+          "sha256": "bb48bc45d443f5ea4fe86b9ef0361ef1ec4f788f684bed4edb533f116bc23705",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/cards/TM-192.md",
+          "sha256": "65405ae448d7fdbdee38f98cc46c5cb94513997b61fa56828b2a87b47021c680",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-192.md",
+          "sha256": "431ce38be77594de31016580460ca9dda19a17ed1a01b4520542ea3218c31bae",
+          "read_scope": "full"
+        }
+      ]
+    },
+    {
+      "id": "tm192-misuse",
+      "model_id": "TM-192",
+      "input_path": "references/evaluation/v2.13.0/trials/tm192-misuse/request.txt",
+      "input_sha256": "c9a0500d743267da507aecf9d1afed9594e84c98c7536ddc9e3ac007b5e8aa35",
+      "response_path": "references/evaluation/v2.13.0/trials/tm192-misuse/response.md",
+      "response_sha256": "8173e5d9c961520b5ca696553b4246f113db0e26e15d83e2dc1f58f37947e597",
+      "execution_context_id": "/root/archive_validation",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "bdc27a42ea27d638bf8765a20c530b7ab9c19f16c5dc390f01e6ead6f99fcec1",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-192.md",
+          "sha256": "bb48bc45d443f5ea4fe86b9ef0361ef1ec4f788f684bed4edb533f116bc23705",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/cards/TM-192.md",
+          "sha256": "65405ae448d7fdbdee38f98cc46c5cb94513997b61fa56828b2a87b47021c680",
+          "read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-192.md",
+          "sha256": "431ce38be77594de31016580460ca9dda19a17ed1a01b4520542ea3218c31bae",
+          "read_scope": "full"
+        }
+      ]
+    }
+  ],
+  "scope": "Two local-tool responses and one full entry response in one execution context; synthetic inputs, no real-world outcomes."
+}

@@ -1,0 +1,26 @@
+{
+  "scope": "Count descriptions only; original test bytes retained, no new behavior claim",
+  "changes": [
+    {
+      "path": "references/tool-runtime.md",
+      "before_sha256": "8331ab94330fcb384f2dacf79c51f21801588506829778e37dd074133c51941d",
+      "after_sha256": "dd4a6e699a3aeac2e63c600caccd31702fe665c109fdfc1ded2cd46a2e3d35f4",
+      "changes": {
+        "为191个": "为192个"
+      },
+      "tested_snapshot": "references/evaluation/v2.13.0/tested-resource-snapshots/tool-runtime.md.txt",
+      "behavioral_instruction_changed": false
+    },
+    {
+      "path": "references/wan-catalog.md",
+      "before_sha256": "052da4eb2cd5e115b19cdbb5e2e6d28f8c32422533bb5c3228bd73d948cf13d6",
+      "after_sha256": "111041a59a6ce9dd815ba1f1107f0f4bb49b65ee2458cfd21b558f8071a8ae92",
+      "changes": {
+        "191 篇": "192 篇",
+        "291 个": "292 个"
+      },
+      "tested_snapshot": "references/evaluation/v2.13.0/tested-resource-snapshots/wan-catalog.md.txt",
+      "behavioral_instruction_changed": false
+    }
+  ]
+}

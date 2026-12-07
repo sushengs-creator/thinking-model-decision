@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "version": "2.12.0",
-  "scope": "191 TM runtime tools plus100 WW source entries; provenance, simulations and real outcomes are distinct.",
+  "version": "2.13.0",
+  "scope": "192 TM runtime tools plus100 WW source entries; provenance, simulations and real outcomes are distinct.",
   "tools": [
     {
       "id": "TM-001",
@@ -6723,6 +6723,59 @@
       "card_sha256": "9c8f5ed8d689face5a65d15cecd19d306ff4c8d06a0e7ce11abc13018f2b2567",
       "runtime_path": "references/tools/TM-191.md",
       "runtime_sha256": "836fd8a43d102cecaa3b982cd2176beddb1ff34c90bc54aaf38bd0aaaba0adb8"
+    },
+    {
+      "id": "TM-192",
+      "name": "皮格马利翁效应",
+      "task": "检查对他人的判断是否经指导、机会与反馈改变表现条件，区分判断准确与自我实现，选择补条件、有限观察或保留门槛并更新评价",
+      "roles": [
+        "澄清",
+        "证据",
+        "解释",
+        "约束",
+        "参与者",
+        "学习",
+        "复盘"
+      ],
+      "signals": [
+        "皮格马利翁效应",
+        "罗森塔尔效应",
+        "教师期待",
+        "自我实现预言",
+        "戈勒姆效应",
+        "总觉得新人不适合，重要任务一直没让他试",
+        "同样是新人，我只给看好的人指导",
+        "说他没进步，可他一直只做准备工作",
+        "领导说我不行，却从来不让我接手",
+        "是不是只要相信他，他就一定能做好",
+        "给机会必须放宽安全资质吗",
+        "先认定不行再不给机会",
+        "每次都让别人上",
+        "期待和对待方式",
+        "培养条件不一样",
+        "判断准确还是自我实现",
+        "实际练习机会",
+        "一直做外围准备",
+        "高期待不等于保证成功"
+      ],
+      "output": "带证据状态的判断—对待方式—条件—表现链、竞争解释，以及补条件/有限观察/保留门槛的选择、责任资源、观察标准和更新停止条件",
+      "runtime_status": "sample_trials_reviewed",
+      "trial_records": [
+        "references/evaluation/v2.13.0/trials/tm192-appropriate/response.md",
+        "references/evaluation/v2.13.0/trials/tm192-misuse/response.md"
+      ],
+      "review_records": [
+        "references/evaluation/v2.13.0/independent-review.json"
+      ],
+      "source_review_records": [
+        "references/validation/TM-192-source-review.md"
+      ],
+      "source_path": "references/user-models/TM-192.md",
+      "source_sha256": "bb48bc45d443f5ea4fe86b9ef0361ef1ec4f788f684bed4edb533f116bc23705",
+      "card_path": "references/cards/TM-192.md",
+      "card_sha256": "65405ae448d7fdbdee38f98cc46c5cb94513997b61fa56828b2a87b47021c680",
+      "runtime_path": "references/tools/TM-192.md",
+      "runtime_sha256": "431ce38be77594de31016580460ca9dda19a17ed1a01b4520542ea3218c31bae"
     }
   ]
 }

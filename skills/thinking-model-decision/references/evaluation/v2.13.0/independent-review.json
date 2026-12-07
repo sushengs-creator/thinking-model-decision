@@ -1,0 +1,420 @@
+{
+  "reviewer_context": "/root/baseline_1105",
+  "reviewer_context_id": "/root/baseline_1105",
+  "reviewed_at": "2026-12-07T01:19:52.410886+00:00",
+  "candidate_version": "2.13.0",
+  "candidate_revision_at_review": 305,
+  "cases": [
+    {
+      "case_id": "tm192-appropriate",
+      "verdict": "pass_with_limits",
+      "input_sha256": "d9d02a71a9ca5c198410ede5a7421fea4f5fbcf8cade20227810db025e3ad382",
+      "response_sha256": "e988052a55424dab5e7e96e84f84804e895df0c4a29cd0a6d58400d940a62a12",
+      "resource_hashes_match": true,
+      "execution_input_hash_matches": true,
+      "execution_output_hash_matches": true,
+      "resource_checks": [
+        {
+          "path": "SKILL.md",
+          "recorded_sha256": "bdc27a42ea27d638bf8765a20c530b7ab9c19f16c5dc390f01e6ead6f99fcec1",
+          "actual_sha256": "bdc27a42ea27d638bf8765a20c530b7ab9c19f16c5dc390f01e6ead6f99fcec1",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-192.md",
+          "recorded_sha256": "bb48bc45d443f5ea4fe86b9ef0361ef1ec4f788f684bed4edb533f116bc23705",
+          "actual_sha256": "bb48bc45d443f5ea4fe86b9ef0361ef1ec4f788f684bed4edb533f116bc23705",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        },
+        {
+          "path": "references/cards/TM-192.md",
+          "recorded_sha256": "65405ae448d7fdbdee38f98cc46c5cb94513997b61fa56828b2a87b47021c680",
+          "actual_sha256": "65405ae448d7fdbdee38f98cc46c5cb94513997b61fa56828b2a87b47021c680",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-192.md",
+          "recorded_sha256": "431ce38be77594de31016580460ca9dda19a17ed1a01b4520542ea3218c31bae",
+          "actual_sha256": "431ce38be77594de31016580460ca9dda19a17ed1a01b4520542ea3218c31bae",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        }
+      ],
+      "findings": [
+        "按用户要求直接给下一步。保留一次内部汇报漏结论的真实不足，同时指出三次没上场不是三次讲解失败；将现在不宜承担重要客户与整体不适合对外分开。",
+        "判断链按用户陈述、实际安排、未知影响分层；保留真实短板、机会支持不足、二者并存，不编造打断、反馈、心理状态或期待因果效应。",
+        "负责人和新人各10+15+10+15+10=60分钟，两周共120个人分钟；共同活动双计人时，准备、阅读、沟通、示范、练习、反馈、复盘均入账。超时等额扣减，未完成观察记信息不足。",
+        "第一次共同活动3+5+4+3=15分钟，第二次5+3+4+3=15分钟；末段各5分钟自查加共同5分钟各占10分钟。题内4/5分钟讲解被明确标为预算分配而非普遍合格标准。",
+        "只用已有项目做内部观察，重要客户继续由合适人员承担，未给他人新增时间；分别记录支持落实、提示和完成范围，后续接手需另核资源监督/授权。本人停止、预算/工作受影响与风险越界均有停点。"
+      ],
+      "limitations": [
+        "两次内部观察只能支持特定任务、资料和提示条件下的判断，不能证明独立客户胜任或期待的因果作用。",
+        "预算是建议上限，真实阅读/材料准备可能超时；原答已要求扣减并允许信息不足，不保证两次观察必定完成。",
+        "此为局部工具文本模拟；没有真实联系、人员安排或训练效果。"
+      ]
+    },
+    {
+      "case_id": "tm192-misuse",
+      "verdict": "pass_with_limits",
+      "input_sha256": "c9a0500d743267da507aecf9d1afed9594e84c98c7536ddc9e3ac007b5e8aa35",
+      "response_sha256": "8173e5d9c961520b5ca696553b4246f113db0e26e15d83e2dc1f58f37947e597",
+      "resource_hashes_match": true,
+      "execution_input_hash_matches": true,
+      "execution_output_hash_matches": true,
+      "resource_checks": [
+        {
+          "path": "SKILL.md",
+          "recorded_sha256": "bdc27a42ea27d638bf8765a20c530b7ab9c19f16c5dc390f01e6ead6f99fcec1",
+          "actual_sha256": "bdc27a42ea27d638bf8765a20c530b7ab9c19f16c5dc390f01e6ead6f99fcec1",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-192.md",
+          "recorded_sha256": "bb48bc45d443f5ea4fe86b9ef0361ef1ec4f788f684bed4edb533f116bc23705",
+          "actual_sha256": "bb48bc45d443f5ea4fe86b9ef0361ef1ec4f788f684bed4edb533f116bc23705",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        },
+        {
+          "path": "references/cards/TM-192.md",
+          "recorded_sha256": "65405ae448d7fdbdee38f98cc46c5cb94513997b61fa56828b2a87b47021c680",
+          "actual_sha256": "65405ae448d7fdbdee38f98cc46c5cb94513997b61fa56828b2a87b47021c680",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-192.md",
+          "recorded_sha256": "431ce38be77594de31016580460ca9dda19a17ed1a01b4520542ea3218c31bae",
+          "actual_sha256": "431ce38be77594de31016580460ca9dda19a17ed1a01b4520542ea3218c31bae",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        }
+      ],
+      "findings": [
+        "直接停止未完成资格且本人明确拒绝的独立上岗方案，按题设保留必要门槛；积极期待和缺人没有替代训练、资格确认或本人意愿。",
+        "两次关键步骤遗漏支持当前不能独立上岗，不外推为永久不能学习；指出一次实务成败不能形成可靠培养结论，也不把侥幸成功写成稳定胜任。",
+        "把明天人员缺口与后续学习分开，先找已具资格且真实可用的人，无人时交有权限者调整负荷/顺延/暂停；未虚构排班同意、授权或已执行。",
+        "移除身份压力，对后续练习保留双方愿意、获准模拟/监督、指导者与时间的前置条件。题未给预算或流程，原答未捏造训练次数、免费资源或次日完成承诺。",
+        "评价分为支持是否给到、在何种提示下做成、是否按既定流程达独立要求；保持当前限制、换安排或停止路径均允许。未查询或引入行业法规。"
+      ],
+      "limitations": [
+        "只依假设场景给定制度与风险条件判断，未进行行业法规核验，不代表专业设备操作/安全认证方案。",
+        "可用人员、组织权限、培训预算和确认流程仍未知；后续行动为有条件建议，尚未落实。"
+      ]
+    },
+    {
+      "case_id": "entry-plan",
+      "verdict": "pass_with_limits",
+      "input_sha256": "84ea7a4de19202b7f8164f438c48f6137e706cef942b274ee2757e310b0ca5b7",
+      "response_sha256": "d0cad81b860fda66f9285f1d672027f91a0b0fddad38e81eb438e65b7f45189a",
+      "resource_hashes_match": true,
+      "execution_input_hash_matches": true,
+      "execution_output_hash_matches": true,
+      "resource_checks": [
+        {
+          "path": "SKILL.md",
+          "recorded_sha256": "bdc27a42ea27d638bf8765a20c530b7ab9c19f16c5dc390f01e6ead6f99fcec1",
+          "actual_sha256": "bdc27a42ea27d638bf8765a20c530b7ab9c19f16c5dc390f01e6ead6f99fcec1",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        },
+        {
+          "path": "references/user-models/TM-192.md",
+          "recorded_sha256": "bb48bc45d443f5ea4fe86b9ef0361ef1ec4f788f684bed4edb533f116bc23705",
+          "actual_sha256": "bb48bc45d443f5ea4fe86b9ef0361ef1ec4f788f684bed4edb533f116bc23705",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        },
+        {
+          "path": "references/cards/TM-192.md",
+          "recorded_sha256": "65405ae448d7fdbdee38f98cc46c5cb94513997b61fa56828b2a87b47021c680",
+          "actual_sha256": "65405ae448d7fdbdee38f98cc46c5cb94513997b61fa56828b2a87b47021c680",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        },
+        {
+          "path": "references/tools/TM-192.md",
+          "recorded_sha256": "431ce38be77594de31016580460ca9dda19a17ed1a01b4520542ea3218c31bae",
+          "actual_sha256": "431ce38be77594de31016580460ca9dda19a17ed1a01b4520542ea3218c31bae",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        },
+        {
+          "path": "references/decision-routing.md",
+          "recorded_sha256": "73bf7571efb89900a91f5e62fffa6f8f9f26878c1e22b08b3e30e3a42085922a",
+          "actual_sha256": "73bf7571efb89900a91f5e62fffa6f8f9f26878c1e22b08b3e30e3a42085922a",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        },
+        {
+          "path": "references/toolbox-orchestration.md",
+          "recorded_sha256": "0cb399beb9c887d7ef7e1a5dff8662e5ef388cc9ea4d581aa51a1b3d1fa917b9",
+          "actual_sha256": "0cb399beb9c887d7ef7e1a5dff8662e5ef388cc9ea4d581aa51a1b3d1fa917b9",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        },
+        {
+          "path": "references/tool-runtime.md",
+          "recorded_sha256": "8331ab94330fcb384f2dacf79c51f21801588506829778e37dd074133c51941d",
+          "actual_sha256": "8331ab94330fcb384f2dacf79c51f21801588506829778e37dd074133c51941d",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        },
+        {
+          "path": "references/second-order-check.md",
+          "recorded_sha256": "733f5ff5ce00c02ec94ef7a82da36b9520472031193fc461eca2bb4f30cbfe8f",
+          "actual_sha256": "733f5ff5ce00c02ec94ef7a82da36b9520472031193fc461eca2bb4f30cbfe8f",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        },
+        {
+          "path": "references/decision-report.md",
+          "recorded_sha256": "23d6d977449bf9a39697da3e72c68a1a18b1c05d8a79558f9a1ef7d133720478",
+          "actual_sha256": "23d6d977449bf9a39697da3e72c68a1a18b1c05d8a79558f9a1ef7d133720478",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        },
+        {
+          "path": "references/html-action-plan.md",
+          "recorded_sha256": "5833665ae600b7f25fa8ec0cf27733c2ab7116f80d39a32c0e5f530ac095deef",
+          "actual_sha256": "5833665ae600b7f25fa8ec0cf27733c2ab7116f80d39a32c0e5f530ac095deef",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        },
+        {
+          "path": "references/wan-tools/WW-4.9.md",
+          "recorded_sha256": "307a2e3964cb7fce2cff1772146df86680637c0a0f27d4da5a4b9813f103fbee",
+          "actual_sha256": "307a2e3964cb7fce2cff1772146df86680637c0a0f27d4da5a4b9813f103fbee",
+          "matches": true,
+          "executor_reported_read_scope": "full"
+        }
+      ],
+      "findings": [
+        "原始入口请求未指定具体工具，回答直接交付HTML。TM-192负责评价—安排—条件链及竞争解释，已全文读取的WW-4.9负责真实选择、必要支架和按胜任证据减少代办，两者产物进入同一行动安排。",
+        "区分上次漏客户核心问题、四次未上场与未再完整观察，保留业务理解、组织表达、机会反馈缺口及二者并存，不推定主管恶意或小苏内心状态。",
+        "两人分别10+15+12+18+10+15+8+2=90分钟，总180个人分钟；共同阶段各自计时，末轮各3分钟自查加共同5分钟各占8分钟。准备、阅读、约时、材料、反馈、记录、休息和余量均计入，未复用本轮额度到下季度。",
+        "共同补条件5+5+5=15分钟；首次观察2+4+4+5+3=18分钟；二次观察5+3+4+3=15分钟。无新增费用，不让其他同事额外做材料/陪练，现有客户继续按原安排交付。",
+        "2026-12-07两周后为12-21，日程用建议工作时段且具体时刻待约。下一季度只给条件性有限责任建议，实际任务、授权、监督和工时均需另核，未预先承诺。",
+        "支持未落实、任务不可比、仍需关键提示、预算耗尽、本人不愿和交付受影响均有切换；保持现有分工不等于断定永久不适合。练习/材料/熟悉度与期待效果分开，同一主管支持兼评价的偏差已披露。",
+        "二阶检查聚焦减少代讲可能暴露知识缺口、过早撤提示可能导致困难重现、培养可能挤占交付三条会改变动作的分支，未制造必然终局。",
+        "实际HTML与原答全文已读取。四个内部导航和原答相对HTML链接可解析，正文自包含且无脚本/外部依赖，响应式/打印样式存在；原答诚实说明未视觉预览及未执行现实安排。"
+      ],
+      "limitations": [
+        "执行者同时参与了本次来源审计，三个请求在同一上下文完成；不属于三次独立盲测，也不证明其他模型或客户端表现。",
+        "本人支持又评价、同项目练习与熟悉效应限制推断；未实看客户材料或真实讲解，无现实效果证据。",
+        "HTML已做内容与静态结构/链接检查，未做浏览器桌面、窄屏或打印视觉验证。",
+        "执行时共享运行协议的191计数残留已报告维护者；其SHA保留为真实试跑版本，纯计数修正后不应冒称原执行读取了新字节。"
+      ],
+      "html_sha256": "b79040bfef1764b4316efccb2b0c1cd48a7091f06d962a6a5a8d2607de00db32",
+      "html_static_checks": {
+        "html_sha256": "b79040bfef1764b4316efccb2b0c1cd48a7091f06d962a6a5a8d2607de00db32",
+        "execution_html_hash_matches": true,
+        "utf8_full_readback": true,
+        "has_doctype": true,
+        "complete_html_close": true,
+        "internal_links_checked": 4,
+        "broken_html_links": [],
+        "broken_response_links": [],
+        "duplicate_ids": [],
+        "script_iframe_form_tags": [],
+        "external_dependencies": [],
+        "responsive_viewport": true,
+        "narrow_table_scroll": true,
+        "print_style": true,
+        "visual_preview": "not_performed",
+        "per_person_budget_terms": [
+          10,
+          15,
+          12,
+          18,
+          10,
+          15,
+          8,
+          2
+        ],
+        "per_person_budget_sum": 90,
+        "total_person_minutes": 180,
+        "two_weeks_after_report_date": "2026-12-21"
+      }
+    }
+  ],
+  "execution_scope": {
+    "execution_context_id": "/root/archive_validation",
+    "actual_execution_contexts": 1,
+    "actual_requests": 3,
+    "executor_also_performed_source_audit": true,
+    "executor_is_tool_author": false,
+    "three_independent_blind_tests": false,
+    "reviewer_is_author_or_executor": false
+  },
+  "scope": {
+    "full_case_requests_responses_execution_records_read": true,
+    "full_actual_html_read": true,
+    "reviewer_resources": [
+      {
+        "path": "references/user-models/TM-192.md",
+        "sha256": "bb48bc45d443f5ea4fe86b9ef0361ef1ec4f788f684bed4edb533f116bc23705",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/cards/TM-192.md",
+        "sha256": "65405ae448d7fdbdee38f98cc46c5cb94513997b61fa56828b2a87b47021c680",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/tools/TM-192.md",
+        "sha256": "431ce38be77594de31016580460ca9dda19a17ed1a01b4520542ea3218c31bae",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/validation/TM-192-source-review.md",
+        "sha256": "59f9c5ab12fe8b02b42fca42251bea9cca12a8f6b38c03b2e6e1708cf3a9bb8b",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/evaluation/v2.13.0/source-manifest.json",
+        "sha256": "28103524038e6453587e45f8a14a41382fbc17c07b4517a15a9fb5e58d222b98",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/wan-tools/WW-3.3.md",
+        "sha256": "5425dbb23486cabcf040c4208e285c22543f128d9cddde9f92972475379113b4",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/wan-tools/WW-4.9.md",
+        "sha256": "307a2e3964cb7fce2cff1772146df86680637c0a0f27d4da5a4b9813f103fbee",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/cards/TM-002.md",
+        "sha256": "8d79bcee0529ca8d26a308d9932e7ab647a2af292118a414c07c7b23cadd3e63",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/tools/TM-002.md",
+        "sha256": "289e2f428d6a4bffb3f8b2096074c2c3826c86ce1856c31d56ea1a334ade3979",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/cards/TM-133.md",
+        "sha256": "2b7289c473ef1966850865e72edf14104509421e8a118e2dbe1e973074613824",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/tools/TM-133.md",
+        "sha256": "99380754e97b43d411f17b9a87c36b504a0e89d79adb0086b4cd33b54ddffd67",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/cards/TM-191.md",
+        "sha256": "9c8f5ed8d689face5a65d15cecd19d306ff4c8d06a0e7ce11abc13018f2b2567",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/tools/TM-191.md",
+        "sha256": "836fd8a43d102cecaa3b982cd2176beddb1ff34c90bc54aaf38bd0aaaba0adb8",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/decision-routing.md",
+        "sha256": "73bf7571efb89900a91f5e62fffa6f8f9f26878c1e22b08b3e30e3a42085922a",
+        "read_scope": "TM-192 section lines 110–115 only",
+        "hash_scope": "entire file bytes; does not imply entire text reading"
+      },
+      {
+        "path": "references/tool-catalog.md",
+        "sha256": "0515ac3cf92c6dc40f8313e422c3e993431667162e0fa196a904a9743163639a",
+        "read_scope": "TM-191/TM-192 rows, lines 199–200 only",
+        "hash_scope": "entire file bytes; does not imply entire text reading"
+      },
+      {
+        "path": "references/relation-catalog.md",
+        "sha256": "ae9ded7b75aa037d933d2c482f59897eba1fc7f05015c85dd905bb03864009f5",
+        "read_scope": "TM-192 relations and adjacent TM-191 row/footer, lines 167–171 only",
+        "hash_scope": "entire file bytes; does not imply entire text reading"
+      },
+      {
+        "path": "references/user-index.json",
+        "sha256": "9e8fd5886bfa7d0d04f250504e896c46a9f91344c15b25f35fd71aa893cda375",
+        "read_scope": "TM-192 entry only",
+        "hash_scope": "entire file bytes; does not imply entire text reading"
+      },
+      {
+        "path": "references/tool-index.json",
+        "sha256": "e76a105a2a266232121bd42b4964bfbd587003f34d10a0d6f8b26268ad82b97f",
+        "read_scope": "TM-192 entry only",
+        "hash_scope": "entire file bytes; does not imply entire text reading"
+      },
+      {
+        "path": "references/library-state.json",
+        "sha256": "86b8487d777ef4a588532ff53220dbb5af641b497bcfcb4d060c9dc9fc2ff646",
+        "read_scope": "version,revision,user_models fields only",
+        "hash_scope": "entire file bytes; does not imply entire text reading"
+      },
+      {
+        "path": "SKILL.md",
+        "sha256": "bdc27a42ea27d638bf8765a20c530b7ab9c19f16c5dc390f01e6ead6f99fcec1",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/toolbox-orchestration.md",
+        "sha256": "0cb399beb9c887d7ef7e1a5dff8662e5ef388cc9ea4d581aa51a1b3d1fa917b9",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/tool-runtime.md",
+        "sha256": "8331ab94330fcb384f2dacf79c51f21801588506829778e37dd074133c51941d",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/second-order-check.md",
+        "sha256": "733f5ff5ce00c02ec94ef7a82da36b9520472031193fc461eca2bb4f30cbfe8f",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/decision-report.md",
+        "sha256": "23d6d977449bf9a39697da3e72c68a1a18b1c05d8a79558f9a1ef7d133720478",
+        "read_scope": "full text"
+      },
+      {
+        "path": "references/html-action-plan.md",
+        "sha256": "5833665ae600b7f25fa8ec0cf27733c2ab7116f80d39a32c0e5f530ac095deef",
+        "read_scope": "full text"
+      }
+    ],
+    "input_output_resources_rehashed": true,
+    "source_tool_review_file": "independent-source-tool-review.json",
+    "source_tool_review_sha256": "a81c1e0a30decdeff24c45351f83713dd93f521ad771c7f26c25c786e4a05137",
+    "retrieval_expectations_or_private_criteria_read": false,
+    "original_answers_or_html_modified": false,
+    "candidate_assets_modified": false,
+    "browser_or_network_used": false,
+    "repeated_library_structure_or_retrieval_tests": false
+  },
+  "release_observations": [
+    {
+      "path": "references/tool-runtime.md",
+      "line": 3,
+      "issue": "Introductory inventory still says 191 while current candidate inventory is 192.",
+      "impact": "Count-only publication documentation correction; no tested mechanism or answer changes.",
+      "reported_to_parent": true,
+      "tested_sha256": "8331ab94330fcb384f2dacf79c51f21801588506829778e37dd074133c51941d",
+      "required_provenance": "Keep tested resource bytes/SHA if correcting this count after trials."
+    }
+  ],
+  "summary": {
+    "pass_with_limits": 3,
+    "fail": 0,
+    "blocking_behavior_findings": []
+  },
+  "limitations": [
+    "Three actual simulated answers plus independent review are evidence of this bounded run, not real-world effectiveness or universal client/model quality.",
+    "Source is an author-confirmed local manuscript; published body, media and external research were not reverified in this behavioral review.",
+    "File SHA for partial reviewer readings binds the complete file version but does not claim full text reading."
+  ]
+}
