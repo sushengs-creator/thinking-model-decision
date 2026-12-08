@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "2.13.0",
+  "version": "2.14.0",
   "scope": "192 TM runtime tools plus100 WW source entries; provenance, simulations and real outcomes are distinct.",
   "tools": [
     {
@@ -6776,6 +6776,55 @@
       "card_sha256": "65405ae448d7fdbdee38f98cc46c5cb94513997b61fa56828b2a87b47021c680",
       "runtime_path": "references/tools/TM-192.md",
       "runtime_sha256": "431ce38be77594de31016580460ca9dda19a17ed1a01b4520542ea3218c31bae"
+    },
+    {
+      "id": "TM-193",
+      "name": "SMART原则",
+      "task": "将模糊目标改写为有共同理解依据的完成状态、判断证据、现实条件、目的和期限，另落实责任行动，并分开交付、结果和学习的观察",
+      "roles": [
+        "澄清",
+        "证据",
+        "约束",
+        "参与者",
+        "执行",
+        "学习",
+        "复盘"
+      ],
+      "signals": [
+        "SMART原则",
+        "SMART目标",
+        "具体可衡量可达成相关有时限",
+        "说这周做好，大家却各忙各的",
+        "提高质量到底怎样才算完成",
+        "目标说清了但没人知道谁负责",
+        "为什么交稿日期和效果检查要分开",
+        "目标一定要写成数字吗",
+        "团队默契提升百分之三十怎么验收",
+        "陌生业务还没方法就让我承诺增长",
+        "涨粉不由我控制还要不要设目标",
+        "忙了一周验收标准却变了",
+        "原版A是负责人还是可达成",
+        "目标与行动计划",
+        "交付完成不等于效果出现"
+      ],
+      "output": "有依据的目标说明及建议/确认状态、责任与接受情况、可执行第一步、整项资源账、交付与结果观察时点，以及学习或修订触发",
+      "runtime_status": "sample_trials_reviewed",
+      "trial_records": [
+        "references/evaluation/v2.14.0/trials/tm193-appropriate/response.md",
+        "references/evaluation/v2.14.0/trials/tm193-misuse/response.md"
+      ],
+      "review_records": [
+        "references/evaluation/v2.14.0/independent-review.json"
+      ],
+      "source_review_records": [
+        "references/validation/TM-193-source-review.md"
+      ],
+      "source_path": "references/user-models/TM-193.md",
+      "source_sha256": "bb204697fe83aa463d5c275de1b165b909946c103f4b31c26730fe3f85ed2522",
+      "card_path": "references/cards/TM-193.md",
+      "card_sha256": "c847169dc8d86717cbe82d33986ea22acbb352c7d84d59faad05cc89795acbab",
+      "runtime_path": "references/tools/TM-193.md",
+      "runtime_sha256": "ddb33afb9c9256932f3bed257ea0c523cd21502f81c49154099163ee48902266"
     }
   ]
 }

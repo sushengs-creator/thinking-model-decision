@@ -1,0 +1,406 @@
+{
+  "version": "2.14.0",
+  "check_date": "2026-12-08",
+  "run_id": "20261208T012824696538Z",
+  "scope": "Current source/index integrity and lexical retrieval only; no suitability probability or real-world validation",
+  "checks": [
+    {
+      "exit_code": 0,
+      "name": "library_validate",
+      "output": {
+        "ok": true,
+        "partial_fixture_mode": false,
+        "version": "2.14.0",
+        "revision": 310,
+        "counts": {
+          "user_models": 193,
+          "wan_tools": 100,
+          "cards": 193,
+          "card_statuses": {
+            "source_reviewed": 147,
+            "sample_reviewed": 8,
+            "behavior_checked": 38
+          },
+          "content_statuses": {
+            "source_archived": 193,
+            "existing_skill_snapshot": 100
+          }
+        },
+        "needs_review": [],
+        "errors": [],
+        "warnings": [],
+        "provenance_note": "source_sha256 保存原来源指纹；未提供 source_path 的原始来源不在包内，不能重算验证。可携带正文、HTML、卡片及验证记录按各自哈希核验。"
+      }
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_validate",
+      "output": {
+        "ok": true,
+        "errors": [],
+        "scope": "Structural and fingerprint checks only; not behavioral proof"
+      }
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "说这周做好，大家却各忙各的",
+      "expected_candidate": "TM-193",
+      "returned_ids": [
+        "TM-193",
+        "TM-144",
+        "TM-153",
+        "TM-040",
+        "TM-028",
+        "TM-043",
+        "TM-109",
+        "TM-113"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "提高质量到底怎样才算完成",
+      "expected_candidate": "TM-193",
+      "returned_ids": [
+        "TM-193",
+        "TM-090",
+        "TM-166",
+        "TM-025",
+        "TM-028",
+        "TM-030",
+        "TM-044",
+        "TM-045"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "目标说清了但没人知道谁负责",
+      "expected_candidate": "TM-193",
+      "returned_ids": [
+        "TM-193",
+        "TM-154",
+        "TM-111",
+        "TM-171",
+        "TM-042",
+        "TM-138",
+        "TM-033",
+        "WW-9.2"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "为什么交稿日期和效果检查要分开",
+      "expected_candidate": "TM-193",
+      "returned_ids": [
+        "TM-193",
+        "TM-171",
+        "TM-151",
+        "TM-144",
+        "TM-145",
+        "TM-155",
+        "TM-158",
+        "TM-187"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "目标一定要写成数字吗",
+      "expected_candidate": "TM-193",
+      "returned_ids": [
+        "TM-193",
+        "TM-154",
+        "TM-171",
+        "WW-9.2",
+        "TM-012",
+        "TM-013",
+        "TM-018",
+        "TM-028"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "团队默契提升百分之三十怎么验收",
+      "expected_candidate": "TM-193",
+      "returned_ids": [
+        "TM-193",
+        "TM-139",
+        "TM-173",
+        "TM-150",
+        "TM-017",
+        "TM-028",
+        "TM-045",
+        "TM-051"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "陌生业务还没方法就让我承诺增长",
+      "expected_candidate": "TM-193",
+      "returned_ids": [
+        "TM-193",
+        "TM-171",
+        "TM-018",
+        "TM-021",
+        "TM-025",
+        "TM-031",
+        "TM-034",
+        "TM-039"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "涨粉不由我控制还要不要设目标",
+      "expected_candidate": "TM-193",
+      "returned_ids": [
+        "TM-193",
+        "TM-141",
+        "TM-154",
+        "TM-171",
+        "TM-158",
+        "TM-174",
+        "WW-9.2",
+        "TM-012"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "目标清楚却不知道先动哪一步",
+      "expected_candidate": "TM-154",
+      "returned_ids": [
+        "TM-154",
+        "TM-171",
+        "TM-138",
+        "TM-134",
+        "TM-150",
+        "TM-191",
+        "TM-156",
+        "TM-188"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "指标好看实际没变好",
+      "expected_candidate": "TM-074",
+      "returned_ids": [
+        "TM-074",
+        "TM-056",
+        "TM-089",
+        "TM-090",
+        "TM-100",
+        "TM-101",
+        "TM-146",
+        "TM-163"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "说这周做好，大家却各忙各的",
+      "expected_candidate": "TM-193",
+      "returned_ids": [
+        "TM-193",
+        "TM-033",
+        "TM-027",
+        "TM-029",
+        "TM-035",
+        "TM-040",
+        "TM-092",
+        "TM-093"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "提高质量到底怎样才算完成",
+      "expected_candidate": "TM-193",
+      "returned_ids": [
+        "TM-193",
+        "TM-108",
+        "TM-090",
+        "TM-017",
+        "TM-060",
+        "TM-125",
+        "TM-156",
+        "TM-172"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "目标说清了但没人知道谁负责",
+      "expected_candidate": "TM-193",
+      "returned_ids": [
+        "TM-193",
+        "TM-042",
+        "TM-147",
+        "TM-154",
+        "TM-029",
+        "TM-103",
+        "TM-129",
+        "TM-160"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "为什么交稿日期和效果检查要分开",
+      "expected_candidate": "TM-193",
+      "returned_ids": [
+        "TM-193",
+        "TM-171",
+        "TM-130",
+        "TM-162",
+        "TM-151",
+        "TM-158",
+        "TM-170",
+        "TM-187"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "目标一定要写成数字吗",
+      "expected_candidate": "TM-193",
+      "returned_ids": [
+        "TM-193",
+        "TM-074",
+        "WW-9.2",
+        "TM-052",
+        "TM-147",
+        "TM-154",
+        "TM-005",
+        "TM-073"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "团队默契提升百分之三十怎么验收",
+      "expected_candidate": "TM-193",
+      "returned_ids": [
+        "TM-193",
+        "TM-100",
+        "TM-097",
+        "TM-139",
+        "TM-168",
+        "TM-036",
+        "TM-045",
+        "TM-050"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "陌生业务还没方法就让我承诺增长",
+      "expected_candidate": "TM-193",
+      "returned_ids": [
+        "TM-193",
+        "TM-163",
+        "TM-171",
+        "TM-073",
+        "TM-088",
+        "TM-186",
+        "TM-049",
+        "TM-079"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "涨粉不由我控制还要不要设目标",
+      "expected_candidate": "TM-193",
+      "returned_ids": [
+        "TM-193",
+        "TM-141",
+        "TM-124",
+        "TM-186",
+        "TM-114",
+        "WW-9.2",
+        "TM-074",
+        "TM-147"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "目标清楚却不知道先动哪一步",
+      "expected_candidate": "TM-154",
+      "returned_ids": [
+        "TM-154",
+        "TM-125",
+        "TM-147",
+        "TM-171",
+        "TM-111",
+        "TM-193",
+        "TM-178",
+        "TM-026"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "指标好看实际没变好",
+      "expected_candidate": "TM-074",
+      "returned_ids": [
+        "TM-074",
+        "TM-071",
+        "TM-130",
+        "TM-140",
+        "TM-174",
+        "TM-055",
+        "TM-104",
+        "TM-121"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    }
+  ],
+  "ok": true
+}

@@ -1,0 +1,304 @@
+{
+  "model_id": "TM-193",
+  "reviewer_context_id": "/root/baseline_1208",
+  "author_context_id": "/root/author_164_172",
+  "reviewer_is_source_tool_author": false,
+  "reviewed_at": "2026-12-08T09:20:17.360102+08:00",
+  "candidate_version": "2.14.0",
+  "candidate_revision": 309,
+  "verdict": "pass_with_limits",
+  "blocking_findings": [],
+  "source_hash_bindings_match": {
+    "archived_source_equals_candidate": true,
+    "user_index_source": true,
+    "user_index_content": true,
+    "card_source": true,
+    "user_index_card": true,
+    "runtime_source": true,
+    "runtime_card": true,
+    "runtime_file": true,
+    "source_manifest": true,
+    "source_fingerprints": true
+  },
+  "independent_fingerprint_recalculation": {
+    "computed": {
+      "normalized_markdown": {
+        "fnv1a32_utf16_code_units_hex": "accda918",
+        "normalized_unicode_codepoints": 6114,
+        "normalized_utf16_code_units": 6115,
+        "normalized_utf8_sha256": "3150f82fbd4e3f4e6c3c6daef33a243e22d462685fa86cde4485e758b16d2d67"
+      },
+      "derived_plain_text": {
+        "fnv1a32_utf16_code_units_hex": "3d6ff7f9",
+        "normalized_unicode_codepoints": 6030,
+        "normalized_utf16_code_units": 6031,
+        "normalized_utf8_sha256": "0cb977329e17f5635eaaf285180d3ad1823dc250c46a9ae8bbfd4e394e17e91b"
+      }
+    },
+    "matches_manifest": {
+      "normalized_markdown": true,
+      "derived_plain_text": true
+    },
+    "published_body_compared": false
+  },
+  "findings": [
+    {
+      "area": "source fidelity",
+      "result": "pass",
+      "evidence": [
+        "references/user-models/TM-193.md",
+        "references/cards/TM-193.md",
+        "references/tools/TM-193.md"
+      ],
+      "observation": "完整稿的五项、默认理解差异、目标与行动计划关系及学习目标分支均有保留。常见版Achievable/Relevant/Time-bound与早期Assignable/Realistic/Time-related分开，未拼成唯一原版。"
+    },
+    {
+      "area": "observable operational transformation",
+      "result": "pass",
+      "evidence": [
+        "references/cards/TM-193.md",
+        "references/tools/TM-193.md"
+      ],
+      "observation": "材料经完成状态、证据含义、条件、目的与各时点核查，形成有确认状态的目标、责任与第一步，并按结果可控程度与方法成熟度分流。并非只介绍术语或强制五问/评分。"
+    },
+    {
+      "area": "boundaries and safeguards",
+      "result": "pass",
+      "evidence": [
+        "references/tools/TM-193.md"
+      ],
+      "observation": "投入、产出、理解、结果和学习证据分层；定性可衡量与无基线不造精确值明确。不会从复述推出接受责任、不保证他人反应；保留授权、全人时预算、固定责任与停止条件。"
+    },
+    {
+      "area": "research and source limits",
+      "result": "pass_with_limits",
+      "evidence": [
+        "references/validation/TM-193-source-review.md",
+        "references/evaluation/v2.14.0/source-manifest.json",
+        "README.md"
+      ],
+      "observation": "公开说明一致标为作者确认稿，未比对发表正文、未独立核查研究或媒体。运材研究中目标/表扬/不惩罚未隔离，未当作SMART配方因果检验；案例数字未通用化。本人未独立阅读私人确认链，仅核对已归档完整稿和公开来源审计的绑定。"
+    },
+    {
+      "area": "related mechanisms",
+      "result": "pass",
+      "evidence": [
+        "references/cards/TM-071.md",
+        "references/tools/TM-071.md",
+        "references/cards/TM-074.md",
+        "references/tools/TM-074.md",
+        "references/cards/TM-147.md",
+        "references/tools/TM-147.md",
+        "references/cards/TM-154.md",
+        "references/tools/TM-154.md",
+        "references/wan-tools/WW-7.5.md",
+        "references/wan-tools/WW-7.6.md",
+        "references/relation-catalog.md",
+        "references/model-relations.md"
+      ],
+      "observation": "完整核读四个TM的卡片/运行和两条WW全文，区分价值目的、测量解释、指标强优化、执行前提与真实授权，按缺口交接而不固定串联、不双计证据。未重读这些近邻全部原文或WW原课程。"
+    },
+    {
+      "area": "reader entry and routes",
+      "result": "pass",
+      "evidence": [
+        "README.md",
+        "SKILL.md",
+        "references/questioning-toolkit.md",
+        "references/decision-routing.md",
+        "references/tool-catalog.md",
+        "references/user-catalog.md"
+      ],
+      "observation": "README给跨品牌安装/加载、读回验证、对话示例、阶段方案与HTML路径；新增193自然困惑与首个问题可见。共享入口保留每轮一个问题、充分材料直接分析与授权边界。193的目标清晰度路线不把已有明确目标重复格式化。"
+    },
+    {
+      "area": "registration and validation state",
+      "result": "pass_for_current_scope",
+      "evidence": [
+        "references/user-index.json",
+        "references/tool-index.json",
+        "references/library-state.json"
+      ],
+      "observation": "source/card/runtime当前字节与两索引绑定一致，193模型与WW100计数一致；source_reviewed/source_checked保留，trial/review记录当前空，release pending且valid_for_current_revision=false，没有提前冒称行为或发布完成。"
+    }
+  ],
+  "resources": [
+    {
+      "path": "SKILL.md",
+      "sha256": "6b7537e575e5a0cf9e81d77aa5c54726bd385315a786db4cfe8b637ff349eea4",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/user-models/TM-193.md",
+      "sha256": "bb204697fe83aa463d5c275de1b165b909946c103f4b31c26730fe3f85ed2522",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/cards/TM-193.md",
+      "sha256": "c847169dc8d86717cbe82d33986ea22acbb352c7d84d59faad05cc89795acbab",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/tools/TM-193.md",
+      "sha256": "ddb33afb9c9256932f3bed257ea0c523cd21502f81c49154099163ee48902266",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/validation/TM-193-source-review.md",
+      "sha256": "73f813fd021e0ae36b20b4b72c6d8a1d6d737dd7b2b3122771ad08602b6b8872",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/maintenance.md",
+      "sha256": "c1f55fc58a6389994e8338aaebac644d6f99a39d7c3769499bd885c9d57df72f",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/published-source-reading.md",
+      "sha256": "0cb2085768dee22640105ad437e3a22f5dfeaba0f9dec2095095f5b1ef9c5ae1",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/questioning-toolkit.md",
+      "sha256": "b874361ab20096654a772518d75f7f2ee30679e6b14c048e275eb6f0b0ef854c",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/tool-runtime.md",
+      "sha256": "455d936ca18100fb72069b6157720306f388907533a37a6b1e3cdf9183013262",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/cards/TM-071.md",
+      "sha256": "be792a6d08cc185818b3942a28788eca5f0655008876bc6fc34d431a35bea13d",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/tools/TM-071.md",
+      "sha256": "59f354cb66a59d1428e1053d7dc211984c6479d2be3006e17dbe0be802adb70f",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/cards/TM-074.md",
+      "sha256": "02fa92aa536a6c08bcac0743077f52d7d0b0044a08a5d7dba75245ef2bfbd8e3",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/tools/TM-074.md",
+      "sha256": "c52ad967983daa7f830de6b43fa0c9f658df1e78d9726ec575a8edad3518f68c",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/cards/TM-147.md",
+      "sha256": "51afcccfb2190928b404dc569b89851ccef8895f84c3cd524be122f19ac5ede7",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/tools/TM-147.md",
+      "sha256": "750c2a2085d2b10dca6aeff03b25bcef52f3c1d241d94816c655dff0f249f3cf",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/cards/TM-154.md",
+      "sha256": "da58d15664f3e7538a99cb10ce04a02205ca708a30e90e8531f1cec317bc944c",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/tools/TM-154.md",
+      "sha256": "d4e9602e3094b618cfb7a1511ed2341ce80422c8b2ff951559fcfabe3aefce4a",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/wan-tools/WW-7.5.md",
+      "sha256": "a19105fcba396d77a3abc4d96836d11d9b4ff7ad7655c986042d157ff6ad6a9b",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/wan-tools/WW-7.6.md",
+      "sha256": "60ecb16a3d3b83d7a21071f30d4613158e1e062e31a4906971092f7e2fd76424",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/evaluation/v2.14.0/source-manifest.json",
+      "sha256": "fadf5fa9553c546d4782568d9ea13286b76ac3ff9605bcb9f225c5a48d2d3ca2",
+      "read_scope": "full text"
+    },
+    {
+      "path": "references/decision-routing.md",
+      "sha256": "a6f662d8895e760fc91ada99f337546058bab6a4f48cea164c02179d0f738570",
+      "read_scope": "TM-193 section and adjacent TM-191/192 routes; goal/measurement related rows"
+    },
+    {
+      "path": "references/model-relations.md",
+      "sha256": "724fe56e9d81b894ec7ce3a5f0c0ac90377cf4ebac28f0d92293aab271d9b028",
+      "read_scope": "tail sections TM164–193 and pointer to full relation catalog"
+    },
+    {
+      "path": "references/relation-catalog.md",
+      "sha256": "75ada6505232cabc79ed3e72df6b8f2d215802881251612c570d02f231a1aec0",
+      "read_scope": "TM-193 two relations"
+    },
+    {
+      "path": "references/tool-catalog.md",
+      "sha256": "aba3af5fed08d10e4587034929336107445a934997fe92315181467e03c61ccc",
+      "read_scope": "TM-193 row and relevant goal/measurement rows"
+    },
+    {
+      "path": "references/user-catalog.md",
+      "sha256": "bd01487e20c1a76ed0f326c70cd8df30c2175f4eb0b75a43fd0071b7e1d6dc2a",
+      "read_scope": "TM-193 row"
+    },
+    {
+      "path": "references/user-index.json",
+      "sha256": "3d2b88353bbf1e75bf1c12f98602df39e4e33f592d16a2422c211112ed3318fc",
+      "read_scope": "complete TM-193 object only"
+    },
+    {
+      "path": "references/tool-index.json",
+      "sha256": "6edb7024d1398180a3872aa337c5643939b6f359bfa10db275ee877761f4b2ea",
+      "read_scope": "header and complete TM-193 object only"
+    },
+    {
+      "path": "references/library-state.json",
+      "sha256": "d5b41e2042f6b995066e10770854c62a17019ec3e34d99a760d128e74c7870b1",
+      "read_scope": "version, revision, counts, migration and pending release fields"
+    },
+    {
+      "path": "README.md",
+      "path_base": "repository",
+      "sha256": "5005b3a119539943556ae9a8c4d5c73ab17ca6cd5e2a98c3d1a0d43c1e50be39",
+      "read_scope": "full text"
+    },
+    {
+      "path": "drafts/TM-193/routing.json",
+      "path_base": "maintenance",
+      "sha256": "a5be68d34c657ea7cd6c4def80b871459a019676d34a9f29d9e2c24a5f9da81d",
+      "read_scope": "full text"
+    },
+    {
+      "path": "drafts/TM-193/runtime-metadata.json",
+      "path_base": "maintenance",
+      "sha256": "009d1651706da2dd9c978ae852fb0df70ccfc381f1a0d2dd988eff345d3becdf",
+      "read_scope": "full text"
+    }
+  ],
+  "limitations": [
+    "这是来源/工具及指定入口说明的独立人工审阅；没有执行或评审本轮行为试跑。",
+    "未读取retrieval-cases预期，不把检索结构检查当成真实行为执行。",
+    "作者确认稿与微信发表页正文尚未比对；未检查图片或独立重审文中研究。",
+    "本报告不判定最终ZIP、GitHub或正式三副本同步，发布者仍须逐项验证。",
+    "README引用的v2.14质量文档与独立ZIP在本审阅时属于待发布产物；发布前须实际生成并核对链接，不能据本报告视为已发布。"
+  ],
+  "scope": {
+    "candidate_modified": false,
+    "formal_targets_modified": false,
+    "network_or_browser_used": false,
+    "behavior_trials_reviewed": false,
+    "private_confirmation_content_read": false,
+    "version_counts_checked": {
+      "tm": 193,
+      "ww": 100,
+      "runtime": 193
+    }
+  }
+}

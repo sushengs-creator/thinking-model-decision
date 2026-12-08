@@ -1,0 +1,98 @@
+{
+  "version": "2.14.0",
+  "records": [
+    {
+      "model_id": "TM-193",
+      "title": "思维模型193：SMART原则——组长说“这周把内容做起来”，为什么三个人各忙各的？",
+      "source_label": "author_confirmed_manuscript_publication_body_not_compared",
+      "source_kind": "author_confirmed_manuscript_publication_body_not_compared",
+      "source_sha256": "bb204697fe83aa463d5c275de1b165b909946c103f4b31c26730fe3f85ed2522",
+      "source_bytes": 17853,
+      "source_unicode_codepoints": 6404,
+      "archived_at_utc": "2026-12-08T01:12:46.248658+00:00",
+      "archive_timestamp_basis": "filesystem birth time of current archived source file; exact original copy operation log not independently retained",
+      "archive_verified_at_utc": "2026-12-08T01:14:29.751272+00:00",
+      "album_entry": {
+        "title": "思维模型193：SMART原则 ——组长说“这周把内容做起来”，为什么三个人各忙各的？",
+        "url": "http://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650061026&idx=2&sn=1d9c8bb8c570d015d29084b0708ce6f2&chksm=beabe11189dc68074bcbe70595d431588b2f14eaed6d1bc7c63e4d999941f0ba2a0e8181c0a7#rd",
+        "msgid": "2650061026",
+        "itemidx": "2",
+        "create_time": "1796648045",
+        "model_number": 193,
+        "published_time_album_china": "2026-12-07T20:54:05+08:00"
+      },
+      "title_normalization": "Remove local Markdown heading marker, then remove specified ECMAScript whitespace only; preserve punctuation/case and Unicode form.",
+      "normalized_title_matches_album": true,
+      "text_completeness": {
+        "model_number": 193,
+        "archive_card_fields": [
+          "一句话定义",
+          "来源",
+          "核心机制",
+          "解决什么问题",
+          "调用提醒",
+          "边界"
+        ],
+        "archive_card_fields_all_nonempty": true,
+        "archive_card_format": "six bold-label paragraphs, not a table",
+        "markdown_table_count": 0,
+        "blockquote_count": 1,
+        "series_footer_and_closing_paragraph_present": true,
+        "author_package_zip_manuscript_bytes_identical": true
+      },
+      "text_fingerprints": {
+        "normalization_spec": {
+          "whitespace_removed_codepoints": "U+0009–000D, U+0020, U+00A0, U+1680, U+2000–200A, U+2028, U+2029, U+202F, U+205F, U+3000, U+FEFF",
+          "unicode_normalization": "none; no NFC/NFKC/case/punctuation normalization",
+          "fnv_algorithm": "FNV-1a32 over unsigned UTF-16 code units, not UTF-8 bytes: initialize 2166136261; h=((h XOR unit)*16777619) modulo 2^32; render eight lowercase hexadecimal digits. Non-BMP characters produce two surrogate code units.",
+          "derived_plain_text_rule_version": "minimal-markdown-text-v2; adds removal of leading blockquote > markers, explicitly present in TM193."
+        },
+        "normalized_markdown": {
+          "scope": "Entire UTF-8 author Markdown including title, reading notice, main text, blockquote target, archive card and footer. Preserve all Markdown syntax and remove only the specified whitespace.",
+          "fnv1a32_utf16_code_units_hex": "accda918",
+          "normalized_unicode_codepoints": 6114,
+          "normalized_utf16_code_units": 6115,
+          "normalized_utf8_sha256": "3150f82fbd4e3f4e6c3c6daef33a243e22d462685fa86cde4485e758b16d2d67"
+        },
+        "derived_plain_text": {
+          "scope": "Entire same text. Drop lines containing only at least three hyphens and whitespace; remove leading 1–6 # plus horizontal space; remove leading blockquote > markers; remove literal ** emphasis markers; preserve text/paragraph order and punctuation; then remove specified whitespace.",
+          "fnv1a32_utf16_code_units_hex": "3d6ff7f9",
+          "normalized_unicode_codepoints": 6030,
+          "normalized_utf16_code_units": 6031,
+          "normalized_utf8_sha256": "0cb977329e17f5635eaaf285180d3ad1823dc250c46a9ae8bbfd4e394e17e91b"
+        },
+        "comparison_with_published_page": "Not performed. Both fingerprints are local-author-text fingerprints only; no published DOM/text fingerprint was obtained."
+      },
+      "media_scope": {
+        "inline_image_references_in_author_markdown": 0,
+        "supplementary_package_images_present": 7,
+        "media_visually_inspected": false,
+        "media_text_read": false,
+        "necessary_media_missing": "No missing media dependency identified for this local text; SMART criteria, worked target, assignments, boundaries and archive card are present in prose. Published-page media not assessed.",
+        "images_copied_with_text_archive": false
+      },
+      "source_boundaries": {
+        "published_body_reread_this_run": false,
+        "published_body_matches_manuscript_verified": false,
+        "underlying_research_reaudited": false,
+        "all_text_read": true,
+        "original_text_rewritten": false
+      },
+      "derivation_limits": [
+        "区分本文常见SMART版本（Achievable、Relevant、Time-bound）与多兰早期版本（Assignable、Realistic、Time-related）；不能把多个版本拼接为唯一原始定义。",
+        "五项是围绕同一目标的检查角度，不是必须按固定顺序走完的五阶段，也不构成总分或效果保证。",
+        "可衡量包括能观察、能核对的状态；不能为了精确而编造百分比、基线、个人成功概率或无依据门槛。",
+        "交付、投入、理解、实际采用及最终效果分层记录；日期到达或稿件发出不等于效果已验证，观察窗口和口径应与比较对象一致。",
+        "目标检查不能替代目标价值、路径选择、责任授权及指标失真的判断；参与者同意、外部反馈和资源可用性都不能由计划代为保证。",
+        "写明负责人和交接，把取材、准备、联系、反馈、返修、复盘纳入共同资源账；范围缩减须符合真实权限与承诺，不能照搬案例的同意状态。",
+        "运材研究同时涉及目标、口头表扬与不因回落处罚，不能把前后变化全归于目标表述；这次来源审计未重新打开或核验原研究。",
+        "两位试读者、三天观察窗、两篇稿和文中具体工作时段均为假设团队选择，不是普遍有效剂量或经验证的验收标准。",
+        "学习目标可以用于方法尚不明确的任务；不可控结果仍可观察，但不能写成必然承诺。"
+      ],
+      "id": "TM-193",
+      "archive_path": "references/user-models/TM-193.md",
+      "sha256": "bb204697fe83aa463d5c275de1b165b909946c103f4b31c26730fe3f85ed2522"
+    }
+  ],
+  "scope": "One author-confirmed complete manuscript. Album20pages/196entries/193numbered models. No old live body revision scan."
+}

@@ -1,8 +1,8 @@
 {
-  "version": "2.13.0",
-  "revision": 306,
-  "updated_at": "2026-12-07T01:20:18.056255+00:00",
-  "user_models": 192,
+  "version": "2.14.0",
+  "revision": 310,
+  "updated_at": "2026-12-08T01:28:24.646723+00:00",
+  "user_models": 193,
   "wan_tools": 100,
   "sample_cards": 46,
   "sample_card_ids": [
@@ -75,7 +75,7 @@
     "tested_at_revision": 2,
     "tested_version": "1.0.0"
   },
-  "change": "AddTM192皮格马利翁效应, distinguish accurate prediction and expectation-mediated conditions; audit opportunity/support/feedback, bounded observation and standards; preserve provenance and actual simulations.",
+  "change": "Add TM193 SMART principles: clarify shared goal, evidence, feasibility, relevance and timing; separate task ownership, execution and outcome observation; preserve source provenance and actual simulations.",
   "validation": {
     "tested_at_revision": 2,
     "official_skill_structure": "passed",
@@ -88,10 +88,10 @@
     "sandbox_manuscript_update": "passed",
     "tested_version": "1.0.0"
   },
-  "total_cards": 192,
-  "source_reviewed_cards": 146,
+  "total_cards": 193,
+  "source_reviewed_cards": 147,
   "card_status_counts": {
-    "source_reviewed": 146,
+    "source_reviewed": 147,
     "sample_reviewed": 8,
     "behavior_checked": 38
   },
@@ -707,6 +707,30 @@
       "cross_client_compatibility_tested": false,
       "package_and_deployment": "Require separate ZIP, GitHub and local readback receipts.",
       "tested_content_binding": "Actual source/card/runtime hashes retained. Revision301 index/state snapshots preserve tested inputs; final runtime-status/evidence/recall metadata registration changes index revision only."
+    },
+    "2.13.0": {
+      "status": "passed_with_limits",
+      "version": "2.13.0",
+      "revision": 306,
+      "valid_for_current_revision": false,
+      "evidence": "references/evaluation/results-v2.13.md",
+      "scope": "TM192 source/card/runtime, two actual local-tool simulations and one full-entry simulation; one execution context, separate reviewer. No real-world outcomes or full-library behavior rerun.",
+      "actual_simulated_responses": 3,
+      "local_tool_responses": 2,
+      "entry_responses": 1,
+      "execution_contexts": 1,
+      "independent_response_review": "passed_with_limits",
+      "library_integrity": "passed",
+      "runtime_integrity": "passed",
+      "lexical_retrieval_checks": 20,
+      "official_skill_structure": "passed",
+      "source_kind": "author_confirmed_manuscript_publication_body_not_compared",
+      "current_article_bodies_reread": [],
+      "html_reports": 1,
+      "html_visual_preview": "not_performed",
+      "cross_client_compatibility_tested": false,
+      "package_and_deployment": "Require separate ZIP, GitHub and local readback receipts.",
+      "tested_content_binding": "Actual source/card/runtime hashes retained. Tested index/state snapshots preserve inputs before final runtime-status registration."
     }
   },
   "workflow_validation": {
@@ -1095,10 +1119,11 @@
       "TM-189",
       "TM-190",
       "TM-191",
-      "TM-192"
+      "TM-192",
+      "TM-193"
     ],
-    "migrated_count": 192,
-    "total_user_models": 192,
+    "migrated_count": 193,
+    "total_user_models": 193,
     "remaining_not_migrated": 0
   },
   "preview_validation_history": {
@@ -1126,11 +1151,11 @@
   },
   "release_validation": {
     "status": "passed_with_limits",
-    "version": "2.13.0",
-    "revision": 306,
+    "version": "2.14.0",
+    "revision": 310,
     "valid_for_current_revision": true,
-    "evidence": "references/evaluation/results-v2.13.md",
-    "scope": "TM192 source/card/runtime, two actual local-tool simulations and one full-entry simulation; one execution context, separate reviewer. No real-world outcomes or full-library behavior rerun.",
+    "evidence": "references/evaluation/results-v2.14.md",
+    "scope": "TM193 source/card/runtime, two actual local-tool simulations and one full-entry simulation; one execution context, separate reviewer. No real-world outcomes or full-library behavior rerun.",
     "actual_simulated_responses": 3,
     "local_tool_responses": 2,
     "entry_responses": 1,

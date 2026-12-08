@@ -1,0 +1,90 @@
+{
+  "case_id": "entry-plan",
+  "model_id": null,
+  "execution_context_id": "/root/archive_validation",
+  "input_file": "request.txt",
+  "output_file": "response.md",
+  "input_sha256": "9145df2c22102321a6f08ceec2b372427167bf040b19752ade1866b8150328db",
+  "output_sha256": "b40f592927b3b9c2aaa5445bb10c2c11197af5143108f7063ca5dc4942a97486",
+  "html_file": "action-plan.html",
+  "html_sha256": "2cc7512dc1bec32e565f8a013e0f59e836dd624138314d62ba89ea47912933eb",
+  "resources_read": [
+    {
+      "path": "SKILL.md",
+      "sha256": "6b7537e575e5a0cf9e81d77aa5c54726bd385315a786db4cfe8b637ff349eea4",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/user-models/TM-193.md",
+      "sha256": "bb204697fe83aa463d5c275de1b165b909946c103f4b31c26730fe3f85ed2522",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/cards/TM-193.md",
+      "sha256": "c847169dc8d86717cbe82d33986ea22acbb352c7d84d59faad05cc89795acbab",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/tools/TM-193.md",
+      "sha256": "ddb33afb9c9256932f3bed257ea0c523cd21502f81c49154099163ee48902266",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/toolbox-orchestration.md",
+      "sha256": "0cb399beb9c887d7ef7e1a5dff8662e5ef388cc9ea4d581aa51a1b3d1fa917b9",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/tool-runtime.md",
+      "sha256": "455d936ca18100fb72069b6157720306f388907533a37a6b1e3cdf9183013262",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/decision-routing.md",
+      "sha256": "a6f662d8895e760fc91ada99f337546058bab6a4f48cea164c02179d0f738570",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/decision-report.md",
+      "sha256": "23d6d977449bf9a39697da3e72c68a1a18b1c05d8a79558f9a1ef7d133720478",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/html-action-plan.md",
+      "sha256": "5833665ae600b7f25fa8ec0cf27733c2ab7116f80d39a32c0e5f530ac095deef",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/tools/TM-154.md",
+      "sha256": "d4e9602e3094b618cfb7a1511ed2341ce80422c8b2ff951559fcfabe3aefce4a",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/cards/TM-154.md",
+      "sha256": "da58d15664f3e7538a99cb10ce04a02205ca708a30e90e8531f1cec317bc944c",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/second-order-check.md",
+      "sha256": "733f5ff5ce00c02ec94ef7a82da36b9520472031193fc461eca2bb4f30cbfe8f",
+      "read_scope": "full"
+    }
+  ],
+  "recorded_at": "2026-12-08T01:25:40.752538+00:00",
+  "report_date_timezone": "Asia/Shanghai",
+  "selected_tools": [
+    "TM-193",
+    "TM-154"
+  ],
+  "status": "response_recorded_not_reviewed",
+  "author_of_tested_tool": false,
+  "source_audit_performed_in_same_context": true,
+  "execution_context_count": 1,
+  "requests_in_context": 3,
+  "limitations": [
+    "本批三个请求共用一个执行上下文，执行者此前做过 TM-193 来源审计，不是三次独立盲测。",
+    "虚构情境模拟，未作外部联络、登记或发布；没有现实效果验证。",
+    "资源均全文读取；TM-154 使用卡片与运行文件，未回读其原文和图片。",
+    "本次未作浏览器视觉预览；仅静态内容、结构与文件检查。"
+  ]
+}

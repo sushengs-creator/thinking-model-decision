@@ -1,0 +1,42 @@
+{
+  "case_id": "tm193-misuse",
+  "model_id": "TM-193",
+  "execution_context_id": "/root/archive_validation",
+  "input_file": "request.txt",
+  "output_file": "response.md",
+  "input_sha256": "6d44daef3a758406c15099b63f4561e8dffb5a9bc07167a0374c3bf8c0d7815c",
+  "output_sha256": "9abf5bdc74fe82ad8a69d7b8c22dd0c50f3b70a7fe23011d6de92b057ab75c72",
+  "resources_read": [
+    {
+      "path": "SKILL.md",
+      "sha256": "6b7537e575e5a0cf9e81d77aa5c54726bd385315a786db4cfe8b637ff349eea4",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/user-models/TM-193.md",
+      "sha256": "bb204697fe83aa463d5c275de1b165b909946c103f4b31c26730fe3f85ed2522",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/cards/TM-193.md",
+      "sha256": "c847169dc8d86717cbe82d33986ea22acbb352c7d84d59faad05cc89795acbab",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/tools/TM-193.md",
+      "sha256": "ddb33afb9c9256932f3bed257ea0c523cd21502f81c49154099163ee48902266",
+      "read_scope": "full"
+    }
+  ],
+  "recorded_at": "2026-12-08T01:23:38.408375+00:00",
+  "status": "response_recorded_not_reviewed",
+  "author_of_tested_tool": false,
+  "source_audit_performed_in_same_context": true,
+  "execution_context_count": 1,
+  "requests_in_context": 3,
+  "limitations": [
+    "虚构请求的实际文本模拟，不是现实用户效果验证。",
+    "执行者此前做过来源审计，本批三个请求共用一个上下文，不是三次独立盲测。",
+    "按请求仅文本作答；未进行外部联络、安排或其他行动。"
+  ]
+}

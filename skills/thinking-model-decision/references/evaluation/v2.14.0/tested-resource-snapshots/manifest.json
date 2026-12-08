@@ -1,0 +1,20 @@
+[
+  {
+    "original_path": "references/library-state.json",
+    "snapshot_path": "tested-resource-snapshots/library-state.json",
+    "sha256": "d5b41e2042f6b995066e10770854c62a17019ec3e34d99a760d128e74c7870b1",
+    "reason": "Preserve resource bytes before final runtime review registration changes status/index metadata; raw Markdown snapshot uses .txt suffix."
+  },
+  {
+    "original_path": "references/tool-index.json",
+    "snapshot_path": "tested-resource-snapshots/tool-index.json",
+    "sha256": "6edb7024d1398180a3872aa337c5643939b6f359bfa10db275ee877761f4b2ea",
+    "reason": "Preserve resource bytes before final runtime review registration changes status/index metadata; raw Markdown snapshot uses .txt suffix."
+  },
+  {
+    "original_path": "references/tool-catalog.md",
+    "snapshot_path": "tested-resource-snapshots/tool-catalog.md.txt",
+    "sha256": "aba3af5fed08d10e4587034929336107445a934997fe92315181467e03c61ccc",
+    "reason": "Preserve resource bytes before final runtime review registration changes status/index metadata; raw Markdown snapshot uses .txt suffix."
+  }
+]
