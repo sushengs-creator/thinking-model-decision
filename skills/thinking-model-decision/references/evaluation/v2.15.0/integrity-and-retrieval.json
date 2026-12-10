@@ -1,0 +1,651 @@
+{
+  "version": "2.15.0",
+  "check_date": "2026-12-10",
+  "run_id": "20261210T020511903668Z",
+  "scope": "Current source/index integrity and lexical retrieval only; no suitability probability or real-world validation",
+  "checks": [
+    {
+      "exit_code": 0,
+      "name": "library_validate",
+      "output": {
+        "ok": true,
+        "partial_fixture_mode": false,
+        "version": "2.15.0",
+        "revision": 318,
+        "counts": {
+          "user_models": 195,
+          "wan_tools": 100,
+          "cards": 195,
+          "card_statuses": {
+            "source_reviewed": 149,
+            "sample_reviewed": 8,
+            "behavior_checked": 38
+          },
+          "content_statuses": {
+            "source_archived": 195,
+            "existing_skill_snapshot": 100
+          }
+        },
+        "needs_review": [],
+        "errors": [],
+        "warnings": [],
+        "provenance_note": "source_sha256 保存原来源指纹；未提供 source_path 的原始来源不在包内，不能重算验证。可携带正文、HTML、卡片及验证记录按各自哈希核验。"
+      }
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_validate",
+      "output": {
+        "ok": true,
+        "errors": [],
+        "scope": "Structural and fingerprint checks only; not behavioral proof"
+      }
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "同一材料反复交还要等签字",
+      "expected_candidate": "TM-194",
+      "returned_ids": [
+        "TM-194",
+        "TM-148",
+        "TM-190",
+        "TM-139",
+        "TM-152",
+        "TM-158",
+        "TM-174",
+        "TM-020"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "会议和汇报越加越多",
+      "expected_candidate": "TM-194",
+      "returned_ids": [
+        "TM-194",
+        "TM-191",
+        "TM-159",
+        "TM-053",
+        "TM-006",
+        "TM-086",
+        "TM-154",
+        "TM-011"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "任务改来改去不知道何时算完",
+      "expected_candidate": "TM-194",
+      "returned_ids": [
+        "TM-194",
+        "TM-154",
+        "TM-138",
+        "TM-188",
+        "TM-076",
+        "TM-088",
+        "TM-122",
+        "TM-124"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "多给几天就一定会拖满吗",
+      "expected_candidate": "TM-194",
+      "returned_ids": [
+        "TM-194",
+        "TM-144",
+        "TM-007",
+        "TM-084",
+        "TM-092",
+        "TM-100",
+        "TM-152",
+        "TM-185"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "知道手续用途就一定要保留吗",
+      "expected_candidate": "TM-194",
+      "returned_ids": [
+        "TM-194",
+        "TM-144",
+        "TM-063",
+        "TM-138",
+        "TM-154",
+        "TM-002",
+        "TM-007",
+        "TM-008"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "人多但订单没变就该裁员吗",
+      "expected_candidate": "TM-194",
+      "returned_ids": [
+        "TM-194",
+        "TM-166",
+        "TM-089",
+        "TM-012",
+        "TM-058",
+        "TM-064",
+        "TM-162",
+        "TM-171"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "把期限砍半能提高效率吗",
+      "expected_candidate": "TM-194",
+      "returned_ids": [
+        "TM-194",
+        "TM-046",
+        "TM-058",
+        "TM-061",
+        "TM-065",
+        "TM-094",
+        "TM-095",
+        "TM-135"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "明明说清楚了事情还是推不动",
+      "expected_candidate": "TM-195",
+      "returned_ids": [
+        "TM-195",
+        "TM-154",
+        "TM-156",
+        "TM-191",
+        "TM-158",
+        "TM-189",
+        "TM-107",
+        "TM-150"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "以为在求助对方只当我抱怨",
+      "expected_candidate": "TM-195",
+      "returned_ids": [
+        "TM-195",
+        "TM-180",
+        "TM-005",
+        "TM-010",
+        "TM-014",
+        "TM-025",
+        "TM-029",
+        "TM-030"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "怎样问到自己没察觉的表现",
+      "expected_candidate": "TM-195",
+      "returned_ids": [
+        "TM-195",
+        "TM-161",
+        "TM-170",
+        "TM-009",
+        "TM-016",
+        "TM-023",
+        "TM-025",
+        "TM-032"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "别人说我太强势却没有具体例子",
+      "expected_candidate": "TM-195",
+      "returned_ids": [
+        "TM-195",
+        "TM-161",
+        "TM-183",
+        "TM-190",
+        "TM-014",
+        "TM-018",
+        "TM-020",
+        "TM-021"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "对方没说的顾虑是我的盲区吗",
+      "expected_candidate": "TM-195",
+      "returned_ids": [
+        "TM-195",
+        "TM-180",
+        "TM-026",
+        "TM-027",
+        "TM-030",
+        "TM-033",
+        "TM-034",
+        "TM-037"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "不想讲私事就是不够开放吗",
+      "expected_candidate": "TM-195",
+      "returned_ids": [
+        "TM-195",
+        "TM-191",
+        "TM-190",
+        "TM-048",
+        "TM-153",
+        "TM-154",
+        "TM-007",
+        "TM-011"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "未知区一定都是潜力吗",
+      "expected_candidate": "TM-195",
+      "returned_ids": [
+        "TM-195",
+        "TM-042",
+        "TM-057",
+        "TM-062",
+        "TM-180",
+        "TM-014",
+        "TM-019",
+        "TM-038"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "听明白了还不同意怎么办",
+      "expected_candidate": "TM-195",
+      "returned_ids": [
+        "TM-195",
+        "TM-146",
+        "TM-173",
+        "TM-150",
+        "TM-011",
+        "TM-012",
+        "TM-016",
+        "TM-018"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "目标说清了但没人知道谁负责",
+      "expected_candidate": "TM-193",
+      "returned_ids": [
+        "TM-193",
+        "TM-154",
+        "TM-111",
+        "TM-171",
+        "TM-195",
+        "TM-042",
+        "TM-138",
+        "TM-033"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "反馈之后表现反而变差",
+      "expected_candidate": "TM-133",
+      "returned_ids": [
+        "TM-083",
+        "TM-133",
+        "TM-157",
+        "TM-167",
+        "TM-187",
+        "TM-188",
+        "TM-018",
+        "TM-019"
+      ],
+      "candidate_found": true,
+      "rank": 2
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "同一材料反复交还要等签字",
+      "expected_candidate": "TM-194",
+      "returned_ids": [
+        "TM-194",
+        "TM-190",
+        "TM-157",
+        "TM-006",
+        "TM-011",
+        "TM-035",
+        "TM-083",
+        "TM-084"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "会议和汇报越加越多",
+      "expected_candidate": "TM-194",
+      "returned_ids": [
+        "TM-194",
+        "TM-010",
+        "TM-086",
+        "TM-100",
+        "TM-158",
+        "TM-180",
+        "TM-191",
+        "TM-036"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "任务改来改去不知道何时算完",
+      "expected_candidate": "TM-194",
+      "returned_ids": [
+        "TM-194",
+        "TM-182",
+        "TM-026",
+        "TM-125",
+        "TM-188",
+        "TM-103",
+        "TM-111",
+        "TM-147"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "多给几天就一定会拖满吗",
+      "expected_candidate": "TM-194",
+      "returned_ids": [
+        "TM-194",
+        "TM-192",
+        "TM-052",
+        "TM-193",
+        "TM-195"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "知道手续用途就一定要保留吗",
+      "expected_candidate": "TM-194",
+      "returned_ids": [
+        "TM-194",
+        "TM-193",
+        "TM-192",
+        "TM-052",
+        "TM-063",
+        "TM-026",
+        "TM-029",
+        "TM-042"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "人多但订单没变就该裁员吗",
+      "expected_candidate": "TM-194",
+      "returned_ids": [
+        "TM-194",
+        "TM-089",
+        "TM-118",
+        "TM-157",
+        "TM-174"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "把期限砍半能提高效率吗",
+      "expected_candidate": "TM-194",
+      "returned_ids": [
+        "TM-194",
+        "TM-193",
+        "TM-056",
+        "TM-049",
+        "TM-157",
+        "TM-163",
+        "WW-4.2",
+        "WW-5.8"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "明明说清楚了事情还是推不动",
+      "expected_candidate": "TM-195",
+      "returned_ids": [
+        "TM-195",
+        "TM-154",
+        "TM-156",
+        "TM-158",
+        "TM-191",
+        "TM-193",
+        "TM-007",
+        "TM-012"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "以为在求助对方只当我抱怨",
+      "expected_candidate": "TM-195",
+      "returned_ids": [
+        "TM-195",
+        "TM-107",
+        "TM-143",
+        "TM-149",
+        "TM-150",
+        "TM-184",
+        "WW-7.10"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "怎样问到自己没察觉的表现",
+      "expected_candidate": "TM-195",
+      "returned_ids": [
+        "TM-195",
+        "TM-038",
+        "TM-060",
+        "TM-115",
+        "TM-127",
+        "TM-156",
+        "TM-017",
+        "TM-090"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "别人说我太强势却没有具体例子",
+      "expected_candidate": "TM-195",
+      "returned_ids": [
+        "TM-195",
+        "TM-145",
+        "TM-192",
+        "TM-044",
+        "TM-087",
+        "TM-100",
+        "TM-139",
+        "TM-187"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "对方没说的顾虑是我的盲区吗",
+      "expected_candidate": "TM-195",
+      "returned_ids": [
+        "TM-195",
+        "TM-008",
+        "TM-030",
+        "TM-042",
+        "TM-142",
+        "TM-143",
+        "TM-149",
+        "TM-150"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "不想讲私事就是不够开放吗",
+      "expected_candidate": "TM-195",
+      "returned_ids": [
+        "TM-195",
+        "TM-048",
+        "TM-025",
+        "TM-142",
+        "TM-144",
+        "TM-162",
+        "TM-191",
+        "TM-011"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "未知区一定都是潜力吗",
+      "expected_candidate": "TM-195",
+      "returned_ids": [
+        "TM-195",
+        "TM-052",
+        "TM-170",
+        "TM-009",
+        "TM-014",
+        "TM-192",
+        "TM-193",
+        "TM-194"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "听明白了还不同意怎么办",
+      "expected_candidate": "TM-195",
+      "returned_ids": [
+        "TM-195",
+        "TM-191",
+        "TM-095",
+        "TM-101",
+        "TM-123",
+        "TM-125",
+        "TM-150",
+        "TM-156"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "目标说清了但没人知道谁负责",
+      "expected_candidate": "TM-193",
+      "returned_ids": [
+        "TM-193",
+        "TM-042",
+        "TM-147",
+        "TM-154",
+        "TM-029",
+        "TM-103",
+        "TM-129",
+        "TM-160"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "反馈之后表现反而变差",
+      "expected_candidate": "TM-133",
+      "returned_ids": [
+        "TM-133",
+        "TM-195",
+        "TM-083",
+        "WW-8.4",
+        "TM-124",
+        "TM-191",
+        "TM-023",
+        "TM-113"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    }
+  ],
+  "ok": true
+}

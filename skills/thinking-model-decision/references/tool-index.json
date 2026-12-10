@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "2.14.0",
+  "version": "2.15.0",
   "scope": "192 TM runtime tools plus100 WW source entries; provenance, simulations and real outcomes are distinct.",
   "tools": [
     {
@@ -6825,6 +6825,99 @@
       "card_sha256": "c847169dc8d86717cbe82d33986ea22acbb352c7d84d59faad05cc89795acbab",
       "runtime_path": "references/tools/TM-193.md",
       "runtime_sha256": "ddb33afb9c9256932f3bed257ea0c523cd21502f81c49154099163ee48902266"
+    },
+    {
+      "id": "TM-194",
+      "name": "帕金森定律",
+      "task": "以实际用途、设置原因和删改后果检查新增步骤，将必要保障、重复工作与等待分开，形成有权限、责任和质量观察的流程调整或估时安排",
+      "roles": [
+        "澄清",
+        "证据",
+        "解释",
+        "约束",
+        "执行",
+        "复盘"
+      ],
+      "signals": [
+        "帕金森定律",
+        "流程越来越长",
+        "同一材料反复交还要等签字",
+        "会议和汇报越加越多",
+        "任务改来改去不知道何时算完",
+        "多给几天就一定会拖满吗",
+        "知道手续用途就一定要保留吗",
+        "人多但订单没变就该裁员吗",
+        "把期限砍半能提高效率吗",
+        "等待时间与实际处理时间",
+        "必要核查与重复工作",
+        "探索任务的期限",
+        "审批串行等待"
+      ],
+      "output": "一项具体流程或任务的用途与证据记录、保留/待核/合并取消候选、权限责任和下一动作、期限资源依据及耗时/遗漏/返工观察与恢复条件",
+      "runtime_status": "sample_trials_reviewed",
+      "trial_records": [
+        "references/evaluation/v2.15.0/trials/tm194-appropriate/response.md",
+        "references/evaluation/v2.15.0/trials/tm194-misuse/response.md"
+      ],
+      "review_records": [
+        "references/evaluation/v2.15.0/independent-review.json"
+      ],
+      "source_review_records": [
+        "references/validation/TM-194-source-review.md"
+      ],
+      "source_path": "references/user-models/TM-194.md",
+      "source_sha256": "856c24d3b280cc88d1e03b82eabc2ef0a6c86440da26066ca1e8c9ab9b7a1625",
+      "card_path": "references/cards/TM-194.md",
+      "card_sha256": "00d43c6a06a755aa365ee1b3258b19d29cd9a04afc503894d03be060e9b85468",
+      "runtime_path": "references/tools/TM-194.md",
+      "runtime_sha256": "95da94a13082ea61e414023002e0eb89f52c2c82f5f37850b515b2f5246737a8"
+    },
+    {
+      "id": "TM-195",
+      "name": "乔哈里窗",
+      "task": "固定本人、对方与场景，用四种信息状态区分共同理解、自愿说明、具体反馈和有限探索，并将信息缺口转为可核实的下一步，信息已清楚则转处理真实分歧",
+      "roles": [
+        "澄清",
+        "证据",
+        "参与者",
+        "执行",
+        "学习",
+        "复盘"
+      ],
+      "signals": [
+        "乔哈里窗",
+        "乔哈里窗口",
+        "公开区盲区隐藏区未知区",
+        "明明说清楚了事情还是推不动",
+        "以为在求助对方只当我抱怨",
+        "别人说我太强势却没有具体例子",
+        "怎样问到自己没察觉的表现",
+        "对方没说的顾虑是我的盲区吗",
+        "不想讲私事就是不够开放吗",
+        "听明白了还不同意怎么办",
+        "未知区一定都是潜力吗",
+        "自己的本意与别人的理解",
+        "反馈线索不是人格结论",
+        "信息共享不等于承诺"
+      ],
+      "output": "固定对象和关系的信息缺口记录，事实/反馈/推断及理解差异、一项自愿说明或具体反馈问题、另列的业务待核项，以及责任接受状态、行动时点和换路条件",
+      "runtime_status": "sample_trials_reviewed",
+      "trial_records": [
+        "references/evaluation/v2.15.0/trials/tm195-appropriate/response.md",
+        "references/evaluation/v2.15.0/trials/tm195-misuse/response.md"
+      ],
+      "review_records": [
+        "references/evaluation/v2.15.0/independent-review.json"
+      ],
+      "source_review_records": [
+        "references/validation/TM-195-source-review.md"
+      ],
+      "source_path": "references/user-models/TM-195.md",
+      "source_sha256": "a1df5f74cd80dfb2108beb11e4769a18930bdf4267f56495e09c27f0211a52c0",
+      "card_path": "references/cards/TM-195.md",
+      "card_sha256": "5096779c35692ae95f6aa63f6dc8a94b4dcd4754848fbbf3c09bda133ec9d67c",
+      "runtime_path": "references/tools/TM-195.md",
+      "runtime_sha256": "1e489a6e89907c03148d9e41c65641a4caa3342d9b14608fd49c2bde28474d6d"
     }
   ]
 }

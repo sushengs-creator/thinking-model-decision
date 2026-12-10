@@ -1,0 +1,347 @@
+{
+  "reviewer_context_id": "/root/source_194_195",
+  "author_context_id": "/root/author_194_195",
+  "reviewer_is_source_tool_author": false,
+  "reviewer_was_source_recovery_auditor": true,
+  "reviewer_is_behavior_executor": false,
+  "reviewed_at": "2026-12-10T01:59:15.004822+00:00",
+  "candidate_version": "2.15.0",
+  "candidate_revision": 316,
+  "verdict": "pass_with_limits",
+  "blocking_findings": [],
+  "source_hash_bindings_match": {
+    "TM-194_archive_equals_candidate": true,
+    "TM-194_user_index_source": true,
+    "TM-194_user_index_content": true,
+    "TM-194_card_source": true,
+    "TM-194_user_index_card": true,
+    "TM-194_runtime_source": true,
+    "TM-194_runtime_card": true,
+    "TM-194_runtime_file": true,
+    "TM-194_source_manifest": true,
+    "TM-194_source_fingerprints": true,
+    "TM-194_candidate_card_equals_read_draft": true,
+    "TM-194_candidate_runtime_equals_read_draft": true,
+    "TM-194_routing_equals_read_draft": true,
+    "TM-194_source_review_equals_read_draft": true,
+    "TM-195_archive_equals_candidate": true,
+    "TM-195_user_index_source": true,
+    "TM-195_user_index_content": true,
+    "TM-195_card_source": true,
+    "TM-195_user_index_card": true,
+    "TM-195_runtime_source": true,
+    "TM-195_runtime_card": true,
+    "TM-195_runtime_file": true,
+    "TM-195_source_manifest": true,
+    "TM-195_source_fingerprints": true,
+    "TM-195_candidate_card_equals_read_draft": true,
+    "TM-195_candidate_runtime_equals_read_draft": true,
+    "TM-195_routing_equals_read_draft": true,
+    "TM-195_source_review_equals_read_draft": true
+  },
+  "records": [
+    {
+      "id": "TM-194",
+      "model_id": "TM-194",
+      "verdict": "pass_with_limits",
+      "source_sha256": "856c24d3b280cc88d1e03b82eabc2ef0a6c86440da26066ca1e8c9ab9b7a1625",
+      "card_sha256": "00d43c6a06a755aa365ee1b3258b19d29cd9a04afc503894d03be060e9b85468",
+      "runtime_sha256": "95da94a13082ea61e414023002e0eb89f52c2c82f5f37850b515b2f5246737a8",
+      "source_hash_bindings_match": {
+        "archive_equals_candidate": true,
+        "user_index_source": true,
+        "user_index_content": true,
+        "card_source": true,
+        "user_index_card": true,
+        "runtime_source": true,
+        "runtime_card": true,
+        "runtime_file": true,
+        "source_manifest": true,
+        "source_fingerprints": true,
+        "candidate_card_equals_read_draft": true,
+        "candidate_runtime_equals_read_draft": true,
+        "routing_equals_read_draft": true,
+        "source_review_equals_read_draft": true
+      },
+      "independent_fingerprint_recalculation": {
+        "normalized_markdown": {
+          "fnv1a32_utf16_code_units_hex": "ca2b2f93",
+          "normalized_unicode_codepoints": 5339,
+          "normalized_utf16_code_units": 5340,
+          "normalized_utf8_sha256": "393f681846c252d0965ce24024ad3202d9abd7f0d9608f63fb8c3a759a338766"
+        },
+        "derived_plain_text": {
+          "fnv1a32_utf16_code_units_hex": "d54d695b",
+          "normalized_unicode_codepoints": 5259,
+          "normalized_utf16_code_units": 5260,
+          "normalized_utf8_sha256": "b069c5f66c4c0b0f84c24303a47cb8e67737f35bddc6bdb40779b9f5afdff0b3"
+        }
+      },
+      "findings": [
+        {
+          "area": "source mechanism",
+          "result": "pass",
+          "observation": "Conditional work expansion is operationalized through incremental purpose, historical reason/current conditions, and consequences of removal; nominal purpose is not accepted as proof of effectiveness. Required checks, dependencies and exploration time are protected."
+        },
+        {
+          "area": "operational product",
+          "result": "pass",
+          "observation": "Produces a documented retain/investigate/merge/remove candidate with evidence, owner authority, resources, next step and time/omission/rework observations; processing time is separated from waiting and elapsed time from labor."
+        },
+        {
+          "area": "misuse and research limits",
+          "result": "pass_with_limits",
+          "observation": "No headcount-based redundancy inference, staffing formula, automatic shortest deadline prescription, postcard experiment claim or guaranteed productivity gain. Research designs remain distinguished; manuscript title difference and no live-body comparison are disclosed."
+        },
+        {
+          "area": "related mechanisms",
+          "result": "pass",
+          "observation": "Read cited TM runtime files and WW source snapshots in full. Handoffs remain conditional with distinct outputs, without fixed chaining or duplicated budgets; WW excerpts were not rechecked against original course."
+        }
+      ],
+      "limits": [
+        "No behavioral trial executed or reviewed in this source-tool pass.",
+        "No live published body or media visual inspection, no fresh underlying research verification.",
+        "Original source preserved; existing editorial errata only narrow derived operational claims."
+      ]
+    },
+    {
+      "id": "TM-195",
+      "model_id": "TM-195",
+      "verdict": "pass_with_limits",
+      "source_sha256": "a1df5f74cd80dfb2108beb11e4769a18930bdf4267f56495e09c27f0211a52c0",
+      "card_sha256": "5096779c35692ae95f6aa63f6dc8a94b4dcd4754848fbbf3c09bda133ec9d67c",
+      "runtime_sha256": "1e489a6e89907c03148d9e41c65641a4caa3342d9b14608fd49c2bde28474d6d",
+      "source_hash_bindings_match": {
+        "archive_equals_candidate": true,
+        "user_index_source": true,
+        "user_index_content": true,
+        "card_source": true,
+        "user_index_card": true,
+        "runtime_source": true,
+        "runtime_card": true,
+        "runtime_file": true,
+        "source_manifest": true,
+        "source_fingerprints": true,
+        "candidate_card_equals_read_draft": true,
+        "candidate_runtime_equals_read_draft": true,
+        "routing_equals_read_draft": true,
+        "source_review_equals_read_draft": true
+      },
+      "independent_fingerprint_recalculation": {
+        "normalized_markdown": {
+          "fnv1a32_utf16_code_units_hex": "805e8d77",
+          "normalized_unicode_codepoints": 5179,
+          "normalized_utf16_code_units": 5180,
+          "normalized_utf8_sha256": "6fb5b98eeddff1203aa860a0992162fa616b57383ff5328853505f68a1c4e36d"
+        },
+        "derived_plain_text": {
+          "fnv1a32_utf16_code_units_hex": "a5a94655",
+          "normalized_unicode_codepoints": 5096,
+          "normalized_utf16_code_units": 5097,
+          "normalized_utf8_sha256": "075c3494cb2a78a8b036c4e94fa1f684130e289234b56a8f54f99764ca9b0433"
+        }
+      },
+      "findings": [
+        {
+          "area": "source mechanism",
+          "result": "pass",
+          "observation": "Keeps the same person and observer fixed, distinguishes shared awareness, voluntary disclosure, observed-but-self-unnoticed feedback and unknown experience. Does not copy the archival card confusions into the operational definition."
+        },
+        {
+          "area": "operational product",
+          "result": "pass",
+          "observation": "Produces a specific interaction-information gap, evidence state, relevant voluntary disclosure or concrete feedback question, separate business-gap list and bounded action. No forced filling of quadrants or personality/area scoring."
+        },
+        {
+          "area": "misuse and research limits",
+          "result": "pass_with_limits",
+          "observation": "Protects private information, permits refusal, checks feedback against events, separates knowing/understanding/agreement/ability/results and transitions to substantive tradeoffs when appropriate. No unverified 1961 joint-authorship or quoted-letter authenticity claim."
+        },
+        {
+          "area": "related mechanisms",
+          "result": "pass",
+          "observation": "Read cited TM runtime files and WW source snapshots in full. Handoffs remain conditional with distinct outputs, without fixed chaining or duplicated budgets; WW excerpts were not rechecked against original course."
+        }
+      ],
+      "limits": [
+        "No behavioral trial executed or reviewed in this source-tool pass.",
+        "No live published body or media visual inspection, no fresh underlying research verification.",
+        "Original source preserved; existing editorial errata only narrow derived operational claims."
+      ]
+    }
+  ],
+  "routing_findings": [
+    "Natural-language triggers expose both tools without requiring model names.",
+    "Questioning remains one focal gap per turn; 194 does not preselect deletion and 195 does not demand all four quadrants.",
+    "Route/cross-reference semantics agree with cards and separate business information from Johari personal-awareness quadrants."
+  ],
+  "registration_state": {
+    "models": 195,
+    "cards": 195,
+    "wan_tools": 100,
+    "runtime_count": 195,
+    "tool_index_version": "2.15.0",
+    "new_card_statuses": {
+      "TM-194": "source_reviewed",
+      "TM-195": "source_reviewed"
+    },
+    "new_runtime_statuses": {
+      "TM-194": "source_checked",
+      "TM-195": "source_checked"
+    },
+    "new_trial_records_empty": true,
+    "release_validation": {
+      "status": "pending",
+      "version": "2.15.0",
+      "revision": 316,
+      "valid_for_current_revision": false
+    }
+  },
+  "resources": [
+    {
+      "path": "references/user-models/TM-194.md",
+      "sha256": "856c24d3b280cc88d1e03b82eabc2ef0a6c86440da26066ca1e8c9ab9b7a1625",
+      "read_scope": "full text; candidate verified byte-identical to independently read source/draft"
+    },
+    {
+      "path": "references/cards/TM-194.md",
+      "sha256": "00d43c6a06a755aa365ee1b3258b19d29cd9a04afc503894d03be060e9b85468",
+      "read_scope": "full text; candidate verified byte-identical to independently read source/draft"
+    },
+    {
+      "path": "references/tools/TM-194.md",
+      "sha256": "95da94a13082ea61e414023002e0eb89f52c2c82f5f37850b515b2f5246737a8",
+      "read_scope": "full text; candidate verified byte-identical to independently read source/draft"
+    },
+    {
+      "path": "references/validation/TM-194-source-review.md",
+      "sha256": "63f6a28995314fb8b72d7b0a50994ebacdbdb62de1fb19e146aab1ebd55d921c",
+      "read_scope": "full text; candidate verified byte-identical to independently read source/draft"
+    },
+    {
+      "path": "references/user-models/TM-195.md",
+      "sha256": "a1df5f74cd80dfb2108beb11e4769a18930bdf4267f56495e09c27f0211a52c0",
+      "read_scope": "full text; candidate verified byte-identical to independently read source/draft"
+    },
+    {
+      "path": "references/cards/TM-195.md",
+      "sha256": "5096779c35692ae95f6aa63f6dc8a94b4dcd4754848fbbf3c09bda133ec9d67c",
+      "read_scope": "full text; candidate verified byte-identical to independently read source/draft"
+    },
+    {
+      "path": "references/tools/TM-195.md",
+      "sha256": "1e489a6e89907c03148d9e41c65641a4caa3342d9b14608fd49c2bde28474d6d",
+      "read_scope": "full text; candidate verified byte-identical to independently read source/draft"
+    },
+    {
+      "path": "references/validation/TM-195-source-review.md",
+      "sha256": "2b9d4119ebe3632edf62a5016c94bcfb238317e611709e51d9634fabc0ab4974",
+      "read_scope": "full text; candidate verified byte-identical to independently read source/draft"
+    },
+    {
+      "path": "references/tools/TM-193.md",
+      "sha256": "ddb33afb9c9256932f3bed257ea0c523cd21502f81c49154099163ee48902266",
+      "read_scope": "full text; candidate verified identical to current public copy read"
+    },
+    {
+      "path": "references/tools/TM-085.md",
+      "sha256": "2a0ca26416ac03de4a206aedf36648b2ea3fa8a4e43e03a1fada2d84f4e4df35",
+      "read_scope": "full text; candidate verified identical to current public copy read"
+    },
+    {
+      "path": "references/wan-tools/WW-3.14.md",
+      "sha256": "919d45aef845f3343729739a777e19a144f4e84b85146c56564774bbc78355a0",
+      "read_scope": "full text; candidate verified identical to current public copy read"
+    },
+    {
+      "path": "references/wan-tools/WW-7.8.md",
+      "sha256": "54cf40096299f034e6cce0d18b26dfe6afda420b24cb35fa96ff7d2490e085ae",
+      "read_scope": "full text; candidate verified identical to current public copy read"
+    },
+    {
+      "path": "references/tools/TM-133.md",
+      "sha256": "99380754e97b43d411f17b9a87c36b504a0e89d79adb0086b4cd33b54ddffd67",
+      "read_scope": "full text; candidate verified identical to current public copy read"
+    },
+    {
+      "path": "references/tools/TM-143.md",
+      "sha256": "879b0c00698a7d34278c2796ccf498baf37792d085e0c9ce8526c6d37dd8f75e",
+      "read_scope": "full text; candidate verified identical to current public copy read"
+    },
+    {
+      "path": "references/wan-tools/WW-6.2.md",
+      "sha256": "5bfdf12bf527af224cc215d6bfbfa36aefd11f78012b5152e1584a872b2c7887",
+      "read_scope": "full text; candidate verified identical to current public copy read"
+    },
+    {
+      "path": "references/wan-tools/WW-6.9.md",
+      "sha256": "62249e953aaa96301b9315a1a76a59e3055c59a8df7db5703bc00da5362c0364",
+      "read_scope": "full text; candidate verified identical to current public copy read"
+    },
+    {
+      "path": "references/decision-routing.md",
+      "sha256": "597b95665c14d34d96350a379f03252f13c6537f5dd04cb2259d58921e8bc002",
+      "read_scope": "TM-194 and TM-195 additions and adjacent entries"
+    },
+    {
+      "path": "references/questioning-toolkit.md",
+      "sha256": "b0ba3e9644b376e25a6246c97dfc06ba18c0bb80a69479d0658d83be379927ed",
+      "read_scope": "TM-194 and TM-195 additions and adjacent entries"
+    },
+    {
+      "path": "references/model-relations.md",
+      "sha256": "b88ecca168c3ecef40a287f4d1b54983f495c66c34606de51aaa1b5764ae8171",
+      "read_scope": "TM-194 and TM-195 additions and adjacent entries"
+    },
+    {
+      "path": "references/relation-catalog.md",
+      "sha256": "4fc4e885542f4f700ee8884dd9b4fa17ef1d4542e9961d2b056e63c014af0872",
+      "read_scope": "TM-194 and TM-195 additions and adjacent entries"
+    },
+    {
+      "path": "references/tool-catalog.md",
+      "sha256": "74ba66d399a1810fe435b4721363b194e6ec5da476df556eb6d32b88cf9e798f",
+      "read_scope": "TM-194 and TM-195 additions and adjacent entries"
+    },
+    {
+      "path": "references/user-catalog.md",
+      "sha256": "dcc96111c9514efff1e6c0909e4457f9db0f20063c37d1a898d64d1819364834",
+      "read_scope": "TM-194 and TM-195 additions and adjacent entries"
+    },
+    {
+      "path": "references/user-index.json",
+      "sha256": "5de7a2922f5ceb9494f9b8d6fca53bf96d634a523f84d6d11e23c11cd683f871",
+      "read_scope": "194/195 complete metadata objects, bindings; version/count/current pending release fields; complete source manifest"
+    },
+    {
+      "path": "references/tool-index.json",
+      "sha256": "324c97d9145868d92ada57454e6460637d1a5a0f29677128a13b701aca30cfa1",
+      "read_scope": "194/195 complete metadata objects, bindings; version/count/current pending release fields; complete source manifest"
+    },
+    {
+      "path": "references/library-state.json",
+      "sha256": "52b89295f348cc0aa5f3b035b23ca797c867d3ca462a0f4c3f1ea3e309749bb2",
+      "read_scope": "194/195 complete metadata objects, bindings; version/count/current pending release fields; complete source manifest"
+    },
+    {
+      "path": "references/evaluation/v2.15.0/source-manifest.json",
+      "sha256": "ecb8f655dd9a38e4f9ceb1cf374b783fc386c27e2936af35e49e5a683420190e",
+      "read_scope": "194/195 complete metadata objects, bindings; version/count/current pending release fields; complete source manifest"
+    }
+  ],
+  "limits": [
+    "This review checks source/tool and affected route fidelity, not behavioral execution or real-world outcome.",
+    "No underlying study, original 1961 article or letter publication re-audit in this pass.",
+    "No current website body was read; source files are complete author-confirmed manuscripts, not verified publication copies.",
+    "Private confirmation/production evidence was read only for source recovery; this report omits personal absolute paths and private case material.",
+    "GitHub, ZIP and local synchronization are outside this review and still require final publisher verification."
+  ],
+  "scope": {
+    "candidate_modified": false,
+    "formal_targets_modified": false,
+    "network_or_browser_used": false,
+    "behavior_trials_reviewed": false,
+    "public_readme_reviewed": false
+  }
+}

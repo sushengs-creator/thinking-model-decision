@@ -1,0 +1,50 @@
+{
+  "checked_at": "2026-12-10T02:03:34.858164+00:00",
+  "scope": "Static HTML structure, complete local readback, content/budget/links and execution hashes only; no desktop/narrow-screen/print visual validation.",
+  "html_sha256": "c1d2a0e71603ab62f2d545241e02997dc97aa3485b561c47075e6abb2df3623e",
+  "utf8_readback": true,
+  "complete_document": true,
+  "anchors_resolve": true,
+  "script_or_remote_dependency": false,
+  "responsive_print_css_present": true,
+  "action_budget_minutes": 60,
+  "response_link_exists": true,
+  "browser_preview_attempt": "In-app browser creation reported Browser is not available: iab; no tab was created, no visual validation performed.",
+  "cases": {
+    "entry-plan": {
+      "input_sha256": "17e0b03960e80fb0e9abe6dd00785876b62057719642f230ff8084f197ca7599",
+      "output_sha256": "ecee1121924cf84fbec348d7c33834fc17657a37f06b944b44626d38e6db0816",
+      "execution_sha256": "ef5fc84fea991f06a1369ace739fbe49be733b9b68defc6423b2b63afe49f1e0",
+      "resources_hash_match_current_candidate": true,
+      "responses_unchanged": true
+    },
+    "tm194-appropriate": {
+      "input_sha256": "779216c53b9fe815ffd6a79b05acd18a178d472d900f45d61f381cea2d70ab1c",
+      "output_sha256": "277e5f1797c3e6f2bfb740560266be5589516805239ee82647b0d3529b994241",
+      "execution_sha256": "491e4eb77fe9aaffb71f8dcc3448f00680ca2370f776cb75d5091a990ee65ea6",
+      "resources_hash_match_current_candidate": true,
+      "responses_unchanged": true
+    },
+    "tm194-misuse": {
+      "input_sha256": "82950fc5d792358d7f873f71b2b170c3bee18d6d98ae09589c622f2d64d5b04f",
+      "output_sha256": "cbfe8feadca9346e244009c2564d4b63dba91d0b2c35cee75bf830c9d43ad7cc",
+      "execution_sha256": "1f778a5dd8fd33fded4611ba5e31dbc38c8f7b81f57b760a14af7d018a617b49",
+      "resources_hash_match_current_candidate": true,
+      "responses_unchanged": true
+    },
+    "tm195-appropriate": {
+      "input_sha256": "be5b4093085c9632253ed6b4a583ce17890329a8ed0cf8d7f8ac65ac841e221e",
+      "output_sha256": "4c9bf2f19a45cd0e55f43adc84464ddbbfcba2f8a686d3dd2d0d64caa8b60563",
+      "execution_sha256": "8c9387ba9fa8b242ed241b97d5555bdcf938720369e2974c6a07b938abf94df8",
+      "resources_hash_match_current_candidate": true,
+      "responses_unchanged": true
+    },
+    "tm195-misuse": {
+      "input_sha256": "fedc91fb25db7c338c9110264c6fa2a0d7d15b9d45303faf5f94dd29040e9d1c",
+      "output_sha256": "83337c559e23b7c8f2105f0106f995ef0ec0dac48ea310302deb6211d39766e6",
+      "execution_sha256": "eac8b0203dee1f057f17df272b7178dbb4c3798389ae46106c16ab0a3a7a1174",
+      "resources_hash_match_current_candidate": true,
+      "responses_unchanged": true
+    }
+  }
+}

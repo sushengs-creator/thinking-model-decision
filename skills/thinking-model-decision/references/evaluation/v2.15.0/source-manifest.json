@@ -1,0 +1,226 @@
+{
+  "version": "2.15.0",
+  "records": [
+    {
+      "model_id": "TM-194",
+      "id": "TM-194",
+      "archive_path": "references/user-models/TM-194.md",
+      "sha256": "856c24d3b280cc88d1e03b82eabc2ef0a6c86440da26066ca1e8c9ab9b7a1625",
+      "title": "思维模型194：帕金森定律——一个员工离职，为什么公司要走26道审批？",
+      "source_label": "author_confirmed_manuscript_publication_body_not_compared",
+      "source_kind": "author_confirmed_manuscript_publication_body_not_compared",
+      "source_sha256": "856c24d3b280cc88d1e03b82eabc2ef0a6c86440da26066ca1e8c9ab9b7a1625",
+      "source_bytes": 15837,
+      "source_unicode_codepoints": 5618,
+      "archived_at_utc": "2026-12-10T01:52:03.306807+00:00",
+      "archive_timestamp_basis": "mtime from byte-exact archive copy in current run; author confirmation date retained separately",
+      "archive_verified_at_utc": "2026-12-10T01:53:27.416608+00:00",
+      "album_entry": {
+        "title": "思维模型194：帕金森定律 ——一个员工离职，为什么公司会走26道审批？",
+        "url": "http://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650061046&idx=2&sn=8324860a30bff3aa9756495917144c5d&chksm=beabe10589dc6813ae5afbc3b8d98b80d0f6d8ddab58671516d709e82d6339614566c1ba6cb5#rd",
+        "msgid": "2650061046",
+        "itemidx": "2",
+        "create_time": "1796738525",
+        "model_number": 194,
+        "published_time_album_china": "2026-12-08T22:02:05+08:00"
+      },
+      "title_normalization": "strip Markdown heading prefix and ECMAScript whitespace only",
+      "normalized_title_matches_album": false,
+      "title_difference": "Album says 公司会走26道审批 whereas author manuscript says 公司要走26道审批; also adds space before dash. This is not proof of body equivalence.",
+      "confirmation_scope": {
+        "method": "saved_author_confirmation_record_bound_to_exact_source_sha256_and_matching_production_zip",
+        "confirmation_date": "2026-12-08",
+        "confirmation_record_sha256": "240570e6cd12004d8d6b1e160044d6159122977a10aa123013d040dd13530831",
+        "source_hash_matches_confirmation_record": true,
+        "original_confirmed_attachment_compared": true,
+        "original_chat_confirmation_independently_read": false,
+        "not_a_publication_body_comparison": true
+      },
+      "text_completeness": {
+        "model_number": 194,
+        "archive_card_fields": [
+          "一句话定义",
+          "来源",
+          "核心机制",
+          "解决什么问题",
+          "调用提醒",
+          "边界"
+        ],
+        "archive_card_fields_all_nonempty": true,
+        "archive_card_format": "six bold-label paragraphs, not a table",
+        "markdown_table_count": 0,
+        "markdown_table_read_in_full": false,
+        "blockquote_count": 0,
+        "series_footer_and_closing_paragraph_present": true,
+        "author_package_zip_manuscript_bytes_identical": true
+      },
+      "text_fingerprints": {
+        "normalization_spec": {
+          "whitespace_removed_codepoints": "U+0009-000D, U+0020, U+00A0, U+1680, U+2000-200A, U+2028, U+2029, U+202F, U+205F, U+3000, U+FEFF",
+          "unicode_normalization": "none",
+          "fnv_algorithm": "FNV-1a32 over unsigned UTF-16 code units; initialize 2166136261; h=((h XOR unit)*16777619) modulo 2^32. Non-BMP symbols produce two surrogate code units.",
+          "derived_plain_text_rule_version": "minimal-markdown-text-v2; table syntax retained"
+        },
+        "normalized_markdown": {
+          "scope": "Full local author manuscript including title, notice, body, quotes, archive card and footer; strip only specified whitespace.",
+          "fnv1a32_utf16_code_units_hex": "ca2b2f93",
+          "normalized_unicode_codepoints": 5339,
+          "normalized_utf16_code_units": 5340,
+          "normalized_utf8_sha256": "393f681846c252d0965ce24024ad3202d9abd7f0d9608f63fb8c3a759a338766"
+        },
+        "derived_plain_text": {
+          "scope": "Same text after stripping leading heading markers, leading blockquote > markers, literal ** emphasis and standalone --- lines; retain table syntax and punctuation; strip specified whitespace.",
+          "fnv1a32_utf16_code_units_hex": "d54d695b",
+          "normalized_unicode_codepoints": 5259,
+          "normalized_utf16_code_units": 5260,
+          "normalized_utf8_sha256": "b069c5f66c4c0b0f84c24303a47cb8e67737f35bddc6bdb40779b9f5afdff0b3"
+        },
+        "comparison_with_published_page": "Not performed; these are local author-text fingerprints only."
+      },
+      "media_scope": {
+        "inline_image_references_in_author_markdown": 0,
+        "supplementary_package_images_present": 7,
+        "media_visually_inspected": false,
+        "media_text_read": false,
+        "necessary_media_missing": "No missing local text dependency identified; mechanisms, examples, boundaries and archive card are in prose; TM195 matrix is retained in full Markdown table. Published media not assessed.",
+        "images_copied_with_text_archive": false
+      },
+      "source_boundaries": {
+        "published_body_reread_this_run": false,
+        "published_body_matches_manuscript_verified": false,
+        "underlying_research_reaudited": false,
+        "all_text_read": true,
+        "original_text_rewritten": false
+      },
+      "derivation_limits": [
+        "Treat expansion as conditional tendency, not inevitable universal time law.",
+        "Named procedural purpose is not evidence of necessity/effectiveness/nonduplication.",
+        "Do not claim postcard anecdote was necessarily fabricated; it is not experiment evidence.",
+        "Retain necessary checks/exploration, authorization and compare time, omissions, rework.",
+        "Do not infer redundancy from headcount or process length, or use Parkinson formula to size staffing.",
+        "Protect necessary independent checks, creative exploration and thinking time; compare task scope, actual work, waiting and dependencies.",
+        "Changes require authorized owners, responsibility transfer and checks for omissions, rework and quality.",
+        "No fresh research re-audit; distinguish pace changes, estimates of task duration, bundled interventions and observational creativity evidence.",
+        "The manuscript title and published directory differ in substantive wording, detailed in title_difference. No body equivalence claim."
+      ]
+    },
+    {
+      "model_id": "TM-195",
+      "id": "TM-195",
+      "archive_path": "references/user-models/TM-195.md",
+      "sha256": "a1df5f74cd80dfb2108beb11e4769a18930bdf4267f56495e09c27f0211a52c0",
+      "title": "思维模型195：乔哈里窗——明明说清楚了，为什么事情还是推不动？",
+      "source_label": "author_confirmed_manuscript_publication_body_not_compared",
+      "source_kind": "author_confirmed_manuscript_publication_body_not_compared",
+      "source_sha256": "a1df5f74cd80dfb2108beb11e4769a18930bdf4267f56495e09c27f0211a52c0",
+      "source_bytes": 15406,
+      "source_unicode_codepoints": 5493,
+      "archived_at_utc": "2026-12-10T01:52:03.392429+00:00",
+      "archive_timestamp_basis": "mtime from byte-exact archive copy in current run; author confirmation date retained separately",
+      "archive_verified_at_utc": "2026-12-10T01:53:27.416608+00:00",
+      "album_entry": {
+        "title": "思维模型195：乔哈里窗 ——明明说清楚了，为什么事情还是推不动？",
+        "url": "http://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650061063&idx=2&sn=bd60b211657891c797cb8fb488ab3e57&chksm=beabe0f489dc69e22576ccb9be8f055c81129957cb31f80f7b24b874bdba83f5658ae87b5498#rd",
+        "msgid": "2650061063",
+        "itemidx": "2",
+        "create_time": "1796821682",
+        "model_number": 195,
+        "published_time_album_china": "2026-12-09T21:08:02+08:00"
+      },
+      "title_normalization": "strip Markdown heading prefix and ECMAScript whitespace only",
+      "normalized_title_matches_album": true,
+      "title_difference": "Album adds one space before em dash; no other normalized title difference.",
+      "confirmation_scope": {
+        "method": "saved_author_confirmation_record_bound_to_exact_source_sha256_and_matching_production_zip",
+        "confirmation_date": "2026-12-09",
+        "confirmation_record_sha256": "858efc48d5e3a576125ab74ffd63b97899665ddf95c4135a45fa8f442f2f45fc",
+        "source_hash_matches_confirmation_record": true,
+        "original_confirmed_attachment_compared": false,
+        "original_chat_confirmation_independently_read": false,
+        "not_a_publication_body_comparison": true
+      },
+      "text_completeness": {
+        "model_number": 195,
+        "archive_card_fields": [
+          "一句话定义",
+          "来源",
+          "核心机制",
+          "解决什么问题",
+          "调用提醒",
+          "边界"
+        ],
+        "archive_card_fields_all_nonempty": true,
+        "archive_card_format": "six bold-label paragraphs, not a table",
+        "markdown_table_count": 1,
+        "markdown_table_read_in_full": true,
+        "blockquote_count": 3,
+        "series_footer_and_closing_paragraph_present": true,
+        "author_package_zip_manuscript_bytes_identical": true
+      },
+      "text_fingerprints": {
+        "normalization_spec": {
+          "whitespace_removed_codepoints": "U+0009-000D, U+0020, U+00A0, U+1680, U+2000-200A, U+2028, U+2029, U+202F, U+205F, U+3000, U+FEFF",
+          "unicode_normalization": "none",
+          "fnv_algorithm": "FNV-1a32 over unsigned UTF-16 code units; initialize 2166136261; h=((h XOR unit)*16777619) modulo 2^32. Non-BMP symbols produce two surrogate code units.",
+          "derived_plain_text_rule_version": "minimal-markdown-text-v2; table syntax retained"
+        },
+        "normalized_markdown": {
+          "scope": "Full local author manuscript including title, notice, body, quotes, archive card and footer; strip only specified whitespace.",
+          "fnv1a32_utf16_code_units_hex": "805e8d77",
+          "normalized_unicode_codepoints": 5179,
+          "normalized_utf16_code_units": 5180,
+          "normalized_utf8_sha256": "6fb5b98eeddff1203aa860a0992162fa616b57383ff5328853505f68a1c4e36d"
+        },
+        "derived_plain_text": {
+          "scope": "Same text after stripping leading heading markers, leading blockquote > markers, literal ** emphasis and standalone --- lines; retain table syntax and punctuation; strip specified whitespace.",
+          "fnv1a32_utf16_code_units_hex": "a5a94655",
+          "normalized_unicode_codepoints": 5096,
+          "normalized_utf16_code_units": 5097,
+          "normalized_utf8_sha256": "075c3494cb2a78a8b036c4e94fa1f684130e289234b56a8f54f99764ca9b0433"
+        },
+        "comparison_with_published_page": "Not performed; these are local author-text fingerprints only."
+      },
+      "media_scope": {
+        "inline_image_references_in_author_markdown": 0,
+        "supplementary_package_images_present": 7,
+        "media_visually_inspected": false,
+        "media_text_read": false,
+        "necessary_media_missing": "No missing local text dependency identified; mechanisms, examples, boundaries and archive card are in prose; TM195 matrix is retained in full Markdown table. Published media not assessed.",
+        "images_copied_with_text_archive": false
+      },
+      "source_boundaries": {
+        "published_body_reread_this_run": false,
+        "published_body_matches_manuscript_verified": false,
+        "underlying_research_reaudited": false,
+        "all_text_read": true,
+        "original_text_rewritten": false
+      },
+      "derivation_limits": [
+        "1961 authorship correction is a saved editorial finding, not newly researched here; avoid repeating joint publication claim.",
+        "Keep person fixed; blind area is others-observed self-unaware information, not any unconfirmed speculation.",
+        "Distinguish voluntary disclosure, checked feedback and discovery through new experience.",
+        "Three author-supplied quoted paragraphs are not independently verified against original publication; no derived authenticity claim.",
+        "Keep one target person and particular observer fixed; the four quadrants represent information states, not personality types.",
+        "Do not classify another persons undisclosed motives as the subjects blind area.",
+        "Knowing a request is not agreeing to it; after information is clear, unresolved goals, risk, authority and tradeoffs require other tools.",
+        "Do not prefill unknown potential or infer personality from one experience.",
+        "No fresh original journal, correspondence or underlying research verification performed."
+      ]
+    }
+  ],
+  "scope": "Two complete author-confirmed manuscripts 194-195. Album 20 pages / 198 entries / 195 numbered models plus 3 unnumbered; end flag 0, stable head and tail. No live article body read or old body revision comparison. Unchanged metadata does not establish unchanged body.",
+  "checked_at_utc": "2026-12-10T01:53:27.416608+00:00",
+  "album_coverage": {
+    "pages": 20,
+    "entries": 198,
+    "numbered_models": 195,
+    "unnumbered_entries": 3,
+    "new_models": [
+      194,
+      195
+    ],
+    "old_metadata_compared": 193,
+    "live_article_bodies_read": [],
+    "old_live_bodies_reread": []
+  }
+}

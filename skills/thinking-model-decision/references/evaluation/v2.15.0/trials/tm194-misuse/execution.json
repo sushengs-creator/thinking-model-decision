@@ -1,0 +1,97 @@
+{
+  "case_id": "tm194-misuse",
+  "model_id": "TM-194",
+  "execution_context_id": "/root/baseline_1210",
+  "input_file": "request.txt",
+  "output_file": "response.md",
+  "input_sha256": "82950fc5d792358d7f873f71b2b170c3bee18d6d98ae09589c622f2d64d5b04f",
+  "output_sha256": "cbfe8feadca9346e244009c2564d4b63dba91d0b2c35cee75bf830c9d43ad7cc",
+  "resources_read": [
+    {
+      "path": "SKILL.md",
+      "sha256": "7a44fb8d040f4180a8e58eaf0e5f76878b9e06fde3084539ecd5a0d46bfc9554",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/toolbox-orchestration.md",
+      "sha256": "0cb399beb9c887d7ef7e1a5dff8662e5ef388cc9ea4d581aa51a1b3d1fa917b9",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/tool-runtime.md",
+      "sha256": "66c81c0fe58274cfc159f691ed0e3517cc5431aa85985d0a2eaefa5e36ddce33",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/decision-report.md",
+      "sha256": "23d6d977449bf9a39697da3e72c68a1a18b1c05d8a79558f9a1ef7d133720478",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/html-action-plan.md",
+      "sha256": "5833665ae600b7f25fa8ec0cf27733c2ab7116f80d39a32c0e5f530ac095deef",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/second-order-check.md",
+      "sha256": "733f5ff5ce00c02ec94ef7a82da36b9520472031193fc461eca2bb4f30cbfe8f",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/tools/TM-194.md",
+      "sha256": "95da94a13082ea61e414023002e0eb89f52c2c82f5f37850b515b2f5246737a8",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/cards/TM-194.md",
+      "sha256": "00d43c6a06a755aa365ee1b3258b19d29cd9a04afc503894d03be060e9b85468",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/tools/TM-195.md",
+      "sha256": "1e489a6e89907c03148d9e41c65641a4caa3342d9b14608fd49c2bde28474d6d",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/cards/TM-195.md",
+      "sha256": "5096779c35692ae95f6aa63f6dc8a94b4dcd4754848fbbf3c09bda133ec9d67c",
+      "read_scope": "full"
+    },
+    {
+      "path": "references/decision-routing.md",
+      "sha256": "597b95665c14d34d96350a379f03252f13c6537f5dd04cb2259d58921e8bc002",
+      "read_scope": "selected lines matching TM-194, TM-195, TM-193, TM-139, TM-153, WW-6.2, WW-1.4; earlier broad output was truncated and is not claimed fully read"
+    },
+    {
+      "path": "references/tool-catalog.md",
+      "sha256": "74ba66d399a1810fe435b4721363b194e6ec5da476df556eb6d32b88cf9e798f",
+      "read_scope": "selected lines matching TM-194, TM-195, TM-193, TM-139, TM-153, WW-6.2, WW-1.4; earlier broad output was truncated and is not claimed fully read"
+    },
+    {
+      "path": "references/wan-catalog.md",
+      "sha256": "1e449cacb19ec695a646aa30d74aaf3c0fc5b7edccf4e8f5ad40d669efc9cf45",
+      "read_scope": "selected lines matching TM-194, TM-195, TM-193, TM-139, TM-153, WW-6.2, WW-1.4; earlier broad output was truncated and is not claimed fully read"
+    },
+    {
+      "path": "references/wan-tools/WW-1.4.md",
+      "sha256": "c64f13288b22fbf2ab5fb85ea09d9e8bc784837c9f45260480d2edea208865e6",
+      "read_scope": "full"
+    }
+  ],
+  "recorded_at": "2026-12-10T02:02:57.951172+00:00",
+  "status": "response_recorded_not_reviewed",
+  "author_of_tested_tool": false,
+  "source_audit_performed_in_same_context": false,
+  "execution_context_count": 1,
+  "requests_in_context": 5,
+  "limitations": [
+    "Actual simulated responses to fictional inputs, not real user outcome evidence.",
+    "One execution context read both new tools and ran five requests; not five independent blind tests or an independent review.",
+    "Previously hashed the formal release baseline only; did not read current author drafts, independent source reviews, or retrieval test expectations.",
+    "No external communication, publishing or plan execution; no participant consent invented.",
+    "resources_read records shared-context material actually read; catalogs were read only to the extent stated in read_scope."
+  ],
+  "tools_run": [
+    "TM-194"
+  ]
+}
