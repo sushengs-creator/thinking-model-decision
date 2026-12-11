@@ -1,0 +1,131 @@
+{
+  "version": "2.16.0",
+  "records": [
+    {
+      "model_id": "TM-196",
+      "archive_path": "references/user-models/TM-196.md",
+      "sha256": "a33a20d0563a7ad84e8147916b6f40f8e6a184abb305490bfb15756c265c7873",
+      "title": "思维模型196：5W1H分析法——大家都在说“不是我的问题”，到底卡在哪一步？",
+      "source_label": "author_confirmed_manuscript_publication_body_not_compared",
+      "source_kind": "author_confirmed_manuscript_publication_body_not_compared",
+      "source_sha256": "a33a20d0563a7ad84e8147916b6f40f8e6a184abb305490bfb15756c265c7873",
+      "source_bytes": 10912,
+      "source_unicode_codepoints": 4201,
+      "archived_at_utc": "2026-12-11T02:52:26.535405+00:00",
+      "archive_timestamp_basis": "byte-exact local archival copy made this run; not the original publication time",
+      "archive_verified_at_utc": "2026-12-11T02:53:57.508302+00:00",
+      "album_entry": {
+        "title": "思维模型196：5W1H分析法 ——大家都在说「这不是我的问题」，那到底卡在哪一步？",
+        "url": "http://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650061078&idx=2&sn=0134c8d82652942491f3c3b44774b85a&chksm=beabe0e589dc69f38ff4c9b3bef6e780a2be90db70aa4728464f9c0322cbb8225d5c34029a3b#rd",
+        "msgid": "2650061078",
+        "itemidx": "2",
+        "create_time": "1796905175",
+        "model_number": 196,
+        "published_time_album_china": "2026-12-10T20:19:35+08:00"
+      },
+      "title_normalization": "strip Markdown heading prefix and ECMAScript whitespace only",
+      "normalized_title_matches_album": false,
+      "title_difference": "Author manuscript says 大家都在说“不是我的问题”，到底卡在哪一步？; album title says 大家都在说「这不是我的问题」，那到底卡在哪一步？ and adds a space before the dash. Published body equivalence is not established.",
+      "confirmation_scope": {
+        "method": "saved_final_production_confirmation_records_bound_to_exact_source_sha256_and_matching_production_zip",
+        "confirmation_date": "2026-12-10",
+        "confirmation_date_basis": "final source and production records local modification timestamps; original chat confirmation not independently reopened",
+        "confirmation_record_sha256": "bd93c5cf6a85f377e0d40f8b3f48831bf4bef0b1ce62d68e8c9f8dee4c1faaf9",
+        "second_confirmation_record_sha256": "8e7b7bdbb921ad99b418def5f81c5f75e2dd071511986123940708dbc299338c",
+        "source_hash_matches_confirmation_record": true,
+        "original_confirmed_attachment_compared": false,
+        "original_chat_confirmation_independently_read": false,
+        "not_a_publication_body_comparison": true
+      },
+      "text_completeness": {
+        "model_number": 196,
+        "archive_card_fields": [
+          "一句话定义",
+          "来源",
+          "核心机制",
+          "解决什么问题",
+          "调用提醒",
+          "边界"
+        ],
+        "archive_card_fields_all_nonempty": true,
+        "archive_card_format": "six bold field labels in Markdown paragraphs",
+        "markdown_table_count": 1,
+        "markdown_table_read_in_full": true,
+        "blockquote_count": 0,
+        "series_footer_and_closing_paragraph_present": true,
+        "author_package_zip_manuscript_bytes_identical": true
+      },
+      "text_fingerprints": {
+        "normalization_spec": {
+          "whitespace_removed_codepoints": "U+0009-000D, U+0020, U+00A0, U+1680, U+2000-200A, U+2028, U+2029, U+202F, U+205F, U+3000, U+FEFF",
+          "unicode_normalization": "none",
+          "fnv_algorithm": "FNV-1a32 over unsigned UTF-16 code units; initialize 2166136261; h=((h XOR unit)*16777619) modulo 2^32. Non-BMP symbols produce two surrogate code units.",
+          "derived_plain_text_rule_version": "minimal-markdown-text-v2; table syntax retained"
+        },
+        "normalized_markdown": {
+          "scope": "Full archived Markdown, ECMAScript whitespace stripped only",
+          "fnv1a32_utf16_code_units_hex": "c6f4a253",
+          "normalized_unicode_codepoints": 3814,
+          "normalized_utf16_code_units": 3815,
+          "normalized_utf8_sha256": "574eaf5340ab498aafeeed6ea3649f260aa39690d919c0872226b5d9bd9d8180"
+        },
+        "derived_plain_text": {
+          "scope": "Remove heading markers, leading blockquote marker, ** and standalone ---; retain table syntax, punctuation; strip ECMAScript whitespace",
+          "fnv1a32_utf16_code_units_hex": "3d8c7d89",
+          "normalized_unicode_codepoints": 3702,
+          "normalized_utf16_code_units": 3703,
+          "normalized_utf8_sha256": "d58f351a28ecca85e7b5f74d1a39a12514f9823eb1156477065d3e6fc219165b"
+        },
+        "comparison_with_published_page": "Not performed; these are local author-text fingerprints only."
+      },
+      "media_scope": {
+        "inline_image_references_in_author_markdown": 0,
+        "supplementary_package_images_present": 7,
+        "media_visually_inspected": false,
+        "media_text_read": false,
+        "necessary_media_missing": "No missing dependency identified for deriving the textual six-question tool: mechanisms, table, examples and boundaries are fully written in Markdown. Publication-only media additions cannot be checked without a live body read.",
+        "images_copied_with_text_archive": false
+      },
+      "source_boundaries": {
+        "published_body_reread_this_run": false,
+        "published_body_matches_manuscript_verified": false,
+        "underlying_research_reaudited": false,
+        "all_text_read": true,
+        "original_text_rewritten": false,
+        "targeted_kipling_erratum_checked_by_maintainer": true
+      },
+      "derivation_limits": [
+        "The frozen author archive card incorrectly states Kipling's poem omitted Why. Existing editorial review and a targeted live check by the release maintainer at Project Gutenberg #2781 confirm the stanza includes Why. Preserve the archival manuscript byte-exact and explicitly exclude that historical claim from derived cards/runtime.",
+        "Six questions are task-dependent directions, not mandatory sequential interrogation. The ASQ Who=discoverer / How=extent / Why=reason to address wording is specific to problem definition; not the only meaning of 5W1H.",
+        "Discovery time/place/person do not establish occurrence time/place/cause or responsibility; unknown is not absence; majority agreement does not replace evidence.",
+        "The full order timeline, actual delay or penalty and liability in the rider anecdote remain unknown in the author source. Do not infer them.",
+        "No comparison with the live WeChat article body was performed. Underlying research was not broadly re-audited; only the Kipling stanza correction was checked live by the release maintainer. Seven production images were checked for ZIP/external byte identity and dimensions only, not visually or by OCR."
+      ],
+      "id": "TM-196",
+      "targeted_source_correction_check": {
+        "performed_by": "release_maintainer_root",
+        "checked_at_utc": "2026-12-11T02:56:53.383950+00:00",
+        "url": "https://www.gutenberg.org/files/2781/2781-h/2781-h.htm",
+        "read_scope": "Full page retrieved and poem stanza located at returned lines 404-407; the six names include Why.",
+        "finding": "Kipling stanza lists What, Where, When, How, Why and Who; the author manuscript claim that Why is absent is contradicted.",
+        "reviewer_independently_opened_web_source": false,
+        "evidence_received_from_maintainer": true,
+        "other_underlying_research_reaudited": false
+      }
+    }
+  ],
+  "scope": "One complete author-confirmed manuscript recovered and read in full. Album scan covers 20 pages, 199 entries, 196 numbered models and 3 unnumbered entries; 195 old article metadata entries compared, no live old or new article bodies read.",
+  "checked_at_utc": "2026-12-11T02:53:57.508302+00:00",
+  "album_coverage": {
+    "pages": 20,
+    "entries": 199,
+    "numbered_models": 196,
+    "unnumbered_entries": 3,
+    "new_models": [
+      196
+    ],
+    "old_metadata_compared": 195,
+    "live_article_bodies_read": [],
+    "old_live_bodies_reread": []
+  }
+}

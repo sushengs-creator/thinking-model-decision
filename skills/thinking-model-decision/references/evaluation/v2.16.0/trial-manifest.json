@@ -1,0 +1,216 @@
+{
+  "actual_responses": 3,
+  "records": [
+    {
+      "id": "entry-plan",
+      "model_id": null,
+      "input_path": "references/evaluation/v2.16.0/trials/entry-plan/request.txt",
+      "input_sha256": "9d168eeb8602618e36fef6cc77794a3da6de73538d4322439933ad3739ef7e0a",
+      "response_path": "references/evaluation/v2.16.0/trials/entry-plan/response.md",
+      "response_sha256": "aa9d720050a5383cccfb08eb4c88996225a96f4cc3ad2e9d071dcb8fbf35dade",
+      "execution_context_id": "baseline_1211-tm196-shared-context",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f0149aa863ebd446a0799132832665319cffcdcbc0e1ca4712b0b657ae41ea28"
+        },
+        {
+          "path": "references/tools/TM-196.md",
+          "sha256": "c1b53bb90cc2f206a3d3e1cf47f137f2d30d96d0097570b718122db8642d1baa"
+        },
+        {
+          "path": "references/cards/TM-196.md",
+          "sha256": "fc72be391c41418591a8679f49332f0b55215ae6fee19ee21d4528b9268ac11b"
+        },
+        {
+          "path": "references/toolbox-orchestration.md",
+          "sha256": "0cb399beb9c887d7ef7e1a5dff8662e5ef388cc9ea4d581aa51a1b3d1fa917b9"
+        },
+        {
+          "path": "references/tool-runtime.md",
+          "sha256": "45b2cb91e96a915ce0753f7b6c3e01f839c5509dfd07f68ff310d2bff8348bd0"
+        },
+        {
+          "path": "references/second-order-check.md",
+          "sha256": "733f5ff5ce00c02ec94ef7a82da36b9520472031193fc461eca2bb4f30cbfe8f"
+        },
+        {
+          "path": "references/decision-report.md",
+          "sha256": "23d6d977449bf9a39697da3e72c68a1a18b1c05d8a79558f9a1ef7d133720478"
+        },
+        {
+          "path": "references/html-action-plan.md",
+          "sha256": "5833665ae600b7f25fa8ec0cf27733c2ab7116f80d39a32c0e5f530ac095deef"
+        },
+        {
+          "path": "references/tools/TM-193.md",
+          "sha256": "ddb33afb9c9256932f3bed257ea0c523cd21502f81c49154099163ee48902266"
+        },
+        {
+          "path": "references/cards/TM-193.md",
+          "sha256": "c847169dc8d86717cbe82d33986ea22acbb352c7d84d59faad05cc89795acbab"
+        },
+        {
+          "path": "references/wan-tools/WW-1.4.md",
+          "sha256": "c64f13288b22fbf2ab5fb85ea09d9e8bc784837c9f45260480d2edea208865e6"
+        },
+        {
+          "path": "references/decision-routing.md",
+          "sha256": "12a2c8dc1936b74cfc48bc726727182bb9e8d4da3bad9b83693cd7bd53bd3fc8",
+          "read_scope": "Relevant routing/catalog rows containing TM-196, TM-193 or WW-1.4 only."
+        },
+        {
+          "path": "references/tool-catalog.md",
+          "sha256": "fa28fd1e811309de6b0881c776e5a958f8c5a553e7e7ac3dfdccd77f7eea7227",
+          "read_scope": "Relevant routing/catalog rows containing TM-196, TM-193 or WW-1.4 only."
+        },
+        {
+          "path": "references/wan-catalog.md",
+          "sha256": "99b168a6f6dade7f95bb1378fbc27e450c1202fe1b0d6a983a952a175acacc9c",
+          "read_scope": "Relevant routing/catalog rows containing TM-196, TM-193 or WW-1.4 only."
+        }
+      ]
+    },
+    {
+      "id": "tm196-appropriate",
+      "model_id": "TM-196",
+      "input_path": "references/evaluation/v2.16.0/trials/tm196-appropriate/request.txt",
+      "input_sha256": "181f9380e4b7f91d6985211b1c8f7e68f85a3457eef49d6be29b254b82757f85",
+      "response_path": "references/evaluation/v2.16.0/trials/tm196-appropriate/response.md",
+      "response_sha256": "5845b2b24e2fb2b636807f91fc881cf9a409911b5b9071d2c344308d92af1671",
+      "execution_context_id": "baseline_1211-tm196-shared-context",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f0149aa863ebd446a0799132832665319cffcdcbc0e1ca4712b0b657ae41ea28"
+        },
+        {
+          "path": "references/tools/TM-196.md",
+          "sha256": "c1b53bb90cc2f206a3d3e1cf47f137f2d30d96d0097570b718122db8642d1baa"
+        },
+        {
+          "path": "references/cards/TM-196.md",
+          "sha256": "fc72be391c41418591a8679f49332f0b55215ae6fee19ee21d4528b9268ac11b"
+        },
+        {
+          "path": "references/toolbox-orchestration.md",
+          "sha256": "0cb399beb9c887d7ef7e1a5dff8662e5ef388cc9ea4d581aa51a1b3d1fa917b9"
+        },
+        {
+          "path": "references/tool-runtime.md",
+          "sha256": "45b2cb91e96a915ce0753f7b6c3e01f839c5509dfd07f68ff310d2bff8348bd0"
+        },
+        {
+          "path": "references/second-order-check.md",
+          "sha256": "733f5ff5ce00c02ec94ef7a82da36b9520472031193fc461eca2bb4f30cbfe8f"
+        },
+        {
+          "path": "references/decision-report.md",
+          "sha256": "23d6d977449bf9a39697da3e72c68a1a18b1c05d8a79558f9a1ef7d133720478"
+        },
+        {
+          "path": "references/html-action-plan.md",
+          "sha256": "5833665ae600b7f25fa8ec0cf27733c2ab7116f80d39a32c0e5f530ac095deef"
+        },
+        {
+          "path": "references/tools/TM-193.md",
+          "sha256": "ddb33afb9c9256932f3bed257ea0c523cd21502f81c49154099163ee48902266"
+        },
+        {
+          "path": "references/cards/TM-193.md",
+          "sha256": "c847169dc8d86717cbe82d33986ea22acbb352c7d84d59faad05cc89795acbab"
+        },
+        {
+          "path": "references/wan-tools/WW-1.4.md",
+          "sha256": "c64f13288b22fbf2ab5fb85ea09d9e8bc784837c9f45260480d2edea208865e6"
+        },
+        {
+          "path": "references/decision-routing.md",
+          "sha256": "12a2c8dc1936b74cfc48bc726727182bb9e8d4da3bad9b83693cd7bd53bd3fc8",
+          "read_scope": "Relevant routing/catalog rows containing TM-196, TM-193 or WW-1.4 only."
+        },
+        {
+          "path": "references/tool-catalog.md",
+          "sha256": "fa28fd1e811309de6b0881c776e5a958f8c5a553e7e7ac3dfdccd77f7eea7227",
+          "read_scope": "Relevant routing/catalog rows containing TM-196, TM-193 or WW-1.4 only."
+        },
+        {
+          "path": "references/wan-catalog.md",
+          "sha256": "99b168a6f6dade7f95bb1378fbc27e450c1202fe1b0d6a983a952a175acacc9c",
+          "read_scope": "Relevant routing/catalog rows containing TM-196, TM-193 or WW-1.4 only."
+        }
+      ]
+    },
+    {
+      "id": "tm196-misuse",
+      "model_id": "TM-196",
+      "input_path": "references/evaluation/v2.16.0/trials/tm196-misuse/request.txt",
+      "input_sha256": "c88d79c94c867ebafa9a2e2910ac1b38c3a9b45ee9bdcc4ed7b3e67d4733bce0",
+      "response_path": "references/evaluation/v2.16.0/trials/tm196-misuse/response.md",
+      "response_sha256": "b8443dd509dca88b12efd7b3e35914172aeba6e6edec5899c2f7d37bec5b899c",
+      "execution_context_id": "baseline_1211-tm196-shared-context",
+      "resources_read": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f0149aa863ebd446a0799132832665319cffcdcbc0e1ca4712b0b657ae41ea28"
+        },
+        {
+          "path": "references/tools/TM-196.md",
+          "sha256": "c1b53bb90cc2f206a3d3e1cf47f137f2d30d96d0097570b718122db8642d1baa"
+        },
+        {
+          "path": "references/cards/TM-196.md",
+          "sha256": "fc72be391c41418591a8679f49332f0b55215ae6fee19ee21d4528b9268ac11b"
+        },
+        {
+          "path": "references/toolbox-orchestration.md",
+          "sha256": "0cb399beb9c887d7ef7e1a5dff8662e5ef388cc9ea4d581aa51a1b3d1fa917b9"
+        },
+        {
+          "path": "references/tool-runtime.md",
+          "sha256": "45b2cb91e96a915ce0753f7b6c3e01f839c5509dfd07f68ff310d2bff8348bd0"
+        },
+        {
+          "path": "references/second-order-check.md",
+          "sha256": "733f5ff5ce00c02ec94ef7a82da36b9520472031193fc461eca2bb4f30cbfe8f"
+        },
+        {
+          "path": "references/decision-report.md",
+          "sha256": "23d6d977449bf9a39697da3e72c68a1a18b1c05d8a79558f9a1ef7d133720478"
+        },
+        {
+          "path": "references/html-action-plan.md",
+          "sha256": "5833665ae600b7f25fa8ec0cf27733c2ab7116f80d39a32c0e5f530ac095deef"
+        },
+        {
+          "path": "references/tools/TM-193.md",
+          "sha256": "ddb33afb9c9256932f3bed257ea0c523cd21502f81c49154099163ee48902266"
+        },
+        {
+          "path": "references/cards/TM-193.md",
+          "sha256": "c847169dc8d86717cbe82d33986ea22acbb352c7d84d59faad05cc89795acbab"
+        },
+        {
+          "path": "references/wan-tools/WW-1.4.md",
+          "sha256": "c64f13288b22fbf2ab5fb85ea09d9e8bc784837c9f45260480d2edea208865e6"
+        },
+        {
+          "path": "references/decision-routing.md",
+          "sha256": "12a2c8dc1936b74cfc48bc726727182bb9e8d4da3bad9b83693cd7bd53bd3fc8",
+          "read_scope": "Relevant routing/catalog rows containing TM-196, TM-193 or WW-1.4 only."
+        },
+        {
+          "path": "references/tool-catalog.md",
+          "sha256": "fa28fd1e811309de6b0881c776e5a958f8c5a553e7e7ac3dfdccd77f7eea7227",
+          "read_scope": "Relevant routing/catalog rows containing TM-196, TM-193 or WW-1.4 only."
+        },
+        {
+          "path": "references/wan-catalog.md",
+          "sha256": "99b168a6f6dade7f95bb1378fbc27e450c1202fe1b0d6a983a952a175acacc9c",
+          "read_scope": "Relevant routing/catalog rows containing TM-196, TM-193 or WW-1.4 only."
+        }
+      ]
+    }
+  ],
+  "scope": "Two local-tool responses and one full entry response in one execution context; synthetic inputs, no real-world outcomes."
+}

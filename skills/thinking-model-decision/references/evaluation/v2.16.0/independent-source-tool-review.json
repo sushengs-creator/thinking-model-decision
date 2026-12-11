@@ -1,0 +1,256 @@
+{
+  "reviewer_context_id": "/root/source_196",
+  "author_context_id": "/root/author_196",
+  "reviewer_is_source_tool_author": false,
+  "reviewer_was_source_recovery_auditor": true,
+  "reviewer_is_behavior_executor": false,
+  "reviewed_at": "2026-12-11T03:00:40.404844+00:00",
+  "candidate_version": "2.16.0",
+  "candidate_revision": 321,
+  "verdict": "pass_with_limits",
+  "blocking_findings": [],
+  "source_hash_bindings_match": {
+    "TM-196_archive_equals_candidate": true,
+    "TM-196_user_index_source": true,
+    "TM-196_user_index_content": true,
+    "TM-196_card_source": true,
+    "TM-196_user_index_card": true,
+    "TM-196_runtime_source": true,
+    "TM-196_runtime_card": true,
+    "TM-196_runtime_file": true,
+    "TM-196_source_manifest": true,
+    "TM-196_source_fingerprints": true,
+    "TM-196_candidate_card_equals_read_draft": true,
+    "TM-196_candidate_runtime_equals_read_draft": true,
+    "TM-196_routing_equals_read_draft": true,
+    "TM-196_runtime_metadata_equals_read_draft": true,
+    "TM-196_short_name_normalized": true,
+    "TM-196_top_level_search_terms_populated": true
+  },
+  "records": [
+    {
+      "id": "TM-196",
+      "model_id": "TM-196",
+      "verdict": "pass_with_limits",
+      "source_sha256": "a33a20d0563a7ad84e8147916b6f40f8e6a184abb305490bfb15756c265c7873",
+      "card_sha256": "fc72be391c41418591a8679f49332f0b55215ae6fee19ee21d4528b9268ac11b",
+      "runtime_sha256": "c1b53bb90cc2f206a3d3e1cf47f137f2d30d96d0097570b718122db8642d1baa",
+      "source_hash_bindings_match": {
+        "archive_equals_candidate": true,
+        "user_index_source": true,
+        "user_index_content": true,
+        "card_source": true,
+        "user_index_card": true,
+        "runtime_source": true,
+        "runtime_card": true,
+        "runtime_file": true,
+        "source_manifest": true,
+        "source_fingerprints": true,
+        "candidate_card_equals_read_draft": true,
+        "candidate_runtime_equals_read_draft": true,
+        "routing_equals_read_draft": true,
+        "runtime_metadata_equals_read_draft": true,
+        "short_name_normalized": true,
+        "top_level_search_terms_populated": true
+      },
+      "independent_fingerprint_recalculation": {
+        "normalized_markdown": {
+          "fnv1a32_utf16_code_units_hex": "c6f4a253",
+          "normalized_unicode_codepoints": 3814,
+          "normalized_utf16_code_units": 3815,
+          "normalized_utf8_sha256": "574eaf5340ab498aafeeed6ea3649f260aa39690d919c0872226b5d9bd9d8180"
+        },
+        "derived_plain_text": {
+          "fnv1a32_utf16_code_units_hex": "3d8c7d89",
+          "normalized_unicode_codepoints": 3702,
+          "normalized_utf16_code_units": 3703,
+          "normalized_utf8_sha256": "d58f351a28ecca85e7b5f74d1a39a12514f9823eb1156477065d3e6fc219165b"
+        }
+      },
+      "findings": [
+        {
+          "area": "source mechanism",
+          "result": "pass",
+          "observation": "Six question directions are adapted to task; ASQ discoverer/extent/reason-to-address wording is scoped to problem definition. Actual event, expected/actual difference and evidence state precede attribution. Discovery is separated from occurrence and responsibility; unknown is separated from absence."
+        },
+        {
+          "area": "operational product",
+          "result": "pass",
+          "observation": "Produces one bounded event description, decision-relevant known/disputed/unknown information, a next evidence check with materials, authorization/acceptance and review timing, plus conditional handoffs. No mandatory six-question interrogation or demand to fill all cells; urgent protection need not wait."
+        },
+        {
+          "area": "known archival error",
+          "result": "pass_with_limits",
+          "observation": "Kipling historical assertion is preserved only in byte-exact source archive and explicitly excluded from operational teaching. Candidate source review attributes the narrow live Gutenberg check to maintainer; reviewer did not independently reopen it. Archived title differs from album, live WeChat body equivalence not claimed."
+        },
+        {
+          "area": "related mechanisms",
+          "result": "pass",
+          "observation": "TM-108 meaning/acceptance distinction, TM-151 nonautomatic causal investigation, TM-183 competing hypotheses, WW-3.3 causal granularity and WW-7.8 validated checklist maintenance agree with the complete packaged resources independently read. Handoffs conditional, not all tools automatically stacked."
+        },
+        {
+          "area": "author versus execution evidence",
+          "result": "pass",
+          "observation": "Fictional reading-club example is labeled unexecuted; source review is labeled author commentary, not independent evaluation. Runtime source_checked and empty trial/review arrays remain honest pending actual trials."
+        }
+      ],
+      "limits": [
+        "Behavioral trials not executed or reviewed in this source/tool pass.",
+        "No live WeChat article body or media visual review. Broad underlying research not re-audited; maintainer only rechecked the Kipling stanza.",
+        "Original source preserved; known archival historical error explicitly excluded from derived operational claims."
+      ]
+    }
+  ],
+  "routing_findings": [
+    "Everyday symptoms expose the tool without requiring model vocabulary.",
+    "One focal missing fact per turn; existing details reused, six directions not a compulsory question sequence.",
+    "Discovery/occurrence and unknown/absence boundaries persist through routing and conditional handoffs.",
+    "User-index short name is normalized and top-level search terms contain the drafted natural-language triggers."
+  ],
+  "registration_state": {
+    "models": 196,
+    "cards": 196,
+    "wan_tools": 100,
+    "runtime_count": 196,
+    "tool_index_version": "2.16.0",
+    "new_card_statuses": {
+      "TM-196": "source_reviewed"
+    },
+    "new_runtime_statuses": {
+      "TM-196": "source_checked"
+    },
+    "new_trial_records_empty": true,
+    "release_validation": {
+      "status": "pending",
+      "version": "2.16.0",
+      "revision": 321,
+      "valid_for_current_revision": false
+    }
+  },
+  "resources": [
+    {
+      "path": "references/user-models/TM-196.md",
+      "sha256": "a33a20d0563a7ad84e8147916b6f40f8e6a184abb305490bfb15756c265c7873",
+      "read_scope": "full frozen author manuscript, card, table and ending; candidate verified byte-exact"
+    },
+    {
+      "path": "references/cards/TM-196.md",
+      "sha256": "fc72be391c41418591a8679f49332f0b55215ae6fee19ee21d4528b9268ac11b",
+      "read_scope": "full text; candidate byte-identical to independently read draft"
+    },
+    {
+      "path": "references/tools/TM-196.md",
+      "sha256": "c1b53bb90cc2f206a3d3e1cf47f137f2d30d96d0097570b718122db8642d1baa",
+      "read_scope": "full text; candidate byte-identical to independently read draft"
+    },
+    {
+      "path": "references/validation/TM-196-source-review.md",
+      "sha256": "0bfc5e556138f14147c1daf9808d0d82463ffa9f5001782997218c951045f554",
+      "read_scope": "full candidate text including maintainer targeted historical correction"
+    },
+    {
+      "path": "references/cards/TM-108.md",
+      "sha256": "59e99e42bd7154506d9deba957a7c57cbd74366721f8dda1fe501dc93b123e6a",
+      "read_scope": "full text; no reread of its complete original article"
+    },
+    {
+      "path": "references/tools/TM-108.md",
+      "sha256": "baa2fc615380e9fd5d0d8530c0c0b69b128c2b2cc400542d340aa88afde216c1",
+      "read_scope": "full text; no reread of its complete original article"
+    },
+    {
+      "path": "references/cards/TM-151.md",
+      "sha256": "3be29e84f77ceacbecf5234522af53bb93f7307019b5770448a185452cfb1239",
+      "read_scope": "full text; no reread of its complete original article"
+    },
+    {
+      "path": "references/tools/TM-151.md",
+      "sha256": "0f3dd384629cf49a807a8f3c4db2290f3bed8e2eff910f1b993a7f276d28c53b",
+      "read_scope": "full text; no reread of its complete original article"
+    },
+    {
+      "path": "references/cards/TM-183.md",
+      "sha256": "b7f6f26c6c66511c431ce0ad113543d7dad0b6e17c7205cb4ecea1b1214982ec",
+      "read_scope": "full text; no reread of its complete original article"
+    },
+    {
+      "path": "references/tools/TM-183.md",
+      "sha256": "87e9ec0fcdb8f647bde50cce3f1760012becd8229a256f65f85d7fb2d713c5a3",
+      "read_scope": "full text; no reread of its complete original article"
+    },
+    {
+      "path": "references/wan-tools/WW-3.3.md",
+      "sha256": "5425dbb23486cabcf040c4208e285c22543f128d9cddde9f92972475379113b4",
+      "read_scope": "full packaged snapshot; original course not re-audited"
+    },
+    {
+      "path": "references/wan-tools/WW-7.8.md",
+      "sha256": "54cf40096299f034e6cce0d18b26dfe6afda420b24cb35fa96ff7d2490e085ae",
+      "read_scope": "full packaged snapshot; original course not re-audited"
+    },
+    {
+      "path": "references/decision-routing.md",
+      "sha256": "12a2c8dc1936b74cfc48bc726727182bb9e8d4da3bad9b83693cd7bd53bd3fc8",
+      "read_scope": "TM-196 additions and adjacent entries only"
+    },
+    {
+      "path": "references/questioning-toolkit.md",
+      "sha256": "b3028ec35dc1e662ba58c0ac42f1ba9e5cf668cf5462e19e09e5ab620dc78ef2",
+      "read_scope": "TM-196 additions and adjacent entries only"
+    },
+    {
+      "path": "references/model-relations.md",
+      "sha256": "c0e1aabdc237ae44c3214907eb9e6c87655e490925fda135f06fd2f782781906",
+      "read_scope": "TM-196 additions and adjacent entries only"
+    },
+    {
+      "path": "references/relation-catalog.md",
+      "sha256": "bde6c73ae47a10248a1fbad5582be6e77ad9517d81aedd4277bc5a2fb6f4e26f",
+      "read_scope": "TM-196 additions and adjacent entries only"
+    },
+    {
+      "path": "references/tool-catalog.md",
+      "sha256": "fa28fd1e811309de6b0881c776e5a958f8c5a553e7e7ac3dfdccd77f7eea7227",
+      "read_scope": "TM-196 additions and adjacent entries only"
+    },
+    {
+      "path": "references/user-catalog.md",
+      "sha256": "4414a3fc2d43545825dedbfc29faf6c8aa4acc47384c42d9178ab472e069b8fd",
+      "read_scope": "TM-196 additions and adjacent entries only"
+    },
+    {
+      "path": "references/user-index.json",
+      "sha256": "822152bb4dc68eba1c9f0e754298db69144716c6b425c9bbbb9e363f2e208696",
+      "read_scope": "TM-196 full metadata objects, provenance and hashes; version/count/pending release state; complete new source manifest"
+    },
+    {
+      "path": "references/tool-index.json",
+      "sha256": "3d4d88aa4c041cdc7995fbd0349124dcf1ddf7a74e4f58fc79a390cefb2f142c",
+      "read_scope": "TM-196 full metadata objects, provenance and hashes; version/count/pending release state; complete new source manifest"
+    },
+    {
+      "path": "references/library-state.json",
+      "sha256": "968d21d438046e5532daafd0c2b4e8a50cb5229f783f53d342c0ed64913a2dbb",
+      "read_scope": "TM-196 full metadata objects, provenance and hashes; version/count/pending release state; complete new source manifest"
+    },
+    {
+      "path": "references/evaluation/v2.16.0/source-manifest.json",
+      "sha256": "d2481dfb0ea63730ec1c422f2853cfe25f3ac855f19844ed411eaa2af43f98c7",
+      "read_scope": "TM-196 full metadata objects, provenance and hashes; version/count/pending release state; complete new source manifest"
+    }
+  ],
+  "limits": [
+    "This review checks source/tool and affected route fidelity; it does not validate actual behavior or real-world outcomes.",
+    "Complete author-confirmed manuscript was read; published title differs and no WeChat body comparison was available.",
+    "Private production evidence remains in private receipts; this public record contains no personal filesystem paths or cases.",
+    "GitHub, ZIP and three authorized local targets require publisher readback after release."
+  ],
+  "scope": {
+    "candidate_modified": false,
+    "formal_targets_modified": false,
+    "network_or_browser_used_by_this_reviewer": false,
+    "targeted_history_live_check_by_maintainer": true,
+    "behavior_trials_reviewed": false,
+    "public_readme_reviewed": false
+  }
+}

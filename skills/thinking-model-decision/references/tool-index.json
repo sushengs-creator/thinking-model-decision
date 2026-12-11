@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "2.15.0",
+  "version": "2.16.0",
   "scope": "192 TM runtime tools plus100 WW source entries; provenance, simulations and real outcomes are distinct.",
   "tools": [
     {
@@ -6918,6 +6918,52 @@
       "card_sha256": "5096779c35692ae95f6aa63f6dc8a94b4dcd4754848fbbf3c09bda133ec9d67c",
       "runtime_path": "references/tools/TM-195.md",
       "runtime_sha256": "1e489a6e89907c03148d9e41c65641a4caa3342d9b14608fd49c2bde28474d6d"
+    },
+    {
+      "id": "TM-196",
+      "name": "5W1H分析法",
+      "task": "将不同说法限定到同一事件，用与任务相配的六类问题分开偏差、发现点、影响、处理理由和证据状态，形成下一项核查并交接因果调查或执行安排",
+      "roles": [
+        "澄清",
+        "证据",
+        "执行"
+      ],
+      "signals": [
+        "5W1H分析法",
+        "5W1H",
+        "六问",
+        "大家都说不是我的问题",
+        "每个人讲的不是同一件事",
+        "客户总说交付慢但说不清哪一次",
+        "开会各说各话不知道先查什么",
+        "系统显示完成但实际没收到",
+        "发现时间是不是出错时间",
+        "没有证据就能说没发生吗",
+        "六个问题填完能认定谁负责吗",
+        "下周谁做怎样做做到什么标准",
+        "问题界定",
+        "约定与实际差异",
+        "发现者与责任人",
+        "已知分歧和未知"
+      ],
+      "output": "同一事件的约定与实际偏差、六向关键信息及证据状态、分歧与未知、一项核查的材料/承接/权限/回看安排及后续分支",
+      "runtime_status": "sample_trials_reviewed",
+      "trial_records": [
+        "references/evaluation/v2.16.0/trials/tm196-appropriate/response.md",
+        "references/evaluation/v2.16.0/trials/tm196-misuse/response.md"
+      ],
+      "review_records": [
+        "references/evaluation/v2.16.0/independent-review.json"
+      ],
+      "source_review_records": [
+        "references/validation/TM-196-source-review.md"
+      ],
+      "source_path": "references/user-models/TM-196.md",
+      "source_sha256": "a33a20d0563a7ad84e8147916b6f40f8e6a184abb305490bfb15756c265c7873",
+      "card_path": "references/cards/TM-196.md",
+      "card_sha256": "fc72be391c41418591a8679f49332f0b55215ae6fee19ee21d4528b9268ac11b",
+      "runtime_path": "references/tools/TM-196.md",
+      "runtime_sha256": "c1b53bb90cc2f206a3d3e1cf47f137f2d30d96d0097570b718122db8642d1baa"
     }
   ]
 }

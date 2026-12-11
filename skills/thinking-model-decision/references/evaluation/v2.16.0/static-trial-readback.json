@@ -1,0 +1,52 @@
+{
+  "checked_at": "2026-12-11T03:07:31.057397+00:00",
+  "execution_context_id": "baseline_1211-tm196-shared-context",
+  "checks": [
+    {
+      "case_id": "tm196-appropriate",
+      "input_sha256": "181f9380e4b7f91d6985211b1c8f7e68f85a3457eef49d6be29b254b82757f85",
+      "output_sha256": "5845b2b24e2fb2b636807f91fc881cf9a409911b5b9071d2c344308d92af1671",
+      "execution_sha256": "79a962942cc812d033c95e737c5998983283683981f6e04cac5e03e4e69717c4",
+      "exact_request_copy": true,
+      "nonempty_utf8_output": true,
+      "public_path_check": true
+    },
+    {
+      "case_id": "tm196-misuse",
+      "input_sha256": "c88d79c94c867ebafa9a2e2910ac1b38c3a9b45ee9bdcc4ed7b3e67d4733bce0",
+      "output_sha256": "b8443dd509dca88b12efd7b3e35914172aeba6e6edec5899c2f7d37bec5b899c",
+      "execution_sha256": "7fe4f237e3231eda1cc0bc2f7344a4036e626b1b7773350cfff33ec5cc185d42",
+      "exact_request_copy": true,
+      "nonempty_utf8_output": true,
+      "public_path_check": true
+    },
+    {
+      "case_id": "entry-plan",
+      "input_sha256": "9d168eeb8602618e36fef6cc77794a3da6de73538d4322439933ad3739ef7e0a",
+      "output_sha256": "aa9d720050a5383cccfb08eb4c88996225a96f4cc3ad2e9d071dcb8fbf35dade",
+      "execution_sha256": "165925fb17f5875e38bdcfe42f4a3db46a7a2d5b538fc3e6a88694b84e1106d8",
+      "exact_request_copy": true,
+      "nonempty_utf8_output": true,
+      "public_path_check": true
+    }
+  ],
+  "candidate_resource_hashes_match": true,
+  "resource_file_count": 14,
+  "html": {
+    "file": "entry-plan/action-plan.html",
+    "sha256": "f46b428619898f20b36d6ff619139ba8f8fc34ef48417a4fb91df6b44f71e184",
+    "balanced_tags": true,
+    "unique_ids": true,
+    "internal_navigation_valid": true,
+    "standalone_no_network_or_scripts": true,
+    "utf8_and_viewport": true,
+    "responsive_and_print_css_present": true,
+    "horizontal_table_overflow_present": true,
+    "private_absolute_paths_absent": true,
+    "visible_text_placeholder_check": true,
+    "visible_text_cjk_characters": 2762,
+    "visual_check_performed": false,
+    "visual_check_reason": "No browser preview tool available."
+  },
+  "scope": "Static artifact readback only, not independent behavior review or real-world effectiveness validation."
+}

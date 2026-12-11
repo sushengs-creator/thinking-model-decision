@@ -1,0 +1,442 @@
+{
+  "version": "2.16.0",
+  "check_date": "2026-12-11",
+  "run_id": "20261211T030925812755Z",
+  "scope": "Current source/index integrity and lexical retrieval only; no suitability probability or real-world validation",
+  "checks": [
+    {
+      "exit_code": 0,
+      "name": "library_validate",
+      "output": {
+        "ok": true,
+        "partial_fixture_mode": false,
+        "version": "2.16.0",
+        "revision": 322,
+        "counts": {
+          "user_models": 196,
+          "wan_tools": 100,
+          "cards": 196,
+          "card_statuses": {
+            "source_reviewed": 150,
+            "sample_reviewed": 8,
+            "behavior_checked": 38
+          },
+          "content_statuses": {
+            "source_archived": 196,
+            "existing_skill_snapshot": 100
+          }
+        },
+        "needs_review": [],
+        "errors": [],
+        "warnings": [],
+        "provenance_note": "source_sha256 保存原来源指纹；未提供 source_path 的原始来源不在包内，不能重算验证。可携带正文、HTML、卡片及验证记录按各自哈希核验。"
+      }
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_validate",
+      "output": {
+        "ok": true,
+        "errors": [],
+        "scope": "Structural and fingerprint checks only; not behavioral proof"
+      }
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "大家都说不是我的问题",
+      "expected_candidate": "TM-196",
+      "returned_ids": [
+        "TM-196",
+        "TM-182",
+        "TM-139",
+        "TM-040",
+        "TM-109",
+        "TM-028",
+        "TM-152",
+        "TM-183"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "每个人讲的不是同一件事",
+      "expected_candidate": "TM-196",
+      "returned_ids": [
+        "TM-196",
+        "TM-181",
+        "TM-042",
+        "TM-144",
+        "TM-153",
+        "TM-190",
+        "TM-192",
+        "TM-193"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "客户总说交付慢但说不清哪一次",
+      "expected_candidate": "TM-196",
+      "returned_ids": [
+        "TM-196",
+        "TM-144",
+        "TM-191",
+        "TM-025",
+        "TM-029",
+        "TM-037",
+        "TM-041",
+        "TM-051"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "开会各说各话不知道先查什么",
+      "expected_candidate": "TM-196",
+      "returned_ids": [
+        "TM-196",
+        "TM-154",
+        "TM-151",
+        "TM-181",
+        "TM-134",
+        "TM-171",
+        "TM-182",
+        "TM-188"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "系统显示完成但实际没收到",
+      "expected_candidate": "TM-196",
+      "returned_ids": [
+        "TM-196",
+        "TM-129",
+        "TM-133",
+        "TM-092",
+        "TM-095",
+        "WW-6.10",
+        "TM-016",
+        "TM-020"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "发现时间是不是出错时间",
+      "expected_candidate": "TM-196",
+      "returned_ids": [
+        "TM-196",
+        "TM-191",
+        "TM-127",
+        "TM-150",
+        "TM-154",
+        "TM-190",
+        "TM-004",
+        "TM-013"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "没有证据就能说没发生吗",
+      "expected_candidate": "TM-196",
+      "returned_ids": [
+        "TM-196",
+        "TM-183",
+        "TM-190",
+        "TM-009",
+        "TM-011",
+        "TM-014",
+        "TM-020",
+        "TM-021"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "六个问题填完能认定谁负责吗",
+      "expected_candidate": "TM-196",
+      "returned_ids": [
+        "TM-196",
+        "TM-182",
+        "TM-128",
+        "TM-152",
+        "TM-183",
+        "TM-130",
+        "TM-139",
+        "TM-025"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "下周谁做怎样做做到什么标准",
+      "expected_candidate": "TM-196",
+      "returned_ids": [
+        "TM-196",
+        "TM-189",
+        "TM-193",
+        "TM-147",
+        "TM-151",
+        "TM-182",
+        "TM-156",
+        "TM-158"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "目标清楚却不知道先动哪一步",
+      "expected_candidate": "TM-154",
+      "returned_ids": [
+        "TM-154",
+        "TM-171",
+        "TM-196",
+        "TM-138",
+        "TM-195",
+        "TM-134",
+        "TM-150",
+        "TM-191"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "library_search",
+      "query": "指标好看实际没变好",
+      "expected_candidate": "TM-074",
+      "returned_ids": [
+        "TM-074",
+        "TM-056",
+        "TM-089",
+        "TM-090",
+        "TM-100",
+        "TM-101",
+        "TM-146",
+        "TM-163"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "大家都说不是我的问题",
+      "expected_candidate": "TM-196",
+      "returned_ids": [
+        "TM-196",
+        "TM-195",
+        "TM-182",
+        "TM-139",
+        "TM-008",
+        "TM-027",
+        "TM-029",
+        "TM-042"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "每个人讲的不是同一件事",
+      "expected_candidate": "TM-196",
+      "returned_ids": [
+        "TM-196",
+        "TM-042",
+        "TM-153",
+        "TM-162",
+        "WW-5.2",
+        "TM-157",
+        "WW-1.1",
+        "TM-044"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "客户总说交付慢但说不清哪一次",
+      "expected_candidate": "TM-196",
+      "returned_ids": [
+        "TM-196",
+        "TM-136",
+        "TM-020",
+        "TM-069",
+        "TM-109",
+        "TM-193",
+        "TM-003",
+        "TM-006"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "开会各说各话不知道先查什么",
+      "expected_candidate": "TM-196",
+      "returned_ids": [
+        "TM-196",
+        "TM-103",
+        "TM-108",
+        "TM-125",
+        "TM-181",
+        "TM-050",
+        "TM-147",
+        "TM-154"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "系统显示完成但实际没收到",
+      "expected_candidate": "TM-196",
+      "returned_ids": [
+        "TM-196",
+        "TM-092",
+        "TM-133",
+        "TM-108",
+        "TM-129",
+        "WW-6.10",
+        "TM-095",
+        "TM-017"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "发现时间是不是出错时间",
+      "expected_candidate": "TM-196",
+      "returned_ids": [
+        "TM-196",
+        "TM-162",
+        "TM-069",
+        "TM-104",
+        "TM-143",
+        "TM-145",
+        "TM-146",
+        "TM-166"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "没有证据就能说没发生吗",
+      "expected_candidate": "TM-196",
+      "returned_ids": [
+        "TM-196",
+        "TM-145",
+        "TM-153",
+        "TM-001",
+        "TM-043",
+        "TM-127",
+        "TM-151",
+        "TM-054"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "六个问题填完能认定谁负责吗",
+      "expected_candidate": "TM-196",
+      "returned_ids": [
+        "TM-196",
+        "TM-193",
+        "TM-083",
+        "TM-139",
+        "TM-182",
+        "TM-002",
+        "TM-035",
+        "TM-128"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "下周谁做怎样做做到什么标准",
+      "expected_candidate": "TM-196",
+      "returned_ids": [
+        "TM-196",
+        "TM-193",
+        "TM-108",
+        "TM-147",
+        "TM-067",
+        "TM-038",
+        "TM-060",
+        "TM-062"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "目标清楚却不知道先动哪一步",
+      "expected_candidate": "TM-154",
+      "returned_ids": [
+        "TM-154",
+        "TM-125",
+        "TM-196",
+        "TM-147",
+        "TM-171",
+        "TM-111",
+        "TM-193",
+        "TM-178"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    },
+    {
+      "exit_code": 0,
+      "name": "tool_runtime_search",
+      "query": "指标好看实际没变好",
+      "expected_candidate": "TM-074",
+      "returned_ids": [
+        "TM-074",
+        "TM-194",
+        "TM-196",
+        "TM-071",
+        "TM-130",
+        "TM-140",
+        "TM-174",
+        "TM-055"
+      ],
+      "candidate_found": true,
+      "rank": 1
+    }
+  ],
+  "ok": true
+}

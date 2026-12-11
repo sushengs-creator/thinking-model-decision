@@ -1,0 +1,472 @@
+{
+  "verified_at_utc": "2026-12-11T02:49:19.564894+00:00",
+  "execution_exit_code": 0,
+  "scan_started_at_utc": "2026-12-11T02:48:50.886085+00:00",
+  "scan_completed_at_utc": "2026-12-11T02:49:10.147690+00:00",
+  "complete": true,
+  "raw_html_files_checked": 22,
+  "raw_html": [
+    {
+      "file": "album-page-01.html",
+      "bytes": 351560,
+      "sha256": "11c8018d43e76c531888716ecde4052c1fe99687b317c103d66c8421eec2bcfe",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-02.html",
+      "bytes": 345194,
+      "sha256": "fd1e3a0db239025e13e6e22bf7b64973d8053780d9c2280efc6b542536ac43be",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-03.html",
+      "bytes": 344932,
+      "sha256": "122705794912172732ccfb71b309d1ffb02d25dc1029c314b0ba53f3b42df063",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-04.html",
+      "bytes": 345481,
+      "sha256": "2c90635125059e363de23e123b81cac53ec8933860d2eeca32d12f1bb2b4c153",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-05.html",
+      "bytes": 345473,
+      "sha256": "0c54eb842ef7f8d32ffb7d133d8b458cbf0bea51870428f3433dc32cf4c6ef4d",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-06.html",
+      "bytes": 345196,
+      "sha256": "4a1c43cf00b5809558a1b5037dfd44759f93b4d9eb4ab05daad78c843acb850c",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-07.html",
+      "bytes": 345232,
+      "sha256": "18d7c4e0ff09b13f2aa3c008aad8581f04554d6d84cd82feb0d1d3ba584dcd18",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-08.html",
+      "bytes": 345251,
+      "sha256": "5046c65d2e8b589f2d3e1a44f259026922ba6b4b964a3635df1e846c774a4abd",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-09.html",
+      "bytes": 345470,
+      "sha256": "9fedb788c0214855cc7c697782e249cc272730977e803dd999b80b4463f4897d",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-10.html",
+      "bytes": 345877,
+      "sha256": "04c4e568083b9ac89d781b5615b8a6d7016653127e4592c1febfb1859840c5e0",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-11.html",
+      "bytes": 345221,
+      "sha256": "752aabafbcc4049826d20ce7e1ad2f70a23c907b7424aaf313d17341e7b23c28",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-12.html",
+      "bytes": 345482,
+      "sha256": "0dfba0f9859f5c04f239488cc45a8361dba2248bb10bd91d6d24165e74755fe2",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-13.html",
+      "bytes": 345561,
+      "sha256": "604fe4088cd14f80623fd682a520b04d21fbc67aebba84ab6bd026d8c5b1ab54",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-14.html",
+      "bytes": 345822,
+      "sha256": "98d7fcfa562135c2e71a6abd7b52df1e2bec48d00390bbbe0bb2026b81b18744",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-15.html",
+      "bytes": 345686,
+      "sha256": "df825ede186ae3af9a5ef6c331aa5808cb53129a3476a9c2f8ed9a9c91ffe8e3",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-16.html",
+      "bytes": 345476,
+      "sha256": "07b8981a7eeba8a50b48ae8924f1181c72a9b0e7d62d3d4673f2d2127aa4acb2",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-17.html",
+      "bytes": 345310,
+      "sha256": "fce313a03018fd472c54b80fecf0d9a32d5fa950b2ba87036d8bb8c644ab8b73",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-18.html",
+      "bytes": 345536,
+      "sha256": "6de01037abc227b4f4867462b00af6df141896d5e7dc5d6db340d2c1551d883d",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-19.html",
+      "bytes": 345538,
+      "sha256": "5a61bd5e9607eebbe2bf95b38e0efcd6d5e815a3290705b099291b8568cf39a7",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-page-20.html",
+      "bytes": 342091,
+      "sha256": "f82694f609dab623bb59244000950d3eb1213be51bb6223c7823c30a8c68d467",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 9,
+      "count_matches": true,
+      "reparsed_continue_flag": 0,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true
+    },
+    {
+      "file": "album-tail-recheck.html",
+      "bytes": 342091,
+      "sha256": "f82694f609dab623bb59244000950d3eb1213be51bb6223c7823c30a8c68d467",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 9,
+      "count_matches": true,
+      "reparsed_continue_flag": 0,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true,
+      "reparsed_metadata_matches_boundary": true
+    },
+    {
+      "file": "album-header-recheck.html",
+      "bytes": 351560,
+      "sha256": "11c8018d43e76c531888716ecde4052c1fe99687b317c103d66c8421eec2bcfe",
+      "matches_recorded_sha256": true,
+      "reparsed_count": 10,
+      "count_matches": true,
+      "reparsed_continue_flag": 1,
+      "continue_flag_matches": true,
+      "fresh_file_timestamp_within_scan": true,
+      "reported_count_matches": true,
+      "reported_total_consistent_if_present": true,
+      "reparsed_metadata_matches_boundary": true
+    }
+  ],
+  "all_raw_checks_pass": true,
+  "reparsed_all_page_metadata_matches_manifest": true,
+  "pagination_cursor_checks": [
+    {
+      "page": 1,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 2,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 3,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 4,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 5,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 6,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 7,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 8,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 9,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 10,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 11,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 12,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 13,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 14,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 15,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 16,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 17,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 18,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 19,
+      "cursor_matches_previous_tail": true
+    },
+    {
+      "page": 20,
+      "cursor_matches_previous_tail": true
+    }
+  ],
+  "all_pagination_cursors_match": true,
+  "page_counts": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    9
+  ],
+  "header_and_tail_rechecked": true,
+  "final_page_terminated": true,
+  "header_recheck_reported_count": 199,
+  "tail_recheck_count": 9,
+  "tail_recheck_terminated": true,
+  "unique_identities": 199,
+  "numbered_models": 196,
+  "unnumbered_count": 3,
+  "model_number_range": [
+    1,
+    196
+  ],
+  "missing_numbers": [],
+  "duplicate_numbers": [],
+  "duplicate_identities": [],
+  "formal_index_count": 195,
+  "formal_index_sha_stable": true,
+  "prior_sha256": "2cb89a0f8fd0ad01f060115455d3acc6da6b8668839a5cb5530e65a7a56dd3cd",
+  "prior_comparison_all_record_fields": [
+    "title",
+    "url",
+    "msgid",
+    "itemidx",
+    "create_time",
+    "model_number"
+  ],
+  "matched_prior_identities": 198,
+  "prior_total_delta": 1,
+  "prior_record_changes": [],
+  "new_identities": [
+    {
+      "title": "思维模型196：5W1H分析法 ——大家都在说「这不是我的问题」，那到底卡在哪一步？",
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5MjA2Nzc0MA==&mid=2650061078&idx=2&sn=0134c8d82652942491f3c3b44774b85a&chksm=beabe0e589dc69f38ff4c9b3bef6e780a2be90db70aa4728464f9c0322cbb8225d5c34029a3b#rd",
+      "msgid": "2650061078",
+      "itemidx": "2",
+      "create_time": "1796905175",
+      "model_number": 196
+    }
+  ],
+  "missing_identities": [],
+  "pending_against_formal_model_numbers": [
+    196
+  ],
+  "new_since_previous_model_numbers": [
+    196
+  ],
+  "already_pending_since_previous_model_numbers": [],
+  "new_unnumbered_entries": [],
+  "newly_discovered_publication_times_china": [
+    {
+      "msgid": "2650061078",
+      "itemidx": "2",
+      "model_number": 196,
+      "time": "2026-12-10T20:19:35+08:00"
+    }
+  ],
+  "metadata_fingerprint": {
+    "algorithm": "SHA-256",
+    "serialization": "UTF-8 JSON, sorted keys, separators comma and colon, Unicode unescaped, album order preserved",
+    "sha256": "23760e3717a2ac7eb025861e19113e7eefe30d5bedc009f2771f11d868feb5dd"
+  },
+  "manifest_sha256": "66100b221b684095e99ffe6689c3686dbc7e2efcab6e449092385a25a606af24",
+  "report_sha256": "b398b63309ddb93d51dc0da01f34be5d62e75174ac246b26c90cbf6d6985fdab",
+  "body_scope": "No article body was read; unchanged metadata does not establish unchanged body.",
+  "formal_targets_modified": false,
+  "failed_attempt_preserved": null,
+  "scope": "Full album metadata check; no live article body read. Raw pages remain in private maintenance workspace; public record contains their hashes and pagination verification only."
+}
